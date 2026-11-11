@@ -2,20 +2,28 @@
   "name": "feihong-code",
   "version": "8.13.8",
   "description": "Terminal AI Coding Agent — 终端 AI 编程智能体（由 scripts/gen-tool-schema.ts 从运行时工具注册表自动生成）",
-  "generatedAt": "2026-11-09",
-  "sourceRevision": "5f21aba",
-  "catalogVersion": "sha256:7106763d6c7308b2751417e01df185fc5159521c1629e0876d3142cf6dbf685f",
+  "generatedAt": "2026-11-11",
+  "sourceRevision": "23e127f",
+  "catalogVersion": "sha256:df51c95debebe3570195056d1004ba3ab89aed7485ed81d90031f11c664a7c16",
   "toolCount": 22,
   "tools": [
     {
       "name": "read_file",
-      "description": "读取工作区内指定文件的文本内容",
+      "description": "读取工作区内指定文件的文本内容。支持 offset（起始行，1 基，默认 1）与 limit（最多读取行数）做区间读取，便于处理大文件且不丢失中间内容。大文件默认返回【完整内容，不截断】；仅在文件较大且未指定区间时顶部附加一行行数提示，提示可用 offset/limit 分段读取以节省上下文。",
       "parameters": {
         "type": "object",
         "properties": {
           "path": {
             "type": "string",
             "description": "文件相对工作区的路径"
+          },
+          "offset": {
+            "type": "number",
+            "description": "起始行（1 基，包含），默认 1。用于分段读取大文件，例如读第 1000 行起传 1000。"
+          },
+          "limit": {
+            "type": "number",
+            "description": "最多读取的行数；省略则读到文件末尾。"
           }
         },
         "required": [
@@ -25,7 +33,7 @@
     },
     {
       "name": "write_file",
-      "description": "在工作区内写入文件（自动创建父目录）。大文件必须用 append:true 分段写入，避免单次输出被截断。",
+      "description": "在工作区内写入文件（自动创建父目录）。append 仅用于新建文件且尚未写入闭合标签的分段续写；已存在且已完整的文档禁止 append，改内容请用 edit_file 或 overwrite。",
       "parameters": {
         "type": "object",
         "properties": {

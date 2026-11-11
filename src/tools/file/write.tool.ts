@@ -39,6 +39,18 @@ export function detectIncompleteDocument(path: string, content: string): string 
   return null;
 }
 
+/** 纯函数：判断目标文件是否已是完整文档（含根闭合标签），用于 append 硬防线。
+ *  对 html/htm/svg/xml/json 等格式做结构性判定，不依赖内容启发式。 */
+export function isCompleteDocument(path: string, text: string): boolean {
+  const ext = path.toLowerCase().split('.').pop() ?? '';
+  const t = text.trim();
+  if (!t) return false;
+  if (ext === 'html' || ext === 'htm') return /<\/html\s*>/i.test(t);
+  if (ext === 'svg' || ext === 'xml') return /<\/[A-Za-z][^>]*>\s*$/.test(t);
+  if (ext === 'json') { try { JSON.parse(t); return true; } catch { return false; } }
+  return false;
+}
+
 /**
  * 纯函数：判断本次 append 的内容是否「像独立脚本 / 新文档整体」而非文档片段续写。
  * 仅用于「已完整成品文件」的 append 污染防护，保守判定避免误伤正常续写。
@@ -53,6 +65,12 @@ export function looksLikeStandaloneScript(path: string, content: string): boolea
   if (/^<!doctype html|^<html/i.test(trimmed)) return true;
   // 明确的 node 脚本 shebang
   if (/^#!\/usr\/bin\/env\s+node/i.test(trimmed)) return true;
+  // node -e 或 node 后跟引号的调试命令
+  if (/^node\s+(-e|--eval)|^node\s+['"]/i.test(trimmed)) return true;
+  // 以 <script 开头的标签片段：仅当整段是一个「开标签无对应闭标签」的裸脚本（即模型把
+  // 调试脚本直接塞进来、没有写闭合）才判污染；带闭合 </script> 的片段是正常 HTML 续写，放行。
+  // （完整文档型文件由上方 isCompleteDocument 硬防线统一拦截，此判定只补充防线二）
+  if (/^<script\b/i.test(trimmed) && !/<\/script>/i.test(trimmed)) return true;
   // node 模块式脚本（既有 const/function 赋值定义，又含 require/process 调用）
   if (
     /(^|[\n;])\s*(const|let|var|async\s+function|function)\s+[\w$]*\s*[=\(]/m.test(content) &&
@@ -65,7 +83,7 @@ export function looksLikeStandaloneScript(path: string, content: string): boolea
 
 export const writeFileTool: Tool = {
   name: 'write_file',
-  description: '在工作区内写入文件（自动创建父目录）。大文件必须用 append:true 分段写入，避免单次输出被截断。',
+  description: '在工作区内写入文件（自动创建父目录）。append 仅用于新建文件且尚未写入闭合标签的分段续写；已存在且已完整的文档禁止 append，改内容请用 edit_file 或 overwrite。',
   jsonSchema: {
     type: 'object',
     properties: {
@@ -100,18 +118,24 @@ export const writeFileTool: Tool = {
       }
     }
     const abs = safeJoin(ctx.cwd, path);
+    let existing = '';
     try {
       await mkdir(dirname(abs), { recursive: true });
       if (append) {
-        // 2026-11-10 修复（选项3·write_file append 易污染）：
-        // 已完整的 HTML/JSON 成品再被 append「独立脚本 / 新文档整体」形态内容时，拒绝并回滚，
-        // 避免弱模型误把调试脚本追加进成品（实测曾往 index.html 末尾 append node 脚本污染）。
-        let existing = '';
         try {
           existing = await readFile(abs, 'utf8');
         } catch {
           existing = '';
         }
+        // P0 硬防线：完整文档禁止任何 append
+        if (isCompleteDocument(path, existing)) {
+          return {
+            ok: false,
+            output: '',
+            error: `【append 硬防线】${path} 已是完整文档（含根闭合标签），禁止任何 append。请改用 edit_file 定点替换，或用 overwrite 覆盖写入；调试脚本请写到独立的 patch 文件，不要追加到成品末尾。`,
+          };
+        }
+        // 第二道防线：looksLikeStandaloneScript
         if (
           existing.trim().length > 0 &&
           detectIncompleteDocument(path, existing) === null &&
@@ -127,9 +151,16 @@ export const writeFileTool: Tool = {
         await appendFile(abs, content, 'utf8');
       } else await writeFile(abs, content, 'utf8');
       const mode = append ? '追加' : '写入';
-      const hint = append
-        ? '若还有未写完的内容，请继续用 append:true 写下一段；全部写完后用 read_file 回读确认闭合标签齐全，再输出 FINAL: 总结。'
-        : '若这是大文件的第 1 段，请继续用 append:true 分段写完；写完可用 read_file 回读确认闭合标签齐全。不要重复覆盖同一个文件。';
+      let hint = '';
+      if (append) {
+        const combined = existing + content;
+        const isClosed = isCompleteDocument(path, combined);
+        hint = isClosed
+          ? '【注意】该文件已包含完整闭合标签，禁止继续 append！请改用 edit_file 定点替换或 overwrite 覆盖。'
+          : '若还有未写完的内容，请继续用 append:true 写下一段；全部写完后用 read_file 回读确认闭合标签齐全，再输出 FINAL: 总结。';
+      } else {
+        hint = '若这是大文件的第 1 段，请继续用 append:true 分段写完；写完可用 read_file 回读确认闭合标签齐全。不要重复覆盖同一个文件。';
+      }
       return { ok: true, output: `已${mode} ${path}（本段 ${content.length} 字节）。\n\n${hint}` };
     } catch (e) {
       return { ok: false, output: '', error: `写入失败: ${e instanceof Error ? e.message : String(e)}` };

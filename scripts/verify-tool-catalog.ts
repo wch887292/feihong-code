@@ -41,8 +41,10 @@ const tools: ToolEntry[] = defs.map((d) => ({
   parameters: d.parameters,
 }));
 
+// 与 scripts/gen-tool-schema.ts 的 canonical 算法必须完全一致：
+// name + description + parameters 三项参与指纹，description 变更同样导致 catalogVersion 漂移。
 const canonical = tools
-  .map((t) => [t.name, t.parameters])
+  .map((t) => [t.name, t.description, t.parameters])
   .sort((a, b) => String(a[0]).localeCompare(String(b[0])));
 const catalogVersion = 'sha256:' + createHash('sha256').update(JSON.stringify(canonical)).digest('hex');
 

@@ -246,6 +246,9 @@ TESTS.push({
       maxIterations: 5,
       maxRetryErrors: 3,
       experienceDir: expDir,
+      // M6-E 修复：mock 用真实仓库 cwd，若开收尾验证会真跑 npm run build 校验产物，
+      // 与本用例「验证自愈行为」无关且受仓库环境干扰。关闭以隔离验证目标。
+      enableCloseoutVerify: false,
     });
 
     const result = await orchestrator.run('测试任务');

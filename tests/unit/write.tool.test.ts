@@ -50,17 +50,18 @@ test('write_file.append: 已完整 HTML 收到 node 脚本应拒绝且不污染�
   }
 });
 
-test('write_file.append: 已完整 HTML 收到合法片段续写应允许', async () => {
+test('write_file.append: 已完整 HTML 收到合法片段续写时同样被拒绝且文件内容保持不变', async () => {
   const dir = mkdtempSync(join(tmpdir(), 'fhcode-write-'));
   try {
     const htmlPath = join(dir, 'index.html');
     writeFileSync(htmlPath, '<!DOCTYPE html><html><body>done</body></html>', 'utf8');
+    const before = readFileSync(htmlPath, 'utf8');
     const r = await writeFileTool.execute(
       { path: 'index.html', content: '<footer>extra</footer>', append: true },
       ctxFor(dir),
     );
-    assert.equal(r.ok, true, '合法 HTML 片段续写应允许');
-    assert.ok(readFileSync(htmlPath, 'utf8').includes('<footer>extra</footer>'));
+    assert.equal(r.ok, false, '完整文档禁止任何 append，合法片段续写也应被拒绝');
+    assert.equal(readFileSync(htmlPath, 'utf8'), before, '文件内容应保持不变');
   } finally {
     rmSync(dir, { recursive: true, force: true });
   }

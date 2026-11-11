@@ -31,11 +31,13 @@ const tools = defs.map((d) => ({
   parameters: d.parameters,
 }));
 
-/** 工具目录指纹：对「工具名 + 入参 schema」的稳定序列化结果做 sha256。
+/** 工具目录指纹：对「工具名 + 描述 + 入参 schema」的稳定序列化结果做 sha256。
  *  对齐 Today 桌面端的 tool-manifest-identity.catalogVersion，
- *  用于校验客户端/服务端工具目录是否漂移，而不是只比对数量。 */
+ *  用于校验客户端/服务端工具目录是否漂移，而不是只比对数量。
+ *  注意：description 必须参与指纹——仅改描述（不改入参）也应导致 catalogVersion 变化，
+ *  否则模型看到的提示文案与客户端缓存不一致时无法被检测到。 */
 const canonical = tools
-  .map((t) => [t.name, t.parameters])
+  .map((t) => [t.name, t.description, t.parameters])
   .sort((a, b) => String(a[0]).localeCompare(String(b[0])));
 const catalogVersion = 'sha256:' + createHash('sha256').update(JSON.stringify(canonical)).digest('hex');
 

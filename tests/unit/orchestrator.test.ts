@@ -620,3 +620,38 @@ test('改造③: enableCloseoutVerify=false 时即使有改动也跳过收尾验
   assert.ok(result.ok, '关闭收尾验证时不因验证影响 ok');
   assert.equal(result.closeoutVerification, undefined, '显式关闭时不应生成 closeoutVerification');
 });
+
+test('改造③-M6E: closeout 默认开启（不传 enableCloseoutVerify 时 verifier 仍被调用）', async () => {
+  // 防止为刷绿 M6-E 而全局关闭收尾验证：真实场景（不显式传 enableCloseoutVerify）
+  // 必须默认开启——改动文件后收尾验证器被调用，证明默认值为 true。
+  let round = 0;
+  let verifierCalled = false;
+  const orch = new Orchestrator(
+    baseDeps({
+      router: {
+        chat: async () => {
+          round++;
+          if (round === 1) {
+            return { providerId: 'mock', model: 'mock', costUsd: 0, message: { role: 'assistant', content: '', toolCalls: [{ id: 'w1', name: 'write_file', arguments: { path: 'src/d.ts', content: 'x' } }] } };
+          }
+          return { providerId: 'mock', model: 'mock', costUsd: 0, message: { role: 'assistant', content: '完成', toolCalls: [] } };
+        },
+        getStats: () => [],
+      } as unknown as OrchestratorDeps['router'],
+      tools: {
+        definitions: () => [{ name: 'write_file', description: '', inputSchema: {} }],
+        execute: async () => ({ ok: true, output: 'written' }),
+      } as unknown as OrchestratorDeps['tools'],
+      closeoutVerifier: {
+        verify: async () => {
+          verifierCalled = true;
+          return { overall: 'pass', steps: [], errorSummary: '（全部通过）', durationMs: 1, log: '' };
+        },
+      },
+    }),
+  );
+  const result = await orch.run('默认开启收尾验证');
+  assert.ok(verifierCalled, '默认场景下收尾验证器必须被调用（默认开启）');
+  assert.ok(result.ok, '验证通过时任务应判 ok');
+  assert.ok(result.closeoutVerification, '应生成 closeoutVerification');
+});

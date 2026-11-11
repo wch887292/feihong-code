@@ -78,6 +78,14 @@ const NO_PROGRESS_ABORT = 8;
  *  异常终止并给出诊断（查模型/key、拆窄 goal），不再静默 ok:true 收尾、0 产出。
  *  区别于 NO_PROGRESS（数重复工具调用）与 text-only-nudge（数计划性文字）。 */
 const EMPTY_CONTENT_ABORT = 3;
+import {
+  advanceStallStreak,
+  buildStallAbortMessage,
+  buildStallWarnMessage,
+  fileContentDigest,
+  isProgressiveShellCommand,
+  stallVerdict,
+} from './stall-detector';
 import { compactContext, shouldCompact, getCompactionThreshold, shouldCompactByTokens, compactContextByTokens } from './context-compactor';
 import {
   extractExperience,
@@ -261,7 +269,7 @@ export type OrchestratorEvent =
   | { type: 'model.response'; provider: string; model: string; content: string; toolCalls: string[] }
   | { type: 'tool.call'; name: string; args: Record<string, unknown> }
   | { type: 'tool.result'; name: string; ok: boolean; output: string }
-  | { type: 'self-heal'; category: string; iteration: number; strategy?: 'bypass-and-continue' | 'reflect-retry' | 'loop-break' | 'loop-break-fortified' | 'text-only-nudge' | 'no-progress-warn' | 'no-progress-abort' | 'model-rotated' }
+  | { type: 'self-heal'; category: string; iteration: number; strategy?: 'bypass-and-continue' | 'reflect-retry' | 'loop-break' | 'loop-break-fortified' | 'text-only-nudge' | 'no-progress-warn' | 'no-progress-abort' | 'model-rotated' | 'stall-warn' | 'stall-abort' }
   | { type: 'context.compact'; originalLength: number; compressedLength: number }
   | { type: 'steer'; message: string }
   | { type: 'plan'; steps: string[] }
@@ -373,6 +381,11 @@ export class Orchestrator {
    *  于是「edit_file 反复操作不存在的文件」这类【失败循环】完全失守——每次新 cacheKey、每次失败都不计入
    *  noProgressStreak，自愈额度用尽后只注入软提示，模型继续空转。这里按 path 单独兜底拦截。 */
   private fileFailHits = new Map<string, number>();
+  /** 语义级碎步空转计数（P0 缺陷一）：探测类调用不清零，实质进展才清零 */
+  private stallStreak = 0;
+  private stallWarned = false;
+  /** 文件内容哈希采样窗口：path -> 上次 digest，用于识别反复读写但内容无净变化 */
+  private fileDigestWindow = new Map<string, string>();
 
   async run(goal: string, resume?: ResumeContext): Promise<RunResult> {
     // OTLP 根 span：任务边界。已启用则创建 span 并上报；未启用则透传，零开销
@@ -405,8 +418,11 @@ export class Orchestrator {
     this.repeatCallHits.clear();
     this.noProgressStreak = 0;
     this.noProgressWarned = false;
+    this.stallStreak = 0;
+    this.stallWarned = false;
     this.excludedProviders.clear();
     this.fileFailHits.clear();
+    this.fileDigestWindow.clear();
 
     let messages: ChatMessage[];
     let loadedExperiences: Experience[] = [];
@@ -878,6 +894,45 @@ ${toolHint}
       }
 
       const roundErrors = await this.executeToolRound(msg, { tools, eventLog, session, cwd, security, approve, guard }, messages);
+      // P0 语义级碎步空转：探测类换参数打转不会被旧 noProgressStreak 捕获
+      const roundCalls = (msg as any).toolCalls ?? (msg as any).tool_calls ?? [];
+      const primary = Array.isArray(roundCalls) && roundCalls.length > 0 ? roundCalls[0] : null;
+      const primaryName = String(primary?.name ?? primary?.function?.name ?? '');
+      const isProbe = /^(read_file|list_dir|grep|search|glob|find|tree)$/.test(primaryName);
+      let advanced = false;
+      if (touchedFiles.length > touchedBeforeRound) {
+        for (const fp of touchedFiles.slice(touchedBeforeRound)) {
+          const digest = fileContentDigest(join(cwd, fp));
+          if (this.fileDigestWindow.get(fp) !== digest) {
+            this.fileDigestWindow.set(fp, digest);
+            advanced = true;
+          }
+        }
+      }
+      if (!advanced && primaryName === 'run_shell') {
+        const cmd = String(primary?.arguments?.command ?? primary?.function?.arguments?.command ?? '');
+        advanced = isProgressiveShellCommand(cmd) && roundErrors === 0;
+      }
+      if (!advanced && (!Array.isArray(roundCalls) || roundCalls.length === 0)) advanced = true;
+      this.stallStreak = advanceStallStreak(this.stallStreak, { toolName: primaryName, isProbe, advanced });
+      if (advanced) this.stallWarned = false;
+      const verdict = stallVerdict(this.stallStreak);
+      if (verdict === 'abort') {
+        finalAnswer = buildStallAbortMessage(this.stallStreak);
+        abnormalEnd = true;
+        await eventLog.append('error', { reason: 'no-progress-stall-abort', streak: this.stallStreak });
+        this.deps.onEvent?.({ type: 'self-heal', category: 'loop-detected', iteration: calls, strategy: 'stall-abort' });
+        calls++;
+        break;
+      }
+      if (verdict === 'warn' && !this.stallWarned) {
+        this.stallWarned = true;
+        const stallMsg: ChatMessage = { role: 'user', content: buildStallWarnMessage(this.stallStreak) };
+        messages.push(stallMsg);
+        session.append(stallMsg);
+        await eventLog.append('self-heal', { category: 'loop-detected', iteration: calls, strategy: 'stall-warn' });
+        this.deps.onEvent?.({ type: 'self-heal', category: 'loop-detected', iteration: calls, strategy: 'stall-warn' });
+      }
       // 真正出现新的文件产出才刷新「有进展」时间戳（探测/说明/失败重试不算进展）
       if (touchedFiles.length > touchedBeforeRound) {
         lastOutputAt = Date.now();

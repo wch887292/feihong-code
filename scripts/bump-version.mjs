@@ -9,6 +9,7 @@
  *   4. README.md               JSON-LD softwareVersion
  *   5. src/tunnel/mcp-server.ts MCP_SERVER_VERSION（追加 -tunnel 后缀）
  *   6. vscode-extension/package.json version
+ *   7. AGENTS.md              **版本**：X.Y.Z 字段
  *
  * 需人工补充（脚本只提示，不代写）：
  *   - CHANGELOG.md 新版本段（check-version.mjs 会强制要求其存在）
@@ -122,6 +123,19 @@ try {
   console.log('✓ tool-schema.json      version -> ' + next + '（已重新生成）');
 } catch (e) {
   console.warn(`⚠ tool-schema.json 自动重新生成失败（请手动运行 npx tsx scripts/gen-tool-schema.ts）: ${e.message}`);
+}
+
+// 4.9 AGENTS.md 版本字段（check-version 会硬校验，bump 时必须同步）
+const agPath = 'AGENTS.md';
+if (existsSync(p(agPath))) {
+  let ag = read(agPath);
+  if (/\*\*版本\*\*：\d+\.\d+\.\d+/.test(ag)) {
+    ag = ag.replace(/\*\*版本\*\*：\d+\.\d+\.\d+/, `**版本**：${next}`);
+    write(agPath, ag);
+    console.log(`✓ AGENTS.md              **版本**：${next}`);
+  } else {
+    console.warn(`⚠ AGENTS.md 未找到 **版本**：X.Y.Z 字段，请人工修改`);
+  }
 }
 
 // 5. 提示人工事项

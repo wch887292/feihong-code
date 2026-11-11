@@ -10,6 +10,7 @@
  *   5. README.md                        JSON-LD softwareVersion
  *   6. src/tunnel/mcp-server.ts         MCP_SERVER_VERSION（取 -tunnel 前主版本）
  *   7. vscode-extension/package.json    version（存在时）
+ *   8. AGENTS.md                        `**版本**：X.Y.Z` 字段
  *
  * 软校验（仅列出供人工复核，不阻塞）：
  *   - docs/*.md 中残留低于当前版本的旧 7.x 版本号
@@ -113,7 +114,19 @@ if (version) {
     }
   }
 
-  // ---------- 8. docs 旧版本残留（软校验） ----------
+  // ---------- 8. AGENTS.md 版本号字段（硬校验） ----------
+  try {
+    const ag = read('AGENTS.md');
+    const av = ag.match(/\*\*版本\*\*：(\d+\.\d+\.\d+)/);
+    if (!av) errors.push('AGENTS.md 找不到 `**版本**：X.Y.Z` 字段');
+    else if (av[1] !== version) {
+      errors.push(`AGENTS.md 版本字段='${av[1]}' != package.json ${version}（用 bump-version.mjs 同步）`);
+    }
+  } catch {
+    errors.push('AGENTS.md 不存在');
+  }
+
+  // ---------- 9. docs 旧版本残留（软校验） ----------
   const docsDir = path.join(root, 'docs');
   if (existsSync(docsDir)) {
     const stale = [];
