@@ -19,6 +19,12 @@ import type { Tool, ToolContext, ToolResult } from '../tool.interface';
 import type { DesktopClientLike } from './feihong-win';
 import { feihongDesktopAct, ForensicsLogger, resolveForensicsDir } from './feihong-win';
 import { ALLOWED_ACTIONS } from './desktop-guard';
+import { DesktopEventLog } from './archive-root';
+import {
+  buildOperationReport,
+  logOperationReport,
+  writeOperationReport,
+} from './desktop-report';
 
 /** 从 ToolContext 取 runId（构造取证目录用） */
 function runIdOf(ctx: ToolContext): string {
@@ -129,17 +135,69 @@ export const feihongDesktopActTool: Tool = {
       return { ok: false, output: '', error: 'feihong-desktop 未挂载（当前会话无 desktop MCP）' };
     }
     const p = actSchema.parse(args);
-    const forensics = new ForensicsLogger(resolveForensicsDir(runIdOf(ctx)), client);
+    const runId = runIdOf(ctx);
+    const eventLog = new DesktopEventLog(runId);
+
+    // 操作类型与目标路径（桌面动作的"目标"为窗口标题/元素名/命令/坐标）
+    const operationType = p.action;
+    const targetPath =
+      p.windowTitle ?? p.element ?? p.command ??
+      (p.x != null && p.y != null ? `(${p.x},${p.y})` : '(未指定目标)');
+
+    // 前置校验：桌面 UI 动作的固有风险点（不可自动回滚，需人工复核）
+    const preCheckRiskPoints = desktopActionRiskPoints(operationType);
+    const preCheckOk = true;
+
+    eventLog.append('desktop.operation', {
+      phase: 'start',
+      operationType,
+      targetPath,
+      preCheckOk,
+    });
+
+    // 执行：委托给 feihongDesktopAct（内部已含停手线检查 + 取证）
+    const forensics = new ForensicsLogger(resolveForensicsDir(runId), client);
     const r = await feihongDesktopAct(client, forensics, p);
+
+    // 组装操作报告并落盘 reports/desktop/
+    const report = buildOperationReport(operationType, targetPath, {
+      runId,
+      preCheckOk,
+      preCheckRiskPoints,
+      executed: r.ok,
+      outcome: r.ok ? r.output : `操作失败: ${r.error ?? '未知错误'}`,
+    });
+    const reportPath = writeOperationReport(report);
+    logOperationReport(eventLog, report, { reportPath, forensicsPath: r.forensicsPath });
+
     if (!r.ok) {
-      return { ok: false, output: '', error: r.error, ...(r.forensicsPath ? { output: `取证: ${r.forensicsPath}` } : {}) };
+      return {
+        ok: false,
+        output: r.forensicsPath ? `取证: ${r.forensicsPath}；操作报告: ${reportPath || '(落盘失败)'}` : '',
+        error: r.error,
+      };
     }
     return {
       ok: true,
-      output: `${r.output}\n[取证] ${r.forensicsPath ?? ''}\n[提示] 若需确认效果，调用 feihong_desktop_verify`,
+      output: `${r.output}\n[取证] ${r.forensicsPath ?? ''}\n[操作报告] ${reportPath || '(落盘失败)'}\n[提示] 若需确认效果，调用 feihong_desktop_verify`,
     };
   },
 };
+
+/** 桌面 UI 动作的固有风险点（用于操作报告） */
+function desktopActionRiskPoints(action: string): string[] {
+  const risks: string[] = [];
+  if (action === 'launch' || action === 'terminal_send') {
+    risks.push('该动作可能启动进程或执行命令，影响范围超出当前窗口，需人工复核执行结果');
+  }
+  if (action === 'type' || action === 'click' || action === 'mouse_click' || action === 'drag') {
+    risks.push('UI 动作不可自动回滚，需人工复核操作后的界面状态');
+  }
+  if (action === 'scroll') {
+    risks.push('滚动仅改变视图位置，需确认是否影响后续操作的坐标基准');
+  }
+  return risks;
+}
 
 /* ================= feihong_desktop_verify（只读回读验证） ================= */
 
