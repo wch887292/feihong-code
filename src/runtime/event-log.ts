@@ -27,7 +27,9 @@ export type EventType =
   | 'context.compact'
   | 'experience.extracted'
   | 'closeout.verify'
-  | 'rag.context';
+  | 'rag.context'
+  | 'task.audit.start'
+  | 'task.audit.finish';
 
 export interface AgentEvent {
   ts: string;
