@@ -9,8 +9,8 @@
  */
 import { existsSync, readdirSync, statSync } from 'fs';
 import { join } from 'path';
-import type { ReviewRule } from './code-review';
-import { reviewCode } from './code-review';
+import type { ReviewRule, FiveDimensionReview } from './code-review';
+import { reviewCode, reviewFiveDimensions } from './code-review';
 import { analyzeFile } from '../tools/analysis/code-analyzer';
 import { generateJestTest, inferTestCases } from '../tools/generator/test-generator';
 import { t } from '../shared/i18n';
@@ -34,12 +34,16 @@ export interface QualityGateConfig {
   codeGraph?: CodeGraph;
   /** P0-3：项目根目录（用于类型检查，默认 process.cwd()） */
   cwd?: string;
+  /** P1-4：五维总分阈值，低于该值标记「需人工终审」（默认 70） */
+  reviewScoreThreshold?: number;
 }
 
 export interface GateResult {
   file: string;
   passed: boolean;
   checks: GateCheck[];
+  /** P1-4：五维评审明细（仅 .ts/.tsx/.js/.jsx 文件有值） */
+  review?: FiveDimensionReview;
 }
 
 export interface GateCheck {
@@ -58,6 +62,7 @@ const DEFAULT_CONFIG: QualityGateConfig = {
   maxTypeErrors: 0,
   enableSymbolCheck: true,
   cwd: process.cwd(),
+  reviewScoreThreshold: 70,
 };
 
 export class QualityGate {
@@ -66,6 +71,8 @@ export class QualityGate {
   private _lastTypeResult: TypeCheckResult | null = null;
   /** 最近一次符号校验发现的未定义符号（供 self-correction 使用） */
   private _lastMissingSymbols: string[] = [];
+  /** P1-4：最近一次五维评审明细（供调用方获取） */
+  private _lastReview: FiveDimensionReview | null = null;
 
   constructor(config: Partial<QualityGateConfig> = {}) {
     this.config = { ...DEFAULT_CONFIG, ...config };
@@ -141,8 +148,23 @@ export class QualityGate {
       this._lastMissingSymbols = missing;
     }
 
+    // 6. P1-4：五维评分（规范符合度 / 冗余度 / 逻辑漏洞风险 / 性能瓶颈 / 可读可维护性）
+    if (/\.(ts|tsx|js|jsx)$/.test(filePath)) {
+      const dimReview = reviewFiveDimensions(filePath, content);
+      const threshold = this.config.reviewScoreThreshold ?? 70;
+      const scorePassed = dimReview.totalScore >= threshold;
+      checks.push({
+        name: '五维评分',
+        passed: scorePassed,
+        value: `总分 ${dimReview.totalScore}（${threshold} 为阈值）`,
+        threshold: `≥${threshold}`,
+      });
+      // 缓存最近一次五维评审，供调用方获取明细
+      this._lastReview = dimReview;
+    }
+
     const passed = checks.every((c) => c.passed);
-    return { file: filePath, passed, checks };
+    return { file: filePath, passed, checks, review: this._lastReview ?? undefined };
   }
 
   /** 审查目录 */
