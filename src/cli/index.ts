@@ -72,6 +72,7 @@ runSkillNewCmd,
   runBridge,
   runLicense,
 } from './run';
+import { runCodeAuditCmd } from './cmds/security';
 import { VERSION } from './version';
 import { setLang, t } from '../shared/i18n';
 
@@ -190,7 +191,7 @@ async function dispatchManage(m: ManagementCommand): Promise<void> {
     case 'sandbox': await runSandboxCmd(m.workdir, m.command, m.sync, m.os); break;
     case 'whoami': runWhoami(); break;
     case 'policy': runPolicyCmd(); break;
-    case 'audit': if (m.verify) runAuditVerify(); else runAudit(m.limit); break;
+    case 'audit': if (m.verify) runAuditVerify(); else if (m.codePath) runCodeAuditCmd(m.codePath, m.json); else runAudit(m.limit); break;
     case 'tenants': runTenants(); break;
     case 'doctor': await runDoctor(); break;
     case 'tui': runTui(); break;

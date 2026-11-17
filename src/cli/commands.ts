@@ -19,7 +19,8 @@
  *  - rollback <id>    回滚会话改动（M3，需 --yes）
  *  - whoami           当前租户/用户/角色（M4）
  *  - policy           查看生效权限策略（M4）
- *  - audit [verify]   审计记录 / 哈希链校验（M4）
+ *  - audit [verify]        审计记录 / 哈希链校验（M4）
+ *  - audit <路径> [--json] 代码安全审计扫描（P0-3），支持单文件与目录递归
  *  - tenants          租户用量汇总（M4）
  *  - serve [--port N] 启动 Web 管理控制台（M5）
  *  - code-write <目标> 自主编写代码（M8）
@@ -49,7 +50,7 @@ export type ManagementCommand =
   | { kind: 'sandbox'; workdir: string; command: string; sync: boolean; os: boolean }
   | { kind: 'whoami' }
   | { kind: 'policy' }
-  | { kind: 'audit'; verify: boolean; limit: number }
+  | { kind: 'audit'; verify: boolean; limit: number; codePath?: string; json: boolean }
   | { kind: 'tenants' }
   | { kind: 'doctor' }
   | { kind: 'tui' }
@@ -323,7 +324,7 @@ const MANAGE_BUILDERS: Record<string, ManageBuilder> = {
   computer: ({ rest }) => ({ kind: 'computer', action: rest[0] ?? 'status', args: rest.slice(1) }),
   bridge: ({ rest }) => ({ kind: 'bridge', action: rest[0] ?? 'status', args: rest.slice(1) }),
   license: ({ rest }) => ({ kind: 'license', action: rest[0] ?? 'show', args: rest.slice(1) }),
-  audit: ({ flags, rest }) => ({ kind: 'audit', verify: rest[0] === 'verify', limit: flags.limit ?? 20 }),
+  audit: ({ flags, rest }) => ({ kind: 'audit', verify: rest[0] === 'verify', limit: flags.limit ?? 20, codePath: rest[0] === 'verify' ? rest[1] : rest[0], json: !!flags.json }),
   'model-stats': () => ({ kind: 'model-stats' }),
   experiences: ({ rest }) => ({ kind: 'experiences', path: rest[0] }),
   'code-write': ({ rest }) => ({ kind: 'code-write', goal: rest.join(' ') || 'auto-generate', filePath: 'output.ts' }),
