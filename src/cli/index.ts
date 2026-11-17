@@ -23,6 +23,7 @@ import { runCredsCmd } from './cmds/creds';
 import { runLogin, runLogout, runAccounts, runAccountPassword } from './cmds/account';
 import { runModelsDiscoverCmd } from './cmds/models';
 import { runTrajectoryCmd } from './cmds/trajectory';
+import { runCapabilities } from './cmds/capabilities';
 import { runSandboxCmd } from './cmds/sandbox';
 import { runSyncPoll } from './cmds/sync';
 import { runCloudDelegate } from './cmds/cloud';
@@ -95,6 +96,10 @@ function readContextFile(path: string): string | null {
     return null;
   }
 }
+
+import { Orchestrator, type OrchestratorDeps } from '../agent/orchestrator';
+import { registerOrchestratorPortFactory } from '../core/orchestrator-port';
+registerOrchestratorPortFactory((deps) => new Orchestrator(deps as OrchestratorDeps));
 
 async function main(): Promise<void> {
   setRunId(randomUUID());
@@ -244,6 +249,7 @@ async function dispatchManage(m: ManagementCommand): Promise<void> {
     case 'accounts': runAccounts(); break;
     case 'account-password': await runAccountPassword(m.phone, m.oldPassword, m.newPassword); break;
     case 'models': if (m.action === 'discover') await runModelsDiscoverCmd(m.providerId); break;
+    case 'capabilities': await runCapabilities({ json: m.json, query: m.query, toolName: m.toolName }); break;
   }
 }
 

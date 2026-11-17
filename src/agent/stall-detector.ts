@@ -12,6 +12,12 @@
  *   - 模型输出最终答案（无工具调用轮）；
  * 才重置 stallStreak；read_file / list_dir / grep / search 等探测调用一律不重置。
  * 连续探测类调用达到 warn/abort 阈值时，分别注入强指令或按异常终止处理。
+ *
+ * 2026-11-14 收尾误熔断修复（F5 / F7 / H2 三次复现）：
+ *   任务已写出目标产物后，模型反复跑 git status / log / remote 等只读自检，
+ *   目标文件本就不会再有净变化，旧逻辑仍逐轮 +1，14 轮后把「已完成的任务」误判为空转并终止。
+ *   现引入 everAdvanced：一旦任务取得过实质进展，后续「探测类」调用把连击封顶在 warn 阈值之下，
+ *   既不会误触发 warn/abort，又保留「零产出真死循环」与「非探测类失败重试」的完整拦截能力。
  */
 
 import { createHash } from 'crypto';
@@ -34,11 +40,18 @@ export interface StallSample {
 }
 
 /** 纯函数：根据最近一次采样推进空转连击。
- *  只有 advanced=true 时清零；探测类调用（isProbe=true 且未 advanced）才递增。
- *  非探测但未进展（如失败）也递增，避免模型靠失败调用骗过计数。 */
-export function advanceStallStreak(current: number, sample: StallSample): number {
+ *  只有 advanced=true 时清零；探测类调用（isProbe=true 且未 advanced）默认递增。
+ *  非探测但未进展（如失败）也递增，避免模型靠失败调用骗过计数。
+ *
+ *  everAdvanced：本次 run 是否曾经取得过实质进展（orchestrator 维护）。
+ *  为 true 时，纯只读的收尾自检（git status / log / remote、type、read_file 复核等）
+ *  不再累积连击，封顶在 warn 阈值之下——此时没有新文件产出是正常的收尾形态，而非碎步空转。
+ *  仅冻结「探测类」调用：写入失败、命令报错等非探测失败仍照常 +1；
+ *  everAdvanced=false（从头到尾零产出）的真死循环行为完全不变，第 14 轮照常 abort。
+ */
+export function advanceStallStreak(current: number, sample: StallSample, everAdvanced = false): number {
   if (sample.advanced) return 0;
-  if (sample.isProbe || !sample.probeKey) return current + 1;
+  if (everAdvanced && sample.isProbe) return Math.min(current, STALL_WARN_THRESHOLD - 1);
   return current + 1;
 }
 
@@ -90,8 +103,11 @@ export function isProgressiveShellCommand(command: string): boolean {
     'add-content', 'start ', 'taskkill', 'net ', 'sc ', 'wmic ', 'docker', 'dotnet',
   ];
   if (progressive.some((p) => c.startsWith(p))) return true;
-  // 含重定向写文件/管道执行等动作
-  if (/(^|\s)(>|>>)\s*[\w.\\/:]+$/.test(c)) return true;
+  // 含重定向写文件/管道执行等动作。
+  // 2026-11-14 修复：旧正则用 $ 锚定到行尾，遇到真实命令链
+  // 「echo ok > file && type file」会漏判，导致该轮 advanced=false，
+  // 进而 everAdvanced 永不置位、收尾自检仍被误熔断。这里只要求 > 后紧跟目标路径即可。
+  if (/(^|\s)(>|>>)\s*[\w.\\/:]+/.test(c)) return true;
   if (/(^|\s)2>&1\s*$/i.test(c) === false && /[^|&\n]\|/.test(c) && !/^\s*(dir|type|findstr)/.test(c)) {
     // 管道里含实际执行（非纯查看）保守判定；这里仅对明显命令链放行
     if (/\b(npm|node|npx|powershell|git|taskkill|docker|dotnet|python|pip)\b/.test(c)) return true;

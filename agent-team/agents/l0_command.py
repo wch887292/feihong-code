@@ -76,6 +76,7 @@ def run_logic_18(data, llm=None):
 
 class HeartflowCommander(BaseAgent):
     module_id = "18"
+    scope_module_id = "18"
     name = "卿听心流指挥官"
     layer = "L0"
     priority = "P0"
@@ -149,6 +150,7 @@ def run_logic_19(data, llm=None):
 
 class StrategyCommander(BaseAgent):
     module_id = "19"
+    scope_module_id = "19"
     name = "卿听战略指挥官"
     layer = "L0"
     priority = "P0"
@@ -217,6 +219,7 @@ def run_logic_20(data, llm=None):
 
 class DecomposeCommander(BaseAgent):
     module_id = "20"
+    scope_module_id = "20"
     name = "卿听拆解指挥官"
     layer = "L0"
     priority = "P0"

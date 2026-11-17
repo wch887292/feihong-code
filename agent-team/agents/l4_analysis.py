@@ -64,6 +64,7 @@ def run_logic_10(data, llm=None):
 
 class GeoDiagnosisAgent(BaseAgent):
     module_id = "10"
+    scope_module_id = "10"
     name = "GEO商机诊断官"
     layer = "L4"
     priority = "P3"
@@ -125,6 +126,7 @@ def run_logic_16(data, llm=None):
 
 class IndustryAnalystAgent(BaseAgent):
     module_id = "16"
+    scope_module_id = "16"
     name = "行业深度分析师"
     layer = "L4"
     priority = "P3"
@@ -191,6 +193,7 @@ def run_logic_17(data, llm=None):
 
 class InvestResearchAgent(BaseAgent):
     module_id = "17"
+    scope_module_id = "17"
     name = "投资研究咨询官"
     layer = "L4"
     priority = "P3"

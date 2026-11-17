@@ -9,6 +9,7 @@
   2. f-string 内无英文双引号嵌套（"不要"震惊"这类" 会直接终结字符串）
   3. 每个员工的 input_schema 字段名，与 run_logic 实际读取的字段一致
   4. llm_json / llm_text 导入存在
+  5. 每名员工都在能力边界单一事实源 SCOPES 登记，且边界编号与 module_id 一致
 
 用法：python check_agents.py
 """
@@ -127,15 +128,43 @@ def check_imports():
             problems.append((f"agents/{fn}", "-", "缺少导入", "用了 llm_json 但没 import"))
 
 
+def check_scope_declarations():
+    """校验每名员工都在能力边界单一事实源登记，且边界编号与 module_id 一致。
+
+    注：BaseAgent 支持按 module_id 自动查 SCOPES，因此不强制要求类上显式写
+    scope_module_id；但若写了，就必须与 module_id 一致，避免边界错配。
+    """
+    if TEAM not in sys.path:
+        sys.path.insert(0, TEAM)
+    try:
+        from agents.registry import get_agent_classes
+        from agents.capability_scope import SCOPES
+    except Exception as e:  # noqa: BLE001
+        problems.append(("agents/capability_scope.py", "-", "边界声明不可导入", str(e)[:110]))
+        return
+    for cls in get_agent_classes():
+        mid = cls.module_id
+        if mid not in SCOPES:
+            problems.append(("agents/registry.py", "-", f"能力边界未登记 [{mid}]",
+                             f"{mid} {cls.name} 未在 SCOPES 声明 can_do / cannot_do 等边界"))
+            continue
+        declared = getattr(cls, "scope_module_id", "")
+        if declared and declared != mid:
+            problems.append(("agents/registry.py", "-", f"边界编号不一致 [{mid}]",
+                             f"类上 scope_module_id={declared}，与 module_id={mid} 不符"))
+
+
 def main():
     tmp = tempfile.mkdtemp()
     print("═══ AI 员工军团代码体检 ═══\n")
     check_compile_and_quotes(tmp)
-    print(f"[1/3] 编译 + 引号检查：{checked} 个文件")
+    print(f"[1/4] 编译 + 引号检查：{checked} 个文件")
     check_contracts()
-    print("[2/3] 输入契约一致性检查")
+    print("[2/4] 输入契约一致性检查")
     check_imports()
-    print("[3/3] 导入完整性检查\n")
+    print("[3/4] 导入完整性检查")
+    check_scope_declarations()
+    print("[4/4] 能力边界登记检查\n")
 
     if problems:
         print(f"❌ 发现 {len(problems)} 个问题：\n")

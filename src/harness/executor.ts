@@ -1,6 +1,5 @@
 /**
  * 飞虹 Code (对标 Muse Code · 自研内核)
- * FH-BOUNDARY-EXEMPT: S1-步骤2 解耦 agent/orchestrator 后必须移除本豁免
  * 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹
  *
  * harness 执行器（可插拔）：对单个评测实例运行 Agent 闭环。
@@ -14,7 +13,7 @@ import { mkdtempSync, rmSync } from 'fs';
 import { tmpdir } from 'os';
 import { join } from 'path';
 import { randomUUID } from 'crypto';
-import { Orchestrator } from '../agent/orchestrator';
+import { resolveOrchestratorPortFactory, type OrchestratorEvent } from '../core/orchestrator-port';
 import { ModelRouter } from '../models/model-router';
 import { ScriptedMockProvider, type MockStep } from '../models/providers/mock.provider';
 import { createDefaultRegistry } from '../tools';
@@ -50,7 +49,7 @@ async function runOrchestratorLoop(
     const tools = createDefaultRegistry();
     const eventLog = new EventLog(runId, logDir);
     const session = new SessionStore(runId, cwd);
-    const orch = new Orchestrator({
+    const orch = resolveOrchestratorPortFactory({
       router,
       tools,
       eventLog,
@@ -59,7 +58,7 @@ async function runOrchestratorLoop(
       security: { shellAllowlist: [], requireApproval: false },
       maxIterations,
       maxCostUsd: 0,
-      onEvent: (ev) => {
+      onEvent: (ev: OrchestratorEvent) => {
         if (ev.type === 'tool.result') stats.toolCalls++;
       },
     });

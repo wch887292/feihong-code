@@ -19,6 +19,7 @@ export {
 } from '../core/task-executor';
 export type { RunOptions } from '../core/task-executor';
 
+export * from './cmds/capabilities';
 export * from './cmds/skills';
 export * from './cmds/sessions';
 export * from './cmds/recover';

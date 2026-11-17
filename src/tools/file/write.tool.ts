@@ -118,15 +118,47 @@ export const writeFileTool: Tool = {
       }
     }
     const abs = safeJoin(ctx.cwd, path);
+    // 提前读取既有内容：覆盖保护判定 + append 分支复用，避免重复读盘
     let existing = '';
+    try {
+      existing = await readFile(abs, 'utf8');
+    } catch {
+      existing = '';
+    }
+
+    // P0 覆盖保护（2026-11-14 修复数据丢失 bug）：
+    // 覆盖写（append:false）一个已存在且较大的文件时，若新内容疑似「片段」而非全量替换，
+    // 直接拒绝落盘——否则会把已写好的完整文件抹成半截，造成不可逆的数据丢失。
+    // 触发条件（保守，避免误伤合法全量重写）：
+    //   A) 新内容完整包含于旧文件（典型「只写了末尾段」的截断残留）→ 必为片段；
+    //   B) 旧文件较大(>1KB) 且 新内容 < 旧文件 70% 且 新内容开头与原文件首行不一致 → 疑似片段。
+    if (!append && existing.length > 0 && content.length > 0) {
+      const isSubstringOfPrior = existing.includes(content) && content.length < existing.length;
+      // 仅比较「首行」：合法全量重写会保留文件头（注释 / IIFE 开标签），而片段（如末尾的 })();）
+      // 首行与原文件首行完全不同。用首行而非固定 80 字符前缀，避免重写时首行后即改内容被误判。
+      const priorFirstLine = existing.trimStart().split('\n')[0].slice(0, 80);
+      const newFirstLine = content.trimStart().split('\n')[0].slice(0, 80);
+      const keepsOpening = priorFirstLine.length === 0 || newFirstLine.startsWith(priorFirstLine) || priorFirstLine.startsWith(newFirstLine);
+      const looksFragment =
+        isSubstringOfPrior ||
+        (existing.length > 1024 && content.length < existing.length * 0.7 && !keepsOpening);
+      if (looksFragment) {
+        return {
+          ok: false,
+          output: '',
+          error:
+            `【覆盖保护】${path} 已存在且较大（${existing.length} 字节），本次覆盖内容仅 ${content.length} 字节`
+            + (isSubstringOfPrior ? `且完整包含于原文件` : `且开头与原文件不一致`)
+            + `，疑似把文件覆盖成了片段，将导致已写内容丢失。\n`
+            + `若确要全量替换：请先 read_file 回读原文件，确保新内容以原文件首行为开头、包含全部逻辑后再覆盖；\n`
+            + `若是定点修改请用 edit_file；若是续写请用 append:true。不要用一个片段覆盖整个文件。`,
+        };
+      }
+    }
+
     try {
       await mkdir(dirname(abs), { recursive: true });
       if (append) {
-        try {
-          existing = await readFile(abs, 'utf8');
-        } catch {
-          existing = '';
-        }
         // P0 硬防线：完整文档禁止任何 append
         if (isCompleteDocument(path, existing)) {
           return {

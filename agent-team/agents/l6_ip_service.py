@@ -200,6 +200,7 @@ def run_logic_22(data, llm=None):
 
 class EnterpriseDiagnosisAgent(BaseAgent):
     module_id = "22"
+    scope_module_id = "22"
     name = "企业实况诊断官"
     layer = "L6"
     priority = "P0"
@@ -296,6 +297,7 @@ def run_logic_23(data, llm=None):
 
 class PartnershipArchitectAgent(BaseAgent):
     module_id = "23"
+    scope_module_id = "23"
     name = "合伙机制架构师"
     layer = "L6"
     priority = "P0"
@@ -393,6 +395,7 @@ def run_logic_24(data, llm=None):
 
 class OrgExecutionCoachAgent(BaseAgent):
     module_id = "24"
+    scope_module_id = "24"
     name = "组织落地教练"
     layer = "L6"
     priority = "P0"
@@ -481,6 +484,7 @@ def run_logic_25(data, llm=None):
 
 class FamilyIsolationAdvisor(BaseAgent):
     module_id = "25"
+    scope_module_id = "25"
     name = "家业风险隔离顾问"
     layer = "L6"
     priority = "P0"
@@ -566,6 +570,7 @@ def run_logic_26(data, llm=None):
 
 class HealthWealthPlanner(BaseAgent):
     module_id = "26"
+    scope_module_id = "26"
     name = "健康财富规划师"
     layer = "L6"
     priority = "P0"
@@ -653,6 +658,7 @@ def run_logic_27(data, llm=None):
 
 class WealthInheritanceAdvisor(BaseAgent):
     module_id = "27"
+    scope_module_id = "27"
     name = "财富传承顾问"
     layer = "L6"
     priority = "P1"
@@ -735,6 +741,7 @@ def run_logic_28(data, llm=None):
 
 class ServiceMatcher(BaseAgent):
     module_id = "28"
+    scope_module_id = "28"
     name = "服务匹配官"
     layer = "L6"
     priority = "P0"
@@ -830,6 +837,7 @@ def run_logic_29(data, llm=None):
 
 class LifelongEscortKeeper(BaseAgent):
     module_id = "29"
+    scope_module_id = "29"
     name = "终身陪跑管家"
     layer = "L6"
     priority = "P0"
@@ -924,6 +932,7 @@ def run_logic_30(data, llm=None):
 
 class AiEfficiencyArchitect(BaseAgent):
     module_id = "30"
+    scope_module_id = "30"
     name = "AI降本增效架构师"
     layer = "L6"
     priority = "P1"
@@ -1018,6 +1027,7 @@ def run_logic_31(data, llm=None):
 
 class CaseWitnessOfficer(BaseAgent):
     module_id = "31"
+    scope_module_id = "31"
     name = "案例见证官"
     layer = "L6"
     priority = "P1"

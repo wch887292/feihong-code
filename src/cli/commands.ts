@@ -91,7 +91,8 @@ export type ManagementCommand =
   | { kind: 'logout' }
   | { kind: 'accounts' }
   | { kind: 'account-password'; phone?: string; oldPassword?: string; newPassword?: string }
-  | { kind: 'models'; action: 'discover'; providerId?: string };
+  | { kind: 'models'; action: 'discover'; providerId?: string }
+  | { kind: 'capabilities'; json: boolean; query?: string; toolName?: string };
 
 export interface ParsedArgs {
   flags: {
@@ -158,6 +159,10 @@ export interface ParsedArgs {
     project?: string;
     /** creds set/unset：环境作用域（--env <scope>，对标 Codex SecretScope.Environment） */
     env?: string;
+    /** capabilities: 按关键词过滤（工具名 + description 大小写不敏感） */
+    query?: string;
+    /** capabilities: 指定工具名称，输出完整 jsonSchema */
+    tool?: string;
   };
   /** 单命令模式下的需求文本（首个非 flag 参数） */
   command?: string;
@@ -191,6 +196,10 @@ const FLAG_SPECS: Record<string, FlagSpec> = {
   lang: { kind: 'str', key: 'lang' },
   'context-file': { kind: 'str', key: 'contextFile' },
   model: { kind: 'str', key: 'model' },
+  /** capabilities: 按关键词过滤（工具名 + description 大小写不敏感） */
+  query: { kind: 'str', key: 'query' },
+  /** capabilities: 指定工具名称，输出完整 jsonSchema */
+  tool: { kind: 'str', key: 'tool' },
   'max-tasks': { kind: 'int', min: 1, key: 'maxTasks' },
   'max-retries': { kind: 'int', min: 0, key: 'maxRetries' },
   'max-iterations': { kind: 'int', min: 1, key: 'maxIterations' },
@@ -398,6 +407,13 @@ const MANAGE_BUILDERS: Record<string, ManageBuilder> = {
     kind: 'models',
     action: rest[0] === 'discover' ? 'discover' : 'discover',
     providerId: rest[1],
+  }),
+  capabilities: ({ flags, rest }) => ({
+    kind: 'capabilities',
+    json: !!flags.json,
+    query: flags.query,
+    // --tool <name> 走 flags.tool；同时兼容位置参数写法 capabilities <name>
+    toolName: flags.tool ?? rest[0],
   }),
 };
 

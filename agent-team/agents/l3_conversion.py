@@ -69,6 +69,7 @@ def run_logic_02(data, llm=None):
 
 class FollowUpAgent(BaseAgent):
     module_id = "02"
+    scope_module_id = "02"
     name = "AI销售跟进销冠"
     layer = "L3"
     priority = "P0"
@@ -149,6 +150,7 @@ def run_logic_04(data, llm=None):
 
 class ChatAnalysisAgent(BaseAgent):
     module_id = "04"
+    scope_module_id = "04"
     name = "客户聊天成交分析官"
     layer = "L3"
     priority = "P0"
@@ -228,6 +230,7 @@ def run_logic_09(data, llm=None):
 
 class TieringAgent(BaseAgent):
     module_id = "09"
+    scope_module_id = "09"
     name = "私域客户分层跟进官"
     layer = "L3"
     priority = "P0"

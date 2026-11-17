@@ -59,6 +59,7 @@ def run_logic_05(data, llm=None):
 
 class ViralRadarAgent(BaseAgent):
     module_id = "05"
+    scope_module_id = "05"
     name = "同行爆款雷达"
     layer = "L2"
     priority = "P2"
@@ -136,6 +137,7 @@ def run_logic_12(data, llm=None):
 
 class VideoScriptAgent(BaseAgent):
     module_id = "12"
+    scope_module_id = "12"
     name = "老板短视频获客脚本官"
     layer = "L2"
     priority = "P1"
@@ -201,6 +203,7 @@ def run_logic_13(data, llm=None):
 
 class BloggerTeardownAgent(BaseAgent):
     module_id = "13"
+    scope_module_id = "13"
     name = "博主账号深度拆解官"
     layer = "L2"
     priority = "P2"
@@ -282,6 +285,7 @@ def run_logic_14(data, llm=None):
 
 class AutoEditorAgent(BaseAgent):
     module_id = "14"
+    scope_module_id = "14"
     name = "AI短视频自动剪辑师"
     layer = "L2"
     priority = "P1"
@@ -362,6 +366,7 @@ def run_logic_15(data, llm=None):
 
 class GzhPublisherAgent(BaseAgent):
     module_id = "15"
+    scope_module_id = "15"
     name = "公众号自动运营发布官"
     layer = "L2"
     priority = "P1"

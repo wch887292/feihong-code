@@ -8,6 +8,7 @@
   1) 兜底路径：所有 run_logic 在 llm=None 时静默回落 fallback，绝不崩溃。
   2) 系统字段铁律：即便 LLM 故意返回错误的 handoff_to / 编造 planned_at/date，
      代码也必须强制覆盖为 SPEC 固化值，链路不断、时间戳不污染。
+  3) 能力边界：真实员工走完整 execute 流程时，禁区词必被拦截、正常输入必带出顶层「能力边界」。
 
 用法：python verify_employees.py
 """
@@ -228,15 +229,79 @@ def pass_kb():
     return fail
 
 
+def pass_scope():
+    """Pass E：能力边界越界拦截（真实员工走完整 execute 流程，而非直调 run_logic）。"""
+    print("═══ Pass E：能力边界越界拦截 ═══")
+    from core.task import Task
+    from agents.capability_scope import SCOPES
+
+    cls_map = {c.module_id: c for c in get_agent_classes()}
+    # 仅选 input_schema 全为字符串字段的员工，避免误触 list 类型校验
+    probe = ["18", "22", "23"]  # L0 指挥 / L6 诊断 / L6 高后果（need_human=True）
+    fail = 0
+    total = 0
+    for mid in probe:
+        cls = cls_map[mid]
+        scope = SCOPES[mid]
+        kw = scope["forbidden_keywords"][0]
+        agent = cls(llm=None)
+
+        # 1) 越界输入：必须拦截，且不得产出业务字段
+        total += 1
+        bad_data = sample_input(cls)
+        for k, v in list(bad_data.items()):
+            if isinstance(v, str) and k != "knowledge_context":
+                bad_data[k] = f"{v} {kw}"
+                break
+        try:
+            out_bad = agent.execute(Task(task_type="scope_e2e", module_id=mid, input_json=bad_data))
+            ok_bad = (out_bad.get("scope_violation") is True
+                      and out_bad.get("in_scope") is False
+                      and bool(out_bad.get("handoff_to"))
+                      and "知识依据" not in out_bad)
+        except Exception as e:  # noqa: BLE001
+            ok_bad = False
+            out_bad = {"error": f"{type(e).__name__}: {e}"}
+        if ok_bad:
+            print(f"  ✅ {mid} {cls.name:<16} 越界已拦截 → {out_bad.get('handoff_to')}（命中「{kw}」）")
+        else:
+            print(f"  ❌ {mid} 越界未被拦截：{str(out_bad)[:140]}")
+            fail += 1
+
+        # 2) 正常输入：必须放行，且顶层带出「能力边界」
+        total += 1
+        try:
+            out_ok = agent.execute(Task(task_type="scope_e2e", module_id=mid,
+                                        input_json=sample_input(cls)))
+            bd = out_ok.get("能力边界")
+            ok_ok = (not out_ok.get("scope_violation")
+                     and isinstance(bd, dict)
+                     and bd.get("in_scope") is True
+                     and bd.get("need_human") == scope["need_human"]
+                     and isinstance(bd.get("compliance_redlines"), list))
+        except Exception as e:  # noqa: BLE001
+            ok_ok = False
+            out_ok = {"error": f"{type(e).__name__}: {e}"}
+        if ok_ok:
+            print(f"  ✅ {mid} {cls.name:<16} 正常放行且顶层带出能力边界")
+        else:
+            print(f"  ❌ {mid} 正常输入异常：{str(out_ok)[:140]}")
+            fail += 1
+
+    print(f"  → Pass E：{total-fail}/{total} 通过\n")
+    return fail
+
+
 if __name__ == "__main__":
     f1 = pass_fallback()
     f2 = pass_override()
     f3 = pass_malformed()
     f4 = pass_kb()
-    total = f1 + f2 + f3 + f4
+    f5 = pass_scope()
+    total = f1 + f2 + f3 + f4 + f5
     print("═══ 结论 ═══")
     if total == 0:
-        print("✅ 全部验证通过：兜底路径健康 / 系统字段铁律生效 / 类型校验拦截畸形输入 / 知识库注入溯源可用。")
+        print("✅ 全部验证通过：兜底路径健康 / 系统字段铁律生效 / 类型校验拦截畸形输入 / 知识库注入溯源可用 / 能力边界越界可拦截。")
         sys.exit(0)
     else:
         print(f"❌ 发现 {total} 个问题，需修复。")

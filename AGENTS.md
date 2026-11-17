@@ -53,8 +53,17 @@
 ## 六、交付前验证清单
 
 - [ ] `npm run build` 无错误
+- [ ] `npm test` 全量通过（当前约 70 秒，不得跳过）
+- [ ] `npm run check:catalog` 与 `npm run check:version` 通过
+- [ ] `npm run verify` 全链路全绿，并把每条真实退出码写进交付报告
 - [ ] 服务启动后 health 接口正常
 - [ ] 10 个 MCP 服务器全部在线（/api/mcp/tools）
 - [ ] 模型 providers 正确加载（loadConfig 不抛异常）
 - [ ] 关键功能端到端验证（聊天、技能调用、MCP 工具调用）
 - [ ] 日志无未处理异常
+
+## 七、CLI 命令语义（agent 必读）
+
+- `fhcode capabilities` = **能力清单**：只读列出当前注册的工具，默认输出紧凑索引（工具名 + 单行摘要 + version + catalogVersion，≤4KB）；`--json` 输出机器可读 JSON，`--query <kw>` 按工具名与描述过滤，`--tool <name>` 才给该工具完整 jsonSchema。纯读零副作用，供 agent 做能力发现。
+- `fhcode manifest verify` = **会话检查点内容指纹校验**：用于恢复与校验会话检查点，与能力清单没有任何关系。
+- **两者语义不同，禁止互相代替**；`capabilities` 为新增命令，`manifest` 保持向后兼容，不得删除或改名。

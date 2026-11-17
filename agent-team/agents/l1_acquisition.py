@@ -73,6 +73,7 @@ def run_logic_01(data, llm=None):
 
 class LeadRadarAgent(BaseAgent):
     module_id = "01"
+    scope_module_id = "01"
     name = "AI获客线索雷达"
     layer = "L1"
     priority = "P0"
@@ -136,6 +137,7 @@ def run_logic_03(data, llm=None):
 
 class CommentOpportunityAgent(BaseAgent):
     module_id = "03"
+    scope_module_id = "03"
     name = "评论区商机识别官"
     layer = "L1"
     priority = "P1"
@@ -208,6 +210,7 @@ def run_logic_06(data, llm=None):
 
 class DailyTopicAgent(BaseAgent):
     module_id = "06"
+    scope_module_id = "06"
     name = "每日精准获客选题官"
     layer = "L1"
     priority = "P1"
@@ -274,6 +277,7 @@ def run_logic_07(data, llm=None):
 
 class ForeignTradeAgent(BaseAgent):
     module_id = "07"
+    scope_module_id = "07"
     name = "AI外贸开发客户员工"
     layer = "L1"
     priority = "P2"
@@ -332,6 +336,7 @@ def run_logic_08(data, llm=None):
 
 class XiaohongshuAgent(BaseAgent):
     module_id = "08"
+    scope_module_id = "08"
     name = "小红书精准获客员工"
     layer = "L1"
     priority = "P2"

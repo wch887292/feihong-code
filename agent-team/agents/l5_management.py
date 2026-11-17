@@ -119,6 +119,7 @@ def run_logic_11(data, llm=None):
 
 class DispatcherAgent(BaseAgent):
     module_id = "11"
+    scope_module_id = "11"
     name = "一人公司AI员工调度官"
     layer = "L5"
     priority = "基建"

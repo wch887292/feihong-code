@@ -21,10 +21,16 @@ import type { ChatMessage, ChatResponse } from '../models/model.interface';
 import type { CapabilityTag } from '../shared/types';
 import type { EventLog } from '../runtime/event-log';
 import type { ToolGuard } from '../tools/tool.interface';
-import type { SandboxMode, SandboxRules } from '../tools/sandbox';
-import type { HookConfig } from '../runtime/hooks';
 import type { SessionStore } from '../runtime/session-store';
 import type { SessionCheckpoint, SessionStatus } from '../runtime/session-persist';
+// S1 步骤2b：跨层共享中性类型迁移至 core/orchestrator-port，此处 re-export 保持向后兼容
+import type {
+  OrchestratorSecurity,
+  OrchestratorEvent,
+  ResumeContext,
+  OrchestratorPort,
+} from '../core/orchestrator-port';
+export type { OrchestratorSecurity, OrchestratorEvent, ResumeContext } from '../core/orchestrator-port';
 import { buildSystemPrompt } from './self-awareness';
 import { planTask } from './planner';
 import { buildRepoInstructionsPrompt, buildSpecContextPrompt, scopedInstructionsFor } from './repo-context';
@@ -248,33 +254,6 @@ export const COMPLETION_PROTOCOL_PROMPT = `\n\n## 任务完成协议（必须遵
   + `- 执行期间每一轮都必须调用工具推进任务（write_file / run_shell / read_file 等），禁止只输出计划性或说明性文字。\n`
   + `- 全部完成后，最后一条回复**不要调用任何工具**，且必须以「FINAL:」开头输出成果总结；此后任务即结束。`;
 
-export interface OrchestratorSecurity {
-  shellAllowlist: string[];
-  /** P0-C：shell 前缀黑名单（FH_SHELL_DENY，优先级高于白名单） */
-  shellDenylist?: string[];
-  requireApproval: boolean;
-  /** P0-2：沙箱模式（缺省 workspace-write） */
-  sandboxMode?: SandboxMode;
-  /** P0-2：网络域名规则 */
-  networkRules?: SandboxRules;
-  /** P2-1：hooks 确定性控制 */
-  hooks?: HookConfig[];
-}
-
-/**
- * P0-1 流式事件：编排器关键节点的实时事件流，CLI 可据此增量打印到 stdout。
- * 不引入任何渲染逻辑，事件与展示解耦（后续 TUI 可复用同一事件流）。
- */
-export type OrchestratorEvent =
-  | { type: 'model.response'; provider: string; model: string; content: string; toolCalls: string[] }
-  | { type: 'tool.call'; name: string; args: Record<string, unknown> }
-  | { type: 'tool.result'; name: string; ok: boolean; output: string }
-  | { type: 'self-heal'; category: string; iteration: number; strategy?: 'bypass-and-continue' | 'reflect-retry' | 'loop-break' | 'loop-break-fortified' | 'text-only-nudge' | 'no-progress-warn' | 'no-progress-abort' | 'model-rotated' | 'stall-warn' | 'stall-abort' }
-  | { type: 'context.compact'; originalLength: number; compressedLength: number }
-  | { type: 'steer'; message: string }
-  | { type: 'plan'; steps: string[] }
-  | { type: 'session.end'; iterations: number; costUsd: number; ok: boolean };
-
 export interface OrchestratorDeps {
   router: ModelRouter;
   tools: ToolRegistry;
@@ -330,14 +309,6 @@ export interface OrchestratorDeps {
   };
 }
 
-/** M3 resume 上下文：携带已完成的对话与计数，避免重复执行 */
-export interface ResumeContext {
-  messages: ChatMessage[];
-  iterations: number;
-  costUsd: number;
-  touchedFiles: string[];
-}
-
 export interface RunResult {
   ok: boolean;
   finalAnswer: string;
@@ -359,7 +330,7 @@ export interface RunResult {
   };
 }
 
-export class Orchestrator {
+export class Orchestrator implements OrchestratorPort {
   constructor(private readonly deps: OrchestratorDeps) {}
 
   /** 成功工具调用结果缓存：key = toolName + JSON.stringify(args)，防止模型重复调用相同工具 */
@@ -384,8 +355,14 @@ export class Orchestrator {
   /** 语义级碎步空转计数（P0 缺陷一）：探测类调用不清零，实质进展才清零 */
   private stallStreak = 0;
   private stallWarned = false;
+  /** 本次 run 是否曾取得过实质进展（2026-11-14 收尾自检误熔断修复）。
+   *  为 true 后纯只读收尾自检不再累积 stallStreak；每次 run 重置。 */
+  private everAdvanced = false;
   /** 文件内容哈希采样窗口：path -> 上次 digest，用于识别反复读写但内容无净变化 */
   private fileDigestWindow = new Map<string, string>();
+  /** 单文件累计触达次数（2026-11-14 空转盲区修复）：用于识别「反复改写同一文件」的打转。
+   *  超过 CHURN_CAP 后该文件的改写不再算作进展，避免 stall 连击被反复清零、真正的交付物却一直没写完。 */
+  private fileTouchCount = new Map<string, number>();
 
   async run(goal: string, resume?: ResumeContext): Promise<RunResult> {
     // OTLP 根 span：任务边界。已启用则创建 span 并上报；未启用则透传，零开销
@@ -420,9 +397,11 @@ export class Orchestrator {
     this.noProgressWarned = false;
     this.stallStreak = 0;
     this.stallWarned = false;
+    this.everAdvanced = false;
     this.excludedProviders.clear();
     this.fileFailHits.clear();
     this.fileDigestWindow.clear();
+    this.fileTouchCount.clear();
 
     let messages: ChatMessage[];
     let loadedExperiences: Experience[] = [];
@@ -898,23 +877,41 @@ ${toolHint}
       const roundCalls = (msg as any).toolCalls ?? (msg as any).tool_calls ?? [];
       const primary = Array.isArray(roundCalls) && roundCalls.length > 0 ? roundCalls[0] : null;
       const primaryName = String(primary?.name ?? primary?.function?.name ?? '');
-      const isProbe = /^(read_file|list_dir|grep|search|glob|find|tree)$/.test(primaryName);
+      // 提前取出本轮主调用的命令文本，供「探测类 run_shell」判定归并到 isProbe
+      const primaryCmd = primaryName === 'run_shell'
+        ? String(primary?.arguments?.command ?? primary?.function?.arguments?.command ?? '')
+        : '';
+      // 2026-11-14 修复：run_shell 跑 git status / log / remote、type、dir 等只读自检，
+      // 语义上等同于探测类调用。旧逻辑只按工具名判 isProbe，导致收尾自检被当成「非探测但未进展」
+      // 一路累积到 14 轮误熔断。归并后收尾阶段才能被 everAdvanced 正确识别。
+      const isProbe = /^(read_file|list_dir|grep|search|glob|find|tree)$/.test(primaryName)
+        || (primaryName === 'run_shell' && !isProgressiveShellCommand(primaryCmd));
+      // 2026-11-14 修复空转盲区：反复改「同一个已完成的文件」（如本次 battle 任务里模型反复
+      // edit match.html）每次都产生新 digest，旧逻辑把它当「实质进展」从而把 stall 连击清零，
+      // 导致真正的交付物始终没写完却永不熔断。这里对同一文件累计触达次数，超过阈值(CHURN_CAP)
+      // 后的反复改写不再算作进展，让 stall 连击能正常累积到熔断。
       let advanced = false;
+      const CHURN_CAP = 5;
       if (touchedFiles.length > touchedBeforeRound) {
         for (const fp of touchedFiles.slice(touchedBeforeRound)) {
           const digest = fileContentDigest(join(cwd, fp));
-          if (this.fileDigestWindow.get(fp) !== digest) {
+          const prev = this.fileDigestWindow.get(fp);
+          const touches = (this.fileTouchCount.get(fp) ?? 0) + 1;
+          this.fileTouchCount.set(fp, touches);
+          if (prev !== digest) {
             this.fileDigestWindow.set(fp, digest);
-            advanced = true;
+            // 仅前 CHURN_CAP 次触达算「进展」，之后视为原地打转
+            if (touches <= CHURN_CAP) advanced = true;
           }
         }
       }
       if (!advanced && primaryName === 'run_shell') {
-        const cmd = String(primary?.arguments?.command ?? primary?.function?.arguments?.command ?? '');
-        advanced = isProgressiveShellCommand(cmd) && roundErrors === 0;
+        advanced = isProgressiveShellCommand(primaryCmd) && roundErrors === 0;
       }
       if (!advanced && (!Array.isArray(roundCalls) || roundCalls.length === 0)) advanced = true;
-      this.stallStreak = advanceStallStreak(this.stallStreak, { toolName: primaryName, isProbe, advanced });
+      // 一旦任务取得过实质进展，后续纯只读收尾自检不再累积 stallStreak（详见 stall-detector.ts）
+      if (advanced) this.everAdvanced = true;
+      this.stallStreak = advanceStallStreak(this.stallStreak, { toolName: primaryName, isProbe, advanced }, this.everAdvanced);
       if (advanced) this.stallWarned = false;
       const verdict = stallVerdict(this.stallStreak);
       if (verdict === 'abort') {

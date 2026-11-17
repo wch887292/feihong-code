@@ -1,6 +1,5 @@
 /**
  * 飞虹 Code (对标 Muse Code · 自研内核)
- * FH-BOUNDARY-EXEMPT: S1-步骤2 解耦 agent/orchestrator 后必须移除本豁免
  * 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹
  *
  * B1 架构治理(2026-09-27)：任务执行核心（中性模块）。
@@ -44,11 +43,11 @@ import {
 import { registerPuaHooks } from '../skills/pua-hooks';
 import { runSkillHooks } from '../runtime/hooks';
 import {
-  Orchestrator,
+  resolveOrchestratorPortFactory,
   type OrchestratorSecurity,
   type OrchestratorEvent,
   type ResumeContext,
-} from '../agent/orchestrator';
+} from '../core/orchestrator-port';
 import { createLayeredMemory } from '../agent/layered-memory';
 import type { ChatMessage } from '../models/model.interface';
 
@@ -423,7 +422,7 @@ export async function executeTask(goal: string, opts: RunOptions = {}): Promise<
     logger.info('session start hooks injected system prompt', { chars: extraSystemPrompt.length });
   }
 
-  const orchestrator = new Orchestrator({
+  const orchestrator = resolveOrchestratorPortFactory({
     router,
     tools,
     eventLog,
@@ -479,7 +478,7 @@ export async function executeTask(goal: string, opts: RunOptions = {}): Promise<
     }
     // M3 多轮续接：把本轮完整消息历史带回调用方（任务队列持久化后供下一轮 resume）
     const history = session.snapshot().messages;
-    return { ...result, messages: history };
+    return { ...result, logFile: result.logFile ?? '', runId: result.runId ?? runId, messages: history };
   } finally {
     // P0-3：任务结束关闭 MCP 子进程
     await closeMcpClients(mcpClients);
