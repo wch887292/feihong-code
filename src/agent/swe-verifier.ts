@@ -11,26 +11,8 @@ import { runCommand } from '../tools/shell/exec';
 import type { RepoSnapshot } from './repo-reader';
 import type { SweSubTask } from './swe-planner';
 
-export type VerifyStatus = 'pass' | 'fail' | 'skipped';
-
-export interface VerifyStep {
-  name: string;
-  command: string;
-  status: VerifyStatus;
-  exitCode: number;
-  /** 截取后的输出（用于反馈给模型做自愈） */
-  output: string;
-  durationMs: number;
-}
-
-export interface VerifyResult {
-  overall: VerifyStatus;
-  steps: VerifyStep[];
-  /** 合并后的错误摘要（便于自愈注入） */
-  errorSummary: string;
-  durationMs: number;
-  log: string;
-}
+export type { VerifyStatus, VerifyStep, VerifyResult } from '../harness/types';
+import type { VerifyStatus, VerifyStep, VerifyResult } from '../harness/types';
 
 export interface VerifyOptions {
   /** 覆盖默认验证命令（子任务专属 verifyCommand） */

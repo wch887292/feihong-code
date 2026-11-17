@@ -38,7 +38,7 @@
     "eval": "node scripts/eval.mjs",
     "test": "node --test-force-exit --import tsx --import ./tests/helpers/force-offline.mjs --test tests/unit/*.test.ts",
     "test:integration": "node --import tsx --import ./tests/helpers/force-offline.mjs --test tests/integration/*.test.ts",
-    "verify": "npm run typecheck && npm run check:version && npm run check:catalog && npm run build && npm run verify:m4 && npm run verify:m6 && npm run verify:m7 && npm run verify:m8 && npm run verify:m9 && npm run verify:routines && npm run verify:policy",
+    "verify": "npm run typecheck && npm run check:version && npm run check:catalog && npm run build && npm run verify:m4 && npm run verify:m6 && npm run verify:m7 && npm run verify:m8 && npm run verify:m9 && npm run verify:routines && npm run verify:policy && npm run verify:boundary",
     "prepublishOnly": "npm run build",
     "electron": "electron .",
     "electron:dev": "electron .",
@@ -47,7 +47,8 @@
     "electron:pack": "npm run build && electron-builder --dir",
     "security": "node scripts/_security-check.cjs",
     "secret-scan": "node scripts/_secret-scan.cjs",
-    "secret-scan:ci": "node scripts/_secret-scan.cjs"
+    "secret-scan:ci": "node scripts/_secret-scan.cjs",
+    "verify:boundary": "node scripts/check-layer-boundary.mjs"
   },
   "keywords": [
     "ai",

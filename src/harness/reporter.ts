@@ -6,7 +6,7 @@
  * 复刻自 scripts/eval-swebench.mjs buildReport，拆分为独立可插拔实现。
  */
 import type { HarnessReport } from './types';
-import type { VerifyResult } from '../agent/swe-verifier';
+import type { VerifyResult } from './types';
 
 /** 报告器契约：将报告渲染为字符串（markdown / JSON / 其他） */
 export interface HarnessReporter {

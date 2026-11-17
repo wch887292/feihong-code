@@ -4,6 +4,8 @@
  *
  * harness 模块组核心类型：评测实例 / 执行产出 / 验证结果 / 报告。
  * 对齐 SWE-bench 官方实例结构，供加载器、执行器、验证器、报告器共享。
+ * S1（2026-11-17）：VerifyStatus / VerifyStep / VerifyResult 从 agent/swe-verifier
+ * 下沉到本文件，决策层 re-export 保持兼容，执行层不再反向依赖 agent 模块。
  */
 
 /** 一个编码/修复评测实例（对齐 SWE-bench 字段） */
@@ -76,4 +78,26 @@ export interface HarnessReport {
   meta: HarnessMeta;
   results: HarnessResult[];
   summary: HarnessSummary;
+}
+
+/** 单步验证状态（S1 下沉：原定义于 agent/swe-verifier） */
+export type VerifyStatus = 'pass' | 'fail' | 'skipped';
+
+/** 单步验证记录 */
+export interface VerifyStep {
+  name: string;
+  command: string;
+  status: VerifyStatus;
+  exitCode: number;
+  output: string;
+  durationMs: number;
+}
+
+/** 验证结果（S1 下沉：原定义于 agent/swe-verifier） */
+export interface VerifyResult {
+  overall: VerifyStatus;
+  steps: VerifyStep[];
+  errorSummary: string;
+  durationMs: number;
+  log: string;
 }
