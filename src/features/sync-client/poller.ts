@@ -1,6 +1,6 @@
 /**
- * 飞虹 Code (对标 Muse Code · 自研内核)
- * 晋江市飞虹智科技企业管理有限公司 / 飞虹智研发中心 / 负责人：吴赐虹
+ * 虹启智 Code (对标 Muse Code · 自研内核)
+ * 晋江市虹启智信息咨询工作室 / 飞扬研发中心 / 负责人：吴赐虹
  *
  * sync-client 轮询器：从 sync-server 认领远程下发的 goal 并执行
  * 协议对齐 sync-server 阶段一（docs/sync-protocol.md）：

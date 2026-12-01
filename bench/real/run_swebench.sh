@@ -175,10 +175,20 @@ print(done, resolved, len(evaluated), round(rate,1))
 i=$START
 end=$((START+MAX))
 while [ "$i" -lt "$end" ]; do
-  iid=$("$PY" "$HELP" instance "$i" instance_id)
-  repo=$("$PY" "$HELP" instance "$i" repo)
-  commit=$("$PY" "$HELP" instance "$i" base_commit)
-  ftps_raw=$("$PY" "$HELP" instance "$i" FAIL_TO_PASS)
+  # 2026-11-26 修复（dofork errno 11）：原每轮实例连续 fork 4 次 Python 子进程
+  # （instance instance_id / repo / base_commit / FAIL_TO_PASS），Git Bash 在
+  # 资源紧张时 dofork 失败（Resource temporarily unavailable）导致整轮终止。
+  # 改为单次 inst 子命令一次性输出全部字段，用 read 按行切分，fork 次数 4->1。
+  inst_line=""
+  while IFS=$'\t' read -r _k _v; do
+    case "$_k" in
+      instance_id) iid="$_v" ;;
+      repo) repo="$_v" ;;
+      base_commit) commit="$_v" ;;
+      FAIL_TO_PASS) ftps_raw="$_v" ;;
+    esac
+  done < <("$PY" "$HELP" inst "$i" 2>/dev/null)
+  [ -z "${iid:-}" ] && { echo "    WARN: inst parse failed (skip)"; i=$((i+1)); continue; }
   echo "------------------------------------------------------------"
   echo "[$i] $iid  ($repo @ ${commit:0:12})"
 

@@ -1,4 +1,4 @@
-// 飞虹 Code 综合冒烟测试（smoke test）
+// 虹启智 Code 综合冒烟测试（smoke test）
 // 覆盖：健康检查 / 认证 / 核心引擎回归 / 修复API(8模块) / 前端资源 / SWE harness
 import { createRequire } from 'module';
 import fs from 'fs';

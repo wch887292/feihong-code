@@ -1,14 +1,14 @@
 #!/usr/bin/env node
 /**
- * 飞虹 Code · 浏览器 MCP 服务器（工具提供侧，stdio）
- * 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹
+ * 虹启智 Code · 浏览器 MCP 服务器（工具提供侧，stdio）
+ * 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹
  *
- * 作用：把本机 Microsoft Edge（Chromium 内核）的网页自动化能力作为 MCP 工具暴露给飞虹 Code。
+ * 作用：把本机 Microsoft Edge（Chromium 内核）的网页自动化能力作为 MCP 工具暴露给虹启智 Code。
  *       让智能体能够"打开网页 / 截图取证 / 取 HTML 文本 / 点击填充 / 执行 JS / 读控制台"，
  *       从而验证它改出来的前端效果，形成"改代码 → 跑起来 → 看效果 → 再修"的闭环。
  *
  * 依赖：puppeteer-core（仅 JS，无需下载浏览器；本机已有 Edge）。
- * 传输：MCP stdio（JSON-RPC 2.0, NDJSON），与飞虹 Code 的 McpClient 对齐（protocolVersion 2024-11-05）。
+ * 传输：MCP stdio（JSON-RPC 2.0, NDJSON），与虹启智 Code 的 McpClient 对齐（protocolVersion 2024-11-05）。
  *
  * 为什么是独立 stdio 服务器（而非桥+socket 两层）：
  *   浏览器自动化完全可在被 spawn 的子进程内完成（puppeteer 直接驱动 Edge），

@@ -1,6 +1,6 @@
 /**
  * P1.1 createAgentSession 工厂 + P3 steer 注入集成测试
- * 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹
+ * 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹
  */
 import { test } from 'node:test';
 import assert from 'node:assert/strict';

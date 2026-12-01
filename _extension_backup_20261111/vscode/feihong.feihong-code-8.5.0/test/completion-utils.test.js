@@ -1,6 +1,6 @@
 'use strict';
 /**
- * 飞虹 Code 扩展补全纯函数单测（P4-1）
+ * 虹启智 Code 扩展补全纯函数单测（P4-1）
  * 运行：node --test vscode-extension/test/completion-utils.test.js
  */
 const { test } = require('node:test');

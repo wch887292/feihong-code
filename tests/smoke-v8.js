@@ -1,4 +1,4 @@
-// 飞虹 Code v8.0 三项改进冒烟测试
+// 虹启智 Code v8.0 三项改进冒烟测试
 // 用法: node tests/smoke-v8.js [--only=sqlite|docker|honcho]
 const { getStore } = require('../dist/shared/sqlite-store.js');
 const { DockerSandbox } = require('../dist/tools/docker-sandbox.js');
@@ -85,7 +85,7 @@ async function testHoncho() {
   check('用户画像', profile.name === '吴先生' && profile.preferences?.style === '结构化', JSON.stringify(profile));
 
   honcho.rememberFact('我偏好结构化输出和数字列表');
-  honcho.rememberFact('我常使用飞虹 Code 开发');
+  honcho.rememberFact('我常使用虹启智 Code 开发');
   const mems = honcho.listMemories();
   check('事实记忆（重要度排序）', mems.length >= 2 && mems[0].importance >= 0.5, JSON.stringify(mems.map((m) => m.importance)));
 

@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
- * 飞虹 Code (对标 Muse Code · 自研内核)
- * 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹
+ * 虹启智 Code (对标 Muse Code · 自研内核)
+ * 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹
  *
  * P4 端到端验证：三级规则引擎 + 审批收件箱（对 dist 产物，非源码）
  * 用法：node scripts/verify-policy.mjs
@@ -182,5 +182,5 @@ check('V13 审批事件入 M4 hash chain：verifyAudit 全链通过 + 队列文�
 
 console.log('-'.repeat(58));
 console.log(`通过 ${pass} 项，失败 ${fail} 项`);
-console.log('晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹');
+console.log('晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹');
 process.exit(fail > 0 ? 1 : 0);

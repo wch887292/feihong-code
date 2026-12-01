@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-飞虹 Code（fhcode）MCP Server v1.2（安全加固 + 工具扩面 + 端点修正）
+虹启智 Code（fhcode）MCP Server v1.2（安全加固 + 工具扩面 + 端点修正）
 ================================================================
 v1.2 变更：
   - 【关键修复】DEFAULT_BASE_URL 修正为 fhcode 真实端口 18080
@@ -9,7 +9,7 @@ v1.2 变更：
   - 工具扩面：3 -> 10（新增语义化编程工具 + 任务管理工具）
   - 保留 v1.1 全部安全机制（危险拦截 / 路径穿越 / 审计 / goal 限长）
 
-把底层 fhcode 编程引擎（飞虹 Code，REST API :18080）封装为 MCP 工具，
+把底层 fhcode 编程引擎（虹启智 Code，REST API :18080）封装为 MCP 工具，
 以 http-streamable 方式调用。
 
 架构（单向，fhcode 为底层）：
@@ -279,7 +279,7 @@ def _run_engine(goal, agent_type, workspace_dir="", model_id="", timeout=300):
 # ---------------------------------------------------------------------------
 @mcp.tool()
 def fhcode_health() -> str:
-    """检查底层 fhcode（飞虹 Code）编程引擎服务是否在线、返回版本信息。无需参数。"""
+    """检查底层 fhcode（虹启智 Code）编程引擎服务是否在线、返回版本信息。无需参数。"""
     try:
         r = requests.get(BASE_URL + "/api/health", headers=_base_headers(), timeout=8)
         if r.status_code == 200:
@@ -317,7 +317,7 @@ def fhcode_run(
     model_id: Optional[str] = "",
     timeout: int = 300,
 ) -> str:
-    """调用底层飞虹 Code（fhcode）在真实沙箱中执行工程级编程任务：编写/修改/重构多文件代码、
+    """调用底层虹启智 Code（fhcode）在真实沙箱中执行工程级编程任务：编写/修改/重构多文件代码、
     运行测试与构建、执行命令、排查并修复 bug、做代码审查。当用户需要实际写代码、改工程文件或
     在真实项目里完成开发/排障时使用。
 

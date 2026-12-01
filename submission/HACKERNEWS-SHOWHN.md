@@ -8,7 +8,7 @@ Show HN: fhcode – Terminal AI coding agent with self-evolving healing loop (MI
 
 或中文版：
 ```
-Show HN: 飞虹 Code – 终端 AI 编程智能体，支持自我进化与企业级权限
+Show HN: 虹启智 Code – 终端 AI 编程智能体，支持自我进化与企业级权限
 ```
 
 ## 正文
@@ -16,7 +16,7 @@ Show HN: 飞虹 Code – 终端 AI 编程智能体，支持自我进化与企业
 ```markdown
 Hi HN!
 
-I built fhcode (飞虹 Code) – an open-source terminal AI coding agent that can 
+I built fhcode (虹启智 Code) – an open-source terminal AI coding agent that can 
 self-evolve from failures and supports enterprise RBAC/audit.
 
 Why another AI coding tool? Claude Code and Cursor are great but closed-source 
@@ -78,7 +78,7 @@ A: We're targeting:
 
 **Q: Who's behind this?**
 
-A: Developed by 飞扬企源研发中心 (Feiyang Qiyuan R&D Center), part of 晋江市飞虹智科技企业管理有限公司. We're a AI service company based in Quanzhou, China, focused on helping manufacturing companies adopt AI.
+A: Developed by 飞扬研发中心 (Feiyang R&D Center), part of 晋江市虹启智信息咨询工作室. We're a AI service company based in Quanzhou, China, focused on helping manufacturing companies adopt AI.
 
 ---
 

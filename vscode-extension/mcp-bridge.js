@@ -1,9 +1,9 @@
 #!/usr/bin/env node
 /**
- * 飞虹 Code VS Code 扩展 · MCP stdio 桥
- * 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹
+ * 虹启智 Code VS Code 扩展 · MCP stdio 桥
+ * 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹
  *
- * 角色：被飞虹 Code 的 MCP stdio 客户端 spawn，作为"VS Code 工具源"。
+ * 角色：被虹启智 Code 的 MCP stdio 客户端 spawn，作为"VS Code 工具源"。
  * 本协议层仅做 MCP stdio(JSON-RPC 2.0, NDJSON) <-> 本地 TCP(127.0.0.1:9599) 的转换与转发：
  *   - tools/list  -> 转发 __list_tools__ 到扩展 socket，取回工具清单
  *   - tools/call  -> 转发 { tool, args } 到扩展 socket，取回 { ok, output, error }
@@ -53,7 +53,7 @@ function connectSocket() {
 function socketRequest(tool, args) {
   return new Promise((resolve) => {
     if (!sock || !sockReady) {
-      resolve({ ok: false, error: 'VS Code 扩展未连接：请确认微软 VS Code 已打开且飞虹 Code 扩展已加载（左侧出现「飞虹 Code」图标）。' });
+      resolve({ ok: false, error: 'VS Code 扩展未连接：请确认微软 VS Code 已打开且虹启智 Code 扩展已加载（左侧出现「虹启智 Code」图标）。' });
       return;
     }
     const id = ++sockSeq;

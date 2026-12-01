@@ -1,4 +1,4 @@
-// 飞虹 Code 全库依赖图分析脚本（临时复盘工具）
+// 虹启智 Code 全库依赖图分析脚本（临时复盘工具）
 const fs = require('fs'), path = require('path');
 function walk(dir, out = []) {
   for (const e of fs.readdirSync(dir, { withFileTypes: true })) {

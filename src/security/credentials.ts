@@ -1,6 +1,6 @@
 /**
- * 飞虹 Code (对标 Muse Code · 自研内核)
- * 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹
+ * 虹启智 Code (对标 Muse Code · 自研内核)
+ * 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹
  *
  * 凭据引用机制（对标 DeepSeek Harness credentials seam / Codex secrets scope）：
  *  - 配置文件只写"引用名"（apiKeyEnv），不落明文密钥

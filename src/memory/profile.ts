@@ -1,6 +1,6 @@
 /**
- * 飞虹 Code (对标 Muse Code · 自研内核)
- * 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹
+ * 虹启智 Code (对标 Muse Code · 自研内核)
+ * 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹
  *
  * ④ 业务画像（对标纳米Work「工作记忆跨会话复用」的可视化出口）：
  * 把跨会话沉淀的项目记忆（ProjectMemoryEntry[]）聚合成一张可读的业务画像，
@@ -95,7 +95,7 @@ export function aggregateProfile(entries: ProjectMemoryEntry[]): BusinessProfile
 /** 业务画像 → 控制台可读文本 */
 export function formatProfile(p: BusinessProfile): string {
   const lines: string[] = [];
-  lines.push('飞虹 Code 业务画像（工作记忆跨会话复用 · 对标纳米Work）');
+  lines.push('虹启智 Code 业务画像（工作记忆跨会话复用 · 对标纳米Work）');
   lines.push('================================================');
   if (p.totalTasks === 0) {
     lines.push('暂无项目记忆。完成一次任务后，决策/产物会自动沉淀到这里。');

@@ -1,4 +1,4 @@
-// 飞虹 Code 运行时 API 实测脚本
+// 虹启智 Code 运行时 API 实测脚本
 const BASE = 'http://localhost:8099';
 
 async function test(name, method, path, body) {

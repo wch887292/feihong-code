@@ -1,6 +1,6 @@
 /**
- * 飞虹 Code (对标 Muse Code · 自研内核)
- * 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹
+ * 虹启智 Code (对标 Muse Code · 自研内核)
+ * 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹
  *
  * P2 透明记忆测试（T2.1-T2.6）：可读 / 可编辑 / 可导出 / 脱敏 / round-trip
  * 隔离策略：直接构造 SQLiteStore（临时 dbPath），不触碰全局单例与真实 FH_HOME。
@@ -77,7 +77,7 @@ test('T2.2b exportMarkdown 人类可读：含标题/元信息/条目内容', () 
   try {
     tm.add('Markdown 导出可见内容', 0.7);
     const md = tm.exportMarkdown();
-    assert.ok(md.includes('# 飞虹 Code 透明记忆导出'));
+    assert.ok(md.includes('# 虹启智 Code 透明记忆导出'));
     assert.ok(md.includes('条目数量：1'));
     assert.ok(md.includes('导出时间：'));
     assert.ok(md.includes('Markdown 导出可见内容'));

@@ -1,6 +1,6 @@
 /**
- * 飞虹 Code (对标 Muse Code · 自研内核)
- * 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹
+ * 虹启智 Code (对标 Muse Code · 自研内核)
+ * 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹
  *
  * B1 架构治理(2026-09-27)：任务执行核心（中性模块）。
  * 从 cli/run.ts 下沉 executeTask 及其私有依赖，供 cli 与 web 共同单向引用，
@@ -113,7 +113,7 @@ export function buildDemoSteps(): MockStep[] {
             arguments: {
               path: 'demo-output.txt',
               content:
-                '飞虹 Code 离线闭环验证成功。\n需求 → 模型 → 工具执行 → 结果回填 → 总结，全程无需任何 API key。\n',
+                '虹启智 Code 离线闭环验证成功。\n需求 → 模型 → 工具执行 → 结果回填 → 总结，全程无需任何 API key。\n',
             },
           },
         ],

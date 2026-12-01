@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""skills-manager 执行器（飞虹Code 的"手脚"）。
+"""skills-manager 执行器（虹启智Code 的"手脚"）。
 
-飞虹Code（头脑）通过本脚本驱动 skills-manager-cli，真实地管理中央技能库、
-git 同步、把技能部署/撤除到各编码 agent（含飞虹Code 自身）。
+虹启智Code（头脑）通过本脚本驱动 skills-manager-cli，真实地管理中央技能库、
+git 同步、把技能部署/撤除到各编码 agent（含虹启智Code 自身）。
 
 输入：JSON（--input '...' 或 stdin）
   {"cli": ["skills", "deploy", "xxx", "--agent", "feihong_code"]}   # 透传原生子命令
@@ -26,9 +26,9 @@ CLI_CANDIDATES = [
     r"I:\skills-manager\bin\skills-manager-cli.exe",
 ]
 FH_AGENT_KEY = "feihong_code"
-FH_AGENT_NAME = "飞虹Code"
+FH_AGENT_NAME = "虹启智Code"
 FH_SKILLS_GLOBAL = os.path.normpath(os.path.expanduser("~/.feihong-code/skills"))
-FH_SKILLS_PROJECT = "skills"  # 相对仓库根，与飞虹Code skill-loader.ts 一致
+FH_SKILLS_PROJECT = "skills"  # 相对仓库根，与虹启智Code skill-loader.ts 一致
 DEFAULT_TIMEOUT = 300
 
 
@@ -198,7 +198,7 @@ def build_argv(action, p):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--input")
-    ap.add_argument("--llm", action="store_true", help="兼容 feihongzhi_agents 惯例，本 skill 不用")
+    ap.add_argument("--llm", action="store_true", help="兼容 hongqizhi_agents 惯例，本 skill 不用")
     args = ap.parse_args()
 
     raw = args.input if args.input is not None else sys.stdin.read().strip()

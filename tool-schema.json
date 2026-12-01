@@ -2,9 +2,9 @@
   "name": "feihong-code",
   "version": "8.13.8",
   "description": "Terminal AI Coding Agent — 终端 AI 编程智能体（由 scripts/gen-tool-schema.ts 从运行时工具注册表自动生成）",
-  "generatedAt": "2026-11-11",
-  "sourceRevision": "23e127f",
-  "catalogVersion": "sha256:df51c95debebe3570195056d1004ba3ab89aed7485ed81d90031f11c664a7c16",
+  "generatedAt": "2026-11-19",
+  "sourceRevision": "a305665",
+  "catalogVersion": "sha256:ad7e896fc154e50c1a39521791171c7e17807b9f5a91c2110a404d5e6bd6dcc7",
   "toolCount": 22,
   "tools": [
     {
@@ -435,7 +435,7 @@
     },
     {
       "name": "feihong_agents_submit",
-      "description": "向 AI 员工军团提交任务（需审批）：指定员工编号（1-17）与 JSON 入参。提交后自动执行一轮（LLM 用飞虹模型路由，未配置时 mock）。",
+      "description": "向 AI 员工军团提交任务（需审批）：指定员工编号（1-17）与 JSON 入参。提交后自动执行一轮（LLM 用虹启智模型路由，未配置时 mock）。",
       "parameters": {
         "type": "object",
         "properties": {

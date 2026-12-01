@@ -1,6 +1,6 @@
 @echo off
 rem FHCode web service restart (ASCII-only; unicode-safe via %%~dp0 relative navigation)
-rem Feiyang Qiyuan R&D Center
+rem Feiyang R&D Center
 cd /d "%~dp0.."
 for /f "tokens=5" %%i in ('netstat -ano ^| findstr :8082 ^| findstr LISTENING') do taskkill /PID %%i /F >nul 2>&1
 timeout /t 2 /nobreak >nul

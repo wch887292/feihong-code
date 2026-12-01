@@ -1,6 +1,6 @@
 /**
- * 飞虹 Code (对标 Muse Code · 自研内核)
- * 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹
+ * 虹启智 Code (对标 Muse Code · 自研内核)
+ * 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹
  *
  * 凭据管理命令（对标 dsh credentials seam / Codex secrets scope）：
  *   fhcode creds list                      列出全部凭据引用（含作用域，只显示状态不显示值）
@@ -48,7 +48,7 @@ export async function runCredsCmd(
 ): Promise<void> {
   if (action === 'list') {
     const rows = listCredentials();
-    console.log('飞虹 Code 凭据引用（密钥不落配置文件，存储于 ' + join(resolveAccountHome(), '.credentials.json') + '）');
+    console.log('虹启智 Code 凭据引用（密钥不落配置文件，存储于 ' + join(resolveAccountHome(), '.credentials.json') + '）');
     console.log('  作用域   REF                                          STORED  ENV');
     for (const row of rows) {
       console.log(`  ${row.scope.padEnd(8)} ${row.ref.padEnd(42)} ${row.stored ? '  yes   ' : '  no    '} ${row.env ? 'yes' : 'no'}`);

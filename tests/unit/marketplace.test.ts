@@ -1,6 +1,6 @@
 /**
  * P2-1 分发层地基（marketplace.ts）单元测试
- * 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹
+ * 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹
  *
  * 覆盖：
  *  - isValidSlug：合法/非法 slug 边界（小写字母数字._-、不以 - 开头、长度、拒非字符串）
@@ -84,7 +84,7 @@ test('applyRenames: 空/无 renames 原样返回', () => {
 test('parseMarketplaceManifest: 解析合法清单（含顶层 renames + 插件条目）', () => {
   const manifest = parseMarketplaceManifest({
     name: 'feihong-market',
-    displayName: '飞虹市场',
+    displayName: '虹启智市场',
     description: 'demo market',
     renames: { 'legacy-x': 'legacy-x-v2', 'drop-bad': 'nope!bad' },
     plugins: [
@@ -96,7 +96,7 @@ test('parseMarketplaceManifest: 解析合法清单（含顶层 renames + 插件�
   });
   assert.ok(manifest);
   assert.equal(manifest.name, 'feihong-market');
-  assert.equal(manifest.displayName, '飞虹市场');
+  assert.equal(manifest.displayName, '虹启智市场');
   assert.deepEqual(manifest.renames, { 'legacy-x': 'legacy-x-v2' }); // 非法值 drop-bad 被剔除
   assert.equal(manifest.plugins.length, 2);
   assert.equal(manifest.plugins[0].name, 'alpha');

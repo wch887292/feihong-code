@@ -2,7 +2,7 @@
   "name": "fhcode-sync-server",
   "version": "0.1.0",
   "private": true,
-  "description": "飞虹 Code 跨端同步云端中继服务（阶段一：会话快照 + 远程 goal 队列）",
+  "description": "虹启智 Code 跨端同步云端中继服务（阶段一：会话快照 + 远程 goal 队列）",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",

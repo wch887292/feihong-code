@@ -1,9 +1,9 @@
 // i18n 双语字典
     const I18N = {
       zh: {
-        'app.title_login': '飞虹 Code 控制台',
+        'app.title_login': '虹启智 Code 控制台',
         'app.login_hint': '请输入手机号码直接登录',
-        'app.brand': '飞虹 Code',
+        'app.brand': '虹启智 Code',
         'login.phone_label': '手机号码',
         'login.btn_login': '手机号登录',
         'nav.chat': '💬 对话',

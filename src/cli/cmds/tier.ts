@@ -1,6 +1,6 @@
 /**
- * 飞虹 Code (对标 Muse Code · 自研内核)
- * 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹
+ * 虹启智 Code (对标 Muse Code · 自研内核)
+ * 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹
  *
  * 算力档位命令（对标纳米Work 轻量/省钱/满血）：
  *   fhcode tier                查看当前档位与三档对照
@@ -47,7 +47,7 @@ export async function runTierCmd(action: 'get' | 'set' = 'get', value?: ComputeT
   // get：展示当前锁定状态 + 三档对照
   const fileCfg = loadConfigFile();
   const locked = normalizeTier(process.env.FH_TIER) || normalizeTier(fileCfg?.models?.defaultTier);
-  console.log('飞虹 Code 算力档位（对标纳米Work 轻量 / 省钱 / 满血）');
+  console.log('虹启智 Code 算力档位（对标纳米Work 轻量 / 省钱 / 满血）');
   console.log(`\n可用档位：\n${tierTable()}`);
   if (locked) {
     console.log(`\n当前全局锁定档位：${locked}（${TIERS[locked].label}）`);

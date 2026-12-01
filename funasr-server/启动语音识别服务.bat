@@ -1,10 +1,10 @@
 @echo off
 chcp 65001 >nul
-title 飞虹 Code 本地语音识别服务 (faster-whisper)
+title 虹启智 Code 本地语音识别服务 (faster-whisper)
 
 echo ================================================
-echo   飞虹 Code 本地语音识别服务
-echo   晋江市飞虹智科技企业管理有限公司
+echo   虹启智 Code 本地语音识别服务
+echo   晋江市虹启智信息咨询工作室
 echo ================================================
 echo.
 

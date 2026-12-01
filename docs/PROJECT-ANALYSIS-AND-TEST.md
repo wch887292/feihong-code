@@ -1,4 +1,4 @@
-# 飞虹 Code 项目客观分析与测试说明书
+# 虹启智 Code 项目客观分析与测试说明书
 
 **文档版本**：v2.0
 
@@ -22,13 +22,13 @@
 
 | 维度    | 信息                                                                |
 | ----- | ----------------------------------------------------------------- |
-| 项目名称  | 飞虹 Code（feihong-code）                                             |
+| 项目名称  | 虹启智 Code（feihong-code）                                             |
 | 当前版本  | v7.9.0                                                            |
 | 项目定位  | 终端 AI 编程智能体，对标 Muse Code / Cursor CLI / Claude Code               |
 | 技术栈   | TypeScript + Node.js + Express + Electron + Capacitor             |
 | 源代码规模 | 160+ 源文件，21 个子系统                                                  |
 | 核心依赖  | 5 个（express /monaco-editor/playwright-core /zod/ @capacitor/core） |
-| 开发团队  | 晋江市飞虹智科技企业管理有限公司・飞扬企源研发中心                                         |
+| 开发团队  | 晋江市虹启智信息咨询工作室・飞扬研发中心                                         |
 | 负责人   | 吴赐虹                                                               |
 
 ### 二、技术栈客观评估
@@ -187,7 +187,7 @@
 
 
 
-| Hermes Agent 能力         | 飞虹 Code 实现                 | 完成度  |
+| Hermes Agent 能力         | 虹启智 Code 实现                 | 完成度  |
 | ----------------------- | -------------------------- | ---- |
 | 持久记忆（MEMORY.md/USER.md） | ✅ MemoryManager            | 100% |
 | 自动摘要历史任务                | ✅ digestConversation       | 100% |
@@ -320,7 +320,7 @@
 | SMOKE-005 | GET /api/health 状态码 | 200     | 200     | ✅ 通过 |
 | SMOKE-006 | ok 字段               | true    | true    | ✅ 通过 |
 | SMOKE-007 | version 字段          | 7.9.0   | 7.9.0   | ✅ 通过 |
-| SMOKE-008 | product 字段          | 飞虹 Code | 飞虹 Code | ✅ 通过 |
+| SMOKE-008 | product 字段          | 虹启智 Code | 虹启智 Code | ✅ 通过 |
 | SMOKE-009 | enterprise 字段       | true    | true    | ✅ 通过 |
 | SMOKE-010 | 响应时间                | < 100ms | 14ms    | ✅ 通过 |
 
@@ -332,8 +332,8 @@
 | --------- | ------------- | ----------- | --------------------------- | ---- |
 | SMOKE-011 | GET / 状态码     | 200         | 200                         | ✅ 通过 |
 | SMOKE-012 | Content-Type  | text/html   | text/html; charset=UTF-8    | ✅ 通过 |
-| SMOKE-013 | 页面标题          | 含 "飞虹 Code" | 飞虹 Code 控制台 /fhcode Console | ✅ 通过 |
-| SMOKE-014 | 品牌标识          | 含 "飞虹"      | 包含                          | ✅ 通过 |
+| SMOKE-013 | 页面标题          | 含 "虹启智 Code" | 虹启智 Code 控制台 /fhcode Console | ✅ 通过 |
+| SMOKE-014 | 品牌标识          | 含 "虹启智"      | 包含                          | ✅ 通过 |
 | SMOKE-015 | JS 文件引用       | >= 5 个      | 7 个                         | ✅ 通过 |
 | SMOKE-016 | CSS 文件引用      | >= 1 个      | 1 个                         | ✅ 通过 |
 | SMOKE-017 | Monaco 编辑器    | 已加载         | vendor/monaco/vs/loader.js  | ✅ 通过 |
@@ -619,7 +619,7 @@
 
 ### 16.1 总体结论
 
-**飞虹 Code v7.9.0 冒烟测试全部通过，系统核心功能正常，性能优秀，可以投入使用。**
+**虹启智 Code v7.9.0 冒烟测试全部通过，系统核心功能正常，性能优秀，可以投入使用。**
 
 
 
@@ -649,7 +649,7 @@
 | 角色    | 姓名       | 日期         | 签字 |
 | ----- | -------- | ---------- | -- |
 | 项目负责人 | 吴赐虹      | 2026-09-03 |    |
-| 研发团队  | 飞扬企源研发中心 | 2026-09-03 |    |
+| 研发团队  | 飞扬研发中心 | 2026-09-03 |    |
 | 测试负责人 |          | 2026-09-03 |    |
 
 
@@ -708,9 +708,9 @@ cd android
 
 
 
-* 《飞虹 Code v7.9.0 升级说明书》（docs/UPGRADE-v7.9.0.md）
+* 《虹启智 Code v7.9.0 升级说明书》（docs/UPGRADE-v7.9.0.md）
 
-* 《飞虹 Code 技术说明书》（docs/TECHNICAL-SPECIFICATION.md）
+* 《虹启智 Code 技术说明书》（docs/TECHNICAL-SPECIFICATION.md）
 
 * 项目源代码（src/、app-mobile/、android/）
 

@@ -1,19 +1,19 @@
 #!/usr/bin/env node
 /**
- * 飞虹 Code · Figma 设计稿 MCP 服务器（工具提供侧，stdio）
- * 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹
+ * 虹启智 Code · Figma 设计稿 MCP 服务器（工具提供侧，stdio）
+ * 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹
  *
- * 作用：把 Figma 设计稿的"只读"能力作为 MCP 工具暴露给飞虹 Code，让智能体能够：
+ * 作用：把 Figma 设计稿的"只读"能力作为 MCP 工具暴露给虹启智 Code，让智能体能够：
  *   读取文件结构 / 取指定节点 / 导出节点为图片 / 读取评审评论，
  *   从而把设计稿转化为可理解的结构与素材，辅助"设计 → 代码"的落地。
  *
  * 鉴权：通过环境变量 FIGMA_TOKEN（Figma Personal Access Token）提供，见 https://www.figma.com/developers/api#access-tokens。
- *   未设置 token 时工具调用会返回明确指引，不会崩溃（不影响飞虹 Code 启动）。
+ *   未设置 token 时工具调用会返回明确指引，不会崩溃（不影响虹启智 Code 启动）。
  *
  * 说明：Typora 等"纯 GUI 本地编辑器"没有可编程接口，无法直接桥接为 MCP；
  *       若需本地文档自动化，可用现有的 host_file_* / desktopplus 工具操作 .md 文件替代。
  *
- * 传输：MCP stdio（JSON-RPC 2.0, NDJSON），与飞虹 Code 的 McpClient 对齐（protocolVersion 2024-11-05）。
+ * 传输：MCP stdio（JSON-RPC 2.0, NDJSON），与虹启智 Code 的 McpClient 对齐（protocolVersion 2024-11-05）。
  */
 'use strict';
 const readline = require('readline');
@@ -46,7 +46,7 @@ const TOOLS = [
 
 function needToken() {
   if (!TOKEN) {
-    throw new Error('未配置 FIGMA_TOKEN。请在环境变量中设置 Figma Personal Access Token（https://www.figma.com/developers/api#access-tokens），重启飞虹 Code 后生效。');
+    throw new Error('未配置 FIGMA_TOKEN。请在环境变量中设置 Figma Personal Access Token（https://www.figma.com/developers/api#access-tokens），重启虹启智 Code 后生效。');
   }
 }
 

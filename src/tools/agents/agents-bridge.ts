@@ -1,11 +1,11 @@
 /**
- * 飞虹 Code (对标 Muse Code · 自研内核)
- * 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹
+ * 虹启智 Code (对标 Muse Code · 自研内核)
+ * 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹
  *
- * AI 员工军团桥接层（agent-team · feihongzhi_agents 整合）
+ * AI 员工军团桥接层（agent-team · hongqizhi_agents 整合）
  *
  * 把 Python 实现的「AI 员工军团」CLI（main.py：submit/list-agents/stats/run-once…）
- * 封装为飞虹原生工具，并接入飞虹模型路由：
+ * 封装为虹启智原生工具，并接入虹启智模型路由：
  *   - 从 loadConfig().models.providers 取第一个 openai-compatible（带 apiKey）provider
  *   - 映射为 DOUBAO_API_KEY / DOUBAO_MODEL / DOUBAO_BASE_URL + LLM_PROVIDER=doubao
  *     （agent-team 的 LLM 适配器兼容 OpenAI 接口，火山方舟/OpenAI 兼容端点均可）
@@ -33,7 +33,7 @@ function resolvePython(): string {
   return process.env.FEIHONG_PYTHON || 'python';
 }
 
-/** 从飞虹模型路由取 LLM 环境变量（只取 key 名，不取 key 值回显） */
+/** 从虹启智模型路由取 LLM 环境变量（只取 key 名，不取 key 值回显） */
 export function resolveLlmEnv(): Record<string, string> {
   try {
     const cfg = loadConfig();
@@ -121,7 +121,7 @@ const submitSchema = z.object({
 export const feihongAgentsSubmitTool: Tool = {
   name: 'feihong_agents_submit',
   description:
-    '向 AI 员工军团提交任务（需审批）：指定员工编号（1-17）与 JSON 入参。提交后自动执行一轮（LLM 用飞虹模型路由，未配置时 mock）。',
+    '向 AI 员工军团提交任务（需审批）：指定员工编号（1-17）与 JSON 入参。提交后自动执行一轮（LLM 用虹启智模型路由，未配置时 mock）。',
   jsonSchema: {
     type: 'object',
     properties: {

@@ -1,6 +1,6 @@
 /**
- * 飞虹 Code (对标 Muse Code · 自研内核)
- * 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹
+ * 虹启智 Code (对标 Muse Code · 自研内核)
+ * 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹
  *
  * 从运行时 ToolRegistry 生成 tool-schema.json（v8.6.0 P1 配套修复）。
  * 背景：原 tool-schema.json 编码损坏（UTF-8→GBK 乱码 + 引号被吞，JSON 不合法），

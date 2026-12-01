@@ -1,6 +1,6 @@
 /**
  * 轻量 OpenTelemetry（OTLP 三路，默认关）单元测试
- * 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹
+ * 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹
  *
  * 重点验证「默认轻量、缺 SDK 不 crash」的降级契约：
  *  - 无配置 → loadOtelConfig 回退默认 enabled false；initOtel no-op 返回 false；withSpan 透传

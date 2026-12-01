@@ -1,6 +1,6 @@
 /**
- * 飞虹 Code (对标 Muse Code · 自研内核)
- * 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹
+ * 虹启智 Code (对标 Muse Code · 自研内核)
+ * 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹
  *
  * 透明记忆（v8.6.0 P2 · T2）：可读 / 可编辑 / 可导出。
  * 反 OpenAI dots「记忆不可读、不可导出」的锁定设计——
@@ -111,7 +111,7 @@ export class TransparentMemory {
   exportMarkdown(options: ExportOptions = {}): string {
     const payload = this.buildPayload(options);
     const lines: string[] = [
-      '# 飞虹 Code 透明记忆导出',
+      '# 虹启智 Code 透明记忆导出',
       '',
       `- 导出时间：${payload.exportedAt}`,
       `- 所属用户：${payload.userId}`,

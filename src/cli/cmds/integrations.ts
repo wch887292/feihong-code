@@ -1,6 +1,6 @@
 /**
- * 飞虹 Code (对标 Muse Code · 自研内核)
- * 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹
+ * 虹启智 Code (对标 Muse Code · 自研内核)
+ * 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹
  *
  * 运维/集成命令（doctor / plugin / team / serve）
  * 从 cli/run.ts 抽离（B3 架构治理延续，2026-09-28）。
@@ -240,7 +240,7 @@ export async function runIntegrationsInit(
 ): Promise<void> {
   if (action === 'list' || !type) {
     const templates = listIntegrationTemplates();
-    console.log('📦 飞虹 Code 企业集成预置模板（共 ' + templates.length + ' 个）：\n');
+    console.log('📦 虹启智 Code 企业集成预置模板（共 ' + templates.length + ' 个）：\n');
     const cats: Record<string, string> = { im: '即时通讯桥接', cicd: 'CI/CD 流水线门禁', ticketing: '工单系统对接' };
     for (const c of ['im', 'cicd', 'ticketing'] as const) {
       console.log(`【${cats[c]}】`);
@@ -262,7 +262,7 @@ export async function runIntegrationsInit(
 
   // 特殊处理：Codex 接入状态入口
   if (type === 'codex') {
-    console.log('⚡ 飞虹 Code × OpenAI Codex CLI 接入状态：\n');
+    console.log('⚡ 虹启智 Code × OpenAI Codex CLI 接入状态：\n');
     const available = isCodexInstalled();
     if (!available) {
       console.log('  ❌ Codex CLI 未安装。');

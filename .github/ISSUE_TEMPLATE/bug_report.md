@@ -1,6 +1,6 @@
 ---
 name: Bug 报告
-about: 报告飞虹 Code 的缺陷或异常行为
+about: 报告虹启智 Code 的缺陷或异常行为
 title: "[Bug] "
 labels: bug, needs-triage
 assignees: ''
@@ -24,7 +24,7 @@ assignees: ''
 
 | 项目 | 值 |
 |------|-----|
-| 飞虹 Code 版本 | <!-- 如 v8.0.0，`fhcode --version` 或 /api/health --> |
+| 虹启智 Code 版本 | <!-- 如 v8.0.0，`fhcode --version` 或 /api/health --> |
 | 操作系统 | <!-- 如 Windows 11 / macOS 14 / Ubuntu 22.04 --> |
 | Node.js 版本 | <!-- `node --version` --> |
 | 部署方式 | <!-- 本地 / Docker / 服务器 / 移动端 --> |

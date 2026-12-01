@@ -1,8 +1,8 @@
 /**
- * 飞虹Code 云中转隧道客户端（家里电脑侧常驻）
+ * 虹启智Code 云中转隧道客户端（家里电脑侧常驻）
  * ------------------------------------------------------------
- * 公司：晋江市飞虹智科技企业管理有限公司
- * 中心：飞扬企源研发中心
+ * 公司：晋江市虹启智信息咨询工作室
+ * 中心：飞扬研发中心
  * 负责人：吴赐虹
  * ------------------------------------------------------------
  * 作用：手机 → https://api.klai.top/fhrelay（云端18082）
@@ -182,7 +182,7 @@ function sendRes(id, status, headers, buf) {
 process.on('uncaughtException', (e) => log(`[uncaught] ${e.stack || e.message}`));
 process.on('unhandledRejection', (e) => log(`[rejection] ${e}`));
 
-log('=== 飞虹云中转隧道客户端启动 ===');
+log('=== 虹启智云中转隧道客户端启动 ===');
 ensureSshTunnel();
 setTimeout(() => connectWs(), 2000); // 给 SSH 转发 2 秒建立时间
 setInterval(() => { ensureSshTunnel(); }, 15000); // 兜底巡检

@@ -1,4 +1,4 @@
-// 飞虹 Code 本地直连服务启动器（8082 端口，供手机 App 局域网直连）
+// 虹启智 Code 本地直连服务启动器（8082 端口，供手机 App 局域网直连）
 // 由计划任务 FHDirect8082 调用；令牌从 ~/.feihong-code/web-token.json 读取（服务端持久化），
 // 避免在源码中硬编码敏感值。
 const fs = require('fs');

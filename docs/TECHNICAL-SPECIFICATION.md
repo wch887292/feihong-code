@@ -1,4 +1,4 @@
-# 飞虹 Code 技术说明书
+# 虹启智 Code 技术说明书
 
 **文档版本**：v2.0  
 **发布日期**：2026-09-03  
@@ -10,7 +10,7 @@
 ## 一、项目概述
 
 ### 1.1 产品定位
-飞虹 Code（feihong-code）是一款终端 AI 编程智能体，对标 Muse Code / Cursor CLI / Claude Code，具备多模型路由、企业级 RBAC 审计、全自动 SWE Agent、离线私有化部署等能力。v7.9.0 引入 Hermes Agent 自我进化框架，实现持久记忆、自演化技能、自动化调度三大核心能力。
+虹启智 Code（feihong-code）是一款终端 AI 编程智能体，对标 Muse Code / Cursor CLI / Claude Code，具备多模型路由、企业级 RBAC 审计、全自动 SWE Agent、离线私有化部署等能力。v7.9.0 引入 Hermes Agent 自我进化框架，实现持久记忆、自演化技能、自动化调度三大核心能力。
 
 ### 1.2 核心特性
 | 特性 | 说明 |
@@ -638,9 +638,9 @@ npm run electron:build  # 构建 Windows 安装包
 ```json
 {
   "ok": true,
-  "product": "飞虹 Code",
+  "product": "虹启智 Code",
   "version": "8.11.0",
-  "signature": "晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹",
+  "signature": "晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹",
   "enterprise": true,
   "lang": "zh",
   "wechat": "disabled",
@@ -739,8 +739,8 @@ Authorization: Bearer <FH_WEB_TOKEN>
 ## 十二、联系方式
 
 - **项目负责人**：吴赐虹
-- **研发团队**：晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心
-- **技术支持**：通过飞虹 Code Web 控制台提交反馈
+- **研发团队**：晋江市虹启智信息咨询工作室 · 飞扬研发中心
+- **技术支持**：通过虹启智 Code Web 控制台提交反馈
 
 ---
 
@@ -758,7 +758,7 @@ Authorization: Bearer <FH_WEB_TOKEN>
 | 层 | 组件 | 说明 |
 |---|---|---|
 | 内核 | desktop-touch MCP | 上游 PowerShell 控制器 + CDP 浏览器桥 + `feihong_desktop_*` 工具声明 |
-| 飞虹侧 | `src/tools/desktop/` | 4 个模块：`desktop-guard.ts`（AutoGuard/WindowGuard/TerminalGuard/GuardEvent）· `feihong-win.ts`（winName/winClass/processName 窗口画像）· `desktop.tool.ts`（see/act/verify 3 工具实现）· `index.ts`（`attachDesktopTools`） |
+| 虹启智侧 | `src/tools/desktop/` | 4 个模块：`desktop-guard.ts`（AutoGuard/WindowGuard/TerminalGuard/GuardEvent）· `feihong-win.ts`（winName/winClass/processName 窗口画像）· `desktop.tool.ts`（see/act/verify 3 工具实现）· `index.ts`（`attachDesktopTools`） |
 | 策略 | `enterprise/policy.ts` + `tools/sandbox.ts` | 审批优先决策 + 只读沙箱拦截（`DESKTOP_APPROVAL_TOOLS` 20+1 / `DESKTOP_WRITE_TOOLS` 20+2） |
 
 **工具契约**：
@@ -777,8 +777,8 @@ Authorization: Bearer <FH_WEB_TOKEN>
 **结构**（Python 3.10+ 纯标准库）：`agent-team/{core,agents,llm,skills}/`。
 - `core/`：agent 基类、流程引擎、任务调度（init-db 幂等）、配置；
 - `agents/`：L1-L5 五层 17 员工（l1_acquisition/l2_content/l3_conversion/l4_analysis/l5_management）；
-- `llm/`：飞虹 provider 自动发现（`models.providers` 首个 openai-compatible 带 key 者）+ mock 回退；
-- `skills/`：17 个 SKILL.md + run.py，同时安装到用户级技能目录供飞虹对话直接发现。
+- `llm/`：虹启智 provider 自动发现（`models.providers` 首个 openai-compatible 带 key 者）+ mock 回退；
+- `skills/`：17 个 SKILL.md + run.py，同时安装到用户级技能目录供虹启智对话直接发现。
 
 **桥接契约**（`src/tools/agents/agents-bridge.ts`）：
 - `feihong_agents_list {scope: agents|stats}`：员工清单 / 任务统计（只读，免审批）；

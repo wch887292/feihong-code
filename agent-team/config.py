@@ -26,7 +26,7 @@ def _load_dotenv(path: Path) -> None:
 _load_dotenv(BASE_DIR / ".env")
 
 # 数据存储
-DB_PATH = os.getenv("DB_PATH", str(BASE_DIR / "feihongzhi.db"))
+DB_PATH = os.getenv("DB_PATH", str(BASE_DIR / "hongqizhi.db"))
 
 # LLM
 LLM_PROVIDER = os.getenv("LLM_PROVIDER", "mock")          # mock | openai_compat | doubao

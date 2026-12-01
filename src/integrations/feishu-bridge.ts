@@ -1,6 +1,6 @@
 /**
- * 飞虹 Code (对标 Muse Code · 自研内核)
- * 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹
+ * 虹启智 Code (对标 Muse Code · 自研内核)
+ * 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹
  *
  * 飞书桥接（Feishu/Lark Bridge）：
  *  - 入站：飞书事件订阅（im.message.receive_v1），URL 验证 + 消息接收 + 签名校验 + 解密
@@ -341,7 +341,7 @@ export async function handleFeishuCallback(
 export async function sendFeishuReply(cfg: FeishuBridgeConfig, openId: string, content: string): Promise<void> {
   if (feishuIntegration) {
     await feishuIntegration.sendMessage({
-      title: '飞虹 Code',
+      title: '虹启智 Code',
       content,
       receiver: openId,
     });
@@ -350,7 +350,7 @@ export async function sendFeishuReply(cfg: FeishuBridgeConfig, openId: string, c
   // 降级：直接调用 API
   const feishuCfg: FeishuConfig = { appId: cfg.appId, appSecret: cfg.appSecret, defaultReceiver: openId };
   const integration = new FeishuIntegration(feishuCfg);
-  await integration.sendMessage({ title: '飞虹 Code', content, receiver: openId });
+  await integration.sendMessage({ title: '虹启智 Code', content, receiver: openId });
 }
 
 /** 异步轮询任务结果并推送到飞书 */

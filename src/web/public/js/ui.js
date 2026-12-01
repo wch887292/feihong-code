@@ -288,7 +288,7 @@
       const META = {
         hot: { title: '🔥 热门榜', sub: '综合官方精选与下载量，越靠前越值得一试' },
         downloads: { title: '⬇️ 下载榜', sub: '按累计下载量降序，生态热门技能优先' },
-        featured: { title: '⭐ 官方精选榜', sub: '飞虹 Code 团队推荐的精品技能置顶' },
+        featured: { title: '⭐ 官方精选榜', sub: '虹启智 Code 团队推荐的精品技能置顶' },
       };
       const m = META[rank] || { title: '榜单', sub: '' };
       let html = '<div class="rank-head"><span class="rank-title">' + m.title + '</span><span class="rank-sub">' + m.sub + '</span><span class="rank-count">共 ' + state.market.length + ' 个</span></div>';

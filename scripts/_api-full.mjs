@@ -1,4 +1,4 @@
-// 飞虹 Code 运行时 API 全量实测（带认证）
+// 虹启智 Code 运行时 API 全量实测（带认证）
 const BASE = 'http://127.0.0.1:8099';
 
 async function req(name, method, path, body, token) {

@@ -1,0 +1,14 @@
+{
+  "id": "esp8266-hardware",
+  "name": "ESP8266 硬件开发助手",
+  "version": "1.0.0",
+  "description": "协助 ESP8266 嵌入式开发，提供固件编写、电路设计、调试指导",
+  "permissions": ["read", "write", "execute"],
+  "entry": "scripts/run.mjs",
+  "scripts": {
+    "pre-run": "npm install",
+    "post-run": "npm test"
+  },
+  "dependencies": [],
+  "keywords": ["esp8266", "iot", "embedded", "arduino"]
+}

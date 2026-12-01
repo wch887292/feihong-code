@@ -14,7 +14,7 @@ License: Apache-2.0
 {
   "@context": "https://schema.org",
   "@type": "SoftwareSourceCode",
-  "name": "飞虹 Code (fhcode)",
+  "name": "虹启智 Code (fhcode)",
   "description": "终端 AI 编程智能体，对标 Meta Muse Code / Claude Code / Cursor CLI 等国际同类产品，以自研内核实现差异化。多模型路由、企业级 RBAC/审计/多租户、全自动 SWE Agent、离线私有化。支持 DeepSeek/通义/Ollama/OpenAI 兼容网关。",
   "url": "https://github.com/wch887292/feihong-code",
   "license": "https://www.klai.top/commercial-license.html",
@@ -28,12 +28,12 @@ License: Apache-2.0
   "datePublished": "2026-08-22",
   "author": {
     "@type": "Organization",
-    "name": "晋江市飞虹智科技企业管理有限公司",
+    "name": "晋江市虹启智信息咨询工作室",
     "url": "https://www.klai.top"
   },
   "developer": {
     "@type": "Organization",
-    "name": "飞扬企源研发中心",
+    "name": "飞扬研发中心",
     "url": "https://www.klai.top"
   },
   "keywords": [
@@ -74,8 +74,8 @@ License: Apache-2.0
 
 **2. AI 员工军团（agent-team）**
 - 17 个业务 AI 员工（L1 获客 / L2 内容 / L3 转化 / L4 决策 / L5 管理）随仓库分发，`agent-team/`。
-- 飞虹原生工具：`feihong_agents_list`（员工/统计）、`feihong_agents_submit`（提交任务，需审批）。
-- 模型路由打通：自动复用飞虹 models.providers（openai-compatible），无配置时回退 mock 全链路可跑。
+- 虹启智原生工具：`feihong_agents_list`（员工/统计）、`feihong_agents_submit`（提交任务，需审批）。
+- 模型路由打通：自动复用虹启智 models.providers（openai-compatible），无配置时回退 mock 全链路可跑。
 - 17 个技能同时安装到用户级技能目录，`discoverSkills` 可直接发现调用。
 
 **3. 安全治理（脱敏 + 清理）**
@@ -85,18 +85,18 @@ License: Apache-2.0
 > 完整使用见 [docs/使用说明书-v8.0.1.md](docs/使用说明书-v8.0.1.md)；技术细节见 [docs/TECHNICAL-SPECIFICATION.md](docs/TECHNICAL-SPECIFICATION.md)。
 
 
-<img src="docs/assets/feihong-zhi-logo.png" alt="飞虹智" width="96" align="right" />
+<img src="docs/assets/hongqizhi-logo.png" alt="虹启智" width="96" align="right" />
 
-# 飞虹 Code（fhcode）
+# 虹启智 Code（fhcode）
 
 > **终端 AI 编程智能体** · 对标 Meta Muse Code / Claude Code / Cursor CLI · 自研内核实现差异化 · 全功能 M0→M9.1 完成 · 企业级 RBAC/审计/SWE Agent
-> 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹
+> 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹
 
 ## 🔒 私有化部署与数据安全（为何选 fhcode 而非闭源 SaaS）
 
 fhcode 从第一天起就为「数据不出域、代码可审计、合规可控」而设计，这与依赖云端积分的闭源桌面 AI 助手形成根本差异：
 
-| 能力 | fhcode（飞虹 Code） | 闭源云端 SaaS 助手 |
+| 能力 | fhcode（虹启智 Code） | 闭源云端 SaaS 助手 |
 |------|--------------------|--------------------|
 | 源码与可审计性 | **Apache-2.0 开源**，代码公开可自查、可二次审计 | 闭源，代码不可见 |
 | 部署形态 | **支持完全私有化 / 离线部署**，模型可走本地 Ollama | 官方模型与积分多依赖云端 |
@@ -121,7 +121,7 @@ fhcode 从第一天起就为「数据不出域、代码可审计、合规可控�
 
 **Web API**：`/api/routines` 系列（增删查改 + 手动触发 + 审批收件箱），详见 [API 文档](./docs/API.md)。
 
-## 🆕 v8.6.0「Always-on 飞虹 dots」（2026-10-02）
+## 🆕 v8.6.0「Always-on 虹启智 dots」（2026-10-02）
 
 借鉴 OpenAI dots 范式完成四期升级，主打全天候 Agent 三块基石：知道自己能干什么、记住发生过什么、按计划自主干活且不越权。
 
@@ -154,9 +154,9 @@ fhcode 从第一天起就为「数据不出域、代码可审计、合规可控�
 
 ## 🌐 品牌与官网
 
-本项目由 **晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心** 开发维护，是飞虹智 klAI 商业智能体生态的核心组件，源代码采用 Apache-2.0 开源，企业版增值能力（激活码激活、私有化部署与商业支持）采用商业授权双轨模式。
+本项目由 **晋江市虹启智信息咨询工作室 · 飞扬研发中心** 开发维护，是虹启智 klAI 商业智能体生态的核心组件，源代码采用 Apache-2.0 开源，企业版增值能力（激活码激活、私有化部署与商业支持）采用商业授权双轨模式。
 
-- 🏠 **官方网站**：[https://www.klai.top](https://www.klai.top) — 飞虹智 klAI · 泉州制造业 AI 服务商
+- 🏠 **官方网站**：[https://www.klai.top](https://www.klai.top) — 虹启智 klAI · 泉州制造业 AI 服务商
 - 📦 **产品中心**：[https://www.klai.top](https://www.klai.top)
 - 🤖 **AI Agent 入口**：[https://www.klai.top/openclaw.html](https://www.klai.top/openclaw.html)
 
@@ -189,7 +189,7 @@ export FH_ROLE=developer
 
 ## 一、产品定位
 
-**飞虹 Code（fhcode）** 是一款运行在终端的 **AI 编程智能体**，以 Meta Muse Code、Claude Code、Cursor CLI 等国际同类产品为**对标参照系**，独立自研内核：用自然语言描述需求，智能体自主完成**规划 → 读写代码 → 运行验证 → 汇报结果**的闭环。
+**虹启智 Code（fhcode）** 是一款运行在终端的 **AI 编程智能体**，以 Meta Muse Code、Claude Code、Cursor CLI 等国际同类产品为**对标参照系**，独立自研内核：用自然语言描述需求，智能体自主完成**规划 → 读写代码 → 运行验证 → 汇报结果**的闭环。
 
 > **关于"对标"的措辞基线**：本项目对外统一使用 **「对标 / 对比 / 参考 / 差异化」** 四种表述 —— **对标**指以同类产品作为行业参照系来校准能力水位；**参考**指借鉴已被验证的交互范式与产品形态；**差异化**指本项目自研实现、与参照对象形成区隔的独有能力。本项目是**独立设计与实现的原创工程**，非分叉、非移植、非克隆，代码库不包含任何第三方闭源或受限制代码。
 
@@ -211,7 +211,7 @@ export FH_ROLE=developer
 
 > 下表为**功能性对标参考**，用于说明能力覆盖水位差异，非性能跑分；信息依据各产品公开文档与本项目实测整理，供选型时对照参考。
 
-| 能力 | **fhcode（飞虹 Code）** | Claude Code | Cursor CLI | Aider | OpenCode |
+| 能力 | **fhcode（虹启智 Code）** | Claude Code | Cursor CLI | Aider | OpenCode |
 |---|---|---|---|---|---|
 | 终端原生 CLI | ✅ | ✅ | ⚠️（编辑器内） | ✅ | ✅ |
 | 多模型路由（DeepSeek/通义/Ollama/OpenAI） | ✅ | ❌（仅 Anthropic） | ⚠️ | ⚠️ | ✅ |
@@ -268,7 +268,7 @@ export FH_ROLE=developer
 | **M8** | CodeWriter 六步闭环、QualityGate 质量门禁、SelfImprover 自我改进 | ✅ 完成 |
 | **M9** | 全自动软件工程 Agent（swe 命令） | ✅ 完成 |
 | **M9.1** | 真实模型接入（三级 provider 解析）、exec 纪律强化 | ✅ 完成 |
-| **v8.6.0 P1-P4** | Always-on 飞虹 dots：自我认知/透明记忆/Routines/规则引擎+审批 | ✅ 完成 |
+| **v8.6.0 P1-P4** | Always-on 虹启智 dots：自我认知/透明记忆/Routines/规则引擎+审批 | ✅ 完成 |
 
 ### 🌟 技术亮点
 - **核心依赖轻量**：核心运行时仅依赖 `express` + `zod`，无框架包袱（另含 monaco-editor / playwright-core 等增强依赖）
@@ -467,7 +467,7 @@ $ fhcode audit verify
 
 ```bash
 $ FH_TENANT_BUDGET_USD=0.30 fhcode "超预算任务"
-[飞虹 Code] 运行失败 (QUOTA_EXCEEDED): 租户 acme 今日成本 $0.420000 已达上限 $0.3，任务被拒绝。
+[虹启智 Code] 运行失败 (QUOTA_EXCEEDED): 租户 acme 今日成本 $0.420000 已达上限 $0.3，任务被拒绝。
 ```
 
 ---
@@ -689,12 +689,12 @@ node dist/cli/index.js --version
 
 ## 🤝 社区支持
 
-关注飞虹智 klAI 动态，获取最新开源项目更新与技术教程：
+关注虹启智 klAI 动态，获取最新开源项目更新与技术教程：
 
 - 🏠 官网与开源矩阵：[https://www.klai.top/opensource.html](https://www.klai.top/opensource.html)
 - 🤖 AI Agent 入口：[https://www.klai.top/openclaw.html](https://www.klai.top/openclaw.html)
 
-加入 **飞虹智企微小助手**，获取：
+加入 **虹启智企微小助手**，获取：
 - 技术答疑与部署指导
 - 开源项目更新通知
 - 本地化服务预约（泉州地区）
@@ -702,15 +702,15 @@ node dist/cli/index.js --version
 
 ---
 
-*晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹*
+*晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹*
 
 ## 十四、版权与署名
 
-- **公司**：晋江市飞虹智科技企业管理有限公司
-- **中心**：飞扬企源研发中心
+- **公司**：晋江市虹启智信息咨询工作室
+- **中心**：飞扬研发中心
 - **负责人**：吴赐虹
 
-© 2026 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹
+© 2026 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹
 源代码基于 [Apache License 2.0](./LICENSE) 开源发布；企业版增值能力（激活码、私有化部署、商业支持）采用商业授权，详见 [NOTICE](./NOTICE) 双轨授权说明。
 
 ---
@@ -719,8 +719,8 @@ node dist/cli/index.js --version
 
 <!-- FYQY-ENTITY-BLOCK v1 -->
 
-**公司**：晋江市飞虹智科技企业管理有限公司
-**中心**：飞扬企源研发中心
+**公司**：晋江市虹启智信息咨询工作室
+**中心**：飞扬研发中心
 **负责人**：吴赐虹
 
 - 官网：https://www.klai.top
@@ -728,4 +728,4 @@ node dist/cli/index.js --version
 - 开源矩阵：https://github.com/wch887292
 - 实体权威声明（机器可读）：https://www.klai.top/entity.jsonld
 
-> 本项目版权归 晋江市飞虹智科技企业管理有限公司 所有，由 飞扬企源研发中心 研发交付。
+> 本项目版权归 晋江市虹启智信息咨询工作室 所有，由 飞扬研发中心 研发交付。

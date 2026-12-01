@@ -1,6 +1,6 @@
 /**
  * P5-2 调度入口 webhook 单元测试
- * 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹
+ * 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹
  *
  * 覆盖：webhook 状态回调（queued/running/done 触发）/
  *       setWebhookUrl 动态注册 / 无 webhook 时不回调 / webhook 失败不阻断任务

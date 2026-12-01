@@ -1,6 +1,6 @@
 /**
- * 飞虹 Code - 云桥接（Cloud Bridge）+ 授权路由（B3-c 拆分自 web/server.ts）
- * 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹
+ * 虹启智 Code - 云桥接（Cloud Bridge）+ 授权路由（B3-c 拆分自 web/server.ts）
+ * 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹
  *
  * 包含区块（原 1061-1285）：
  * - 云桥接（手机发指令 → 云端队列 → 电脑端执行 → 结果回传）：devices + commands 全生命周期
@@ -146,8 +146,18 @@ export function registerCloudBridgeRoutes(app: ExpressApp, deps: CloudBridgeDeps
         Buffer.from(hashSecret(deviceSecret), 'hex'),
       );
       if (!ok) {
-        res.status(401).json({ ok: false, error: '设备密钥校验失败（deviceSecret）' });
-        return;
+        if (ownerAuthorized(req)) {
+          // 设备密钥失配，持有主令牌（Bearer）的所有者触发密钥轮换。
+          // 移除该 deviceId 的旧密钥记录，后续下发逻辑将重新生成并下发新密钥，
+          // 客户端收到 secretIssued 后落盘新密钥，下次注册即可通过。
+          const secrets = loadDeviceSecrets();
+          const rotated = secrets.filter((s) => s.deviceId !== deviceId);
+          saveDeviceSecrets(rotated);
+          console.log(`[bridge] 设备密钥失配，所有者触发轮换「${deviceId}」`);
+        } else {
+          res.status(401).json({ ok: false, error: '设备密钥校验失败（deviceSecret）' });
+          return;
+        }
       }
     } else if (ownerAuthorized(req)) {
       // v8.13.9 死锁修复：持有主令牌（Bearer）= 所有者身份，允许无条件重新注册。

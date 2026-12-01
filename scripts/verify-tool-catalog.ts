@@ -1,5 +1,5 @@
 /**
- * 飞虹 Code — 工具目录一致性校验
+ * 虹启智 Code — 工具目录一致性校验
  *
  * 背景（对标 Today 桌面端的 tool-manifest-identity）：
  * Today 在 resources/tool-manifest-identity.json 里用 `toolCount + catalogVersion(sha256) + sourceRevision`

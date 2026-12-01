@@ -1,5 +1,5 @@
 /**
- * 飞虹 Code - 安卓版 Mock API 层 (mock-api.js)
+ * 虹启智 Code - 安卓版 Mock API 层 (mock-api.js)
  *
  * 在 Android WebView 中无本地 Node.js 后端时提供离线演示数据。
  * 通过拦截 window.fetch 对 /api/ 请求返回本地模拟数据，保证 UI 完整可用。
@@ -83,7 +83,7 @@
 
     // 健康检查
     if (lower === '/api/health') {
-      return ok({ product: '飞虹 Code', version: '7.0.0', enterprise: true, signature: '安卓版 · 离线演示模式', mode: 'mock', time: new Date().toISOString() });
+      return ok({ product: '虹启智 Code', version: '7.0.0', enterprise: true, signature: '安卓版 · 离线演示模式', mode: 'mock', time: new Date().toISOString() });
     }
 
     // 安全：加密公钥（Mock 模式下返回固定测试公钥，仅供前端加密流程演示）
@@ -192,7 +192,7 @@
       var prompt = (body && (body.prompt || body.message || body.goal || body.input)) || '任务';
       return ok({
         id: 'mock-' + Date.now(),
-        answer: '【安卓离线演示】\n\n已收到任务：' + prompt + '\n\n当前处于离线演示模式，AI 生成能力需要连接远程飞虹 Code 服务器。\n\n在「设置」中填写服务器地址后，即可使用完整 AI 能力（多模型路由、Agent 执行、代码补全等）。',
+        answer: '【安卓离线演示】\n\n已收到任务：' + prompt + '\n\n当前处于离线演示模式，AI 生成能力需要连接远程虹启智 Code 服务器。\n\n在「设置」中填写服务器地址后，即可使用完整 AI 能力（多模型路由、Agent 执行、代码补全等）。',
         done: true
       });
     }
@@ -255,5 +255,5 @@
   window.FeiHongApp.getRemote = function () { return getRemoteBase(); };
   window.FeiHongApp.isMock = function () { return !getRemoteBase(); };
 
-  console.log('[MockAPI] 飞虹 Code 安卓离线 Mock 层已加载 (mode=' + (getRemoteBase() ? 'remote' : 'mock') + ')');
+  console.log('[MockAPI] 虹启智 Code 安卓离线 Mock 层已加载 (mode=' + (getRemoteBase() ? 'remote' : 'mock') + ')');
 })();

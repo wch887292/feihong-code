@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""飞虹智 · AI 员工军团系统 — 命令行入口。
+"""虹启智 · AI 员工军团系统 — 命令行入口。
 
 命令：
     init-db          初始化数据库
@@ -173,7 +173,7 @@ def cmd_install_skills(args):
 
 
 def build_parser():
-    p = argparse.ArgumentParser(prog="feihongzhi", description="飞虹智 · AI 员工军团系统")
+    p = argparse.ArgumentParser(prog="hongqizhi", description="虹启智 · AI 员工军团系统")
     sub = p.add_subparsers(dest="command", required=True)
 
     sub.add_parser("init-db", help="初始化数据库")

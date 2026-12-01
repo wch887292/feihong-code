@@ -1,6 +1,6 @@
 # SWE-bench Lite (300) 跑分报告 — agnes-2.5-flash
 
-> 飞虹Code v8.0.0 自研 Agent 内核 · 真实模型评测
+> 虹启智Code v8.0.0 自研 Agent 内核 · 真实模型评测
 > 运行时间：2026-09-05 ~ 2026-09-06 · 6 分片并行 · 已完成
 
 ## 一、总体结果
@@ -43,7 +43,7 @@ supervisor.py（常驻监督）
 ```
 
 - **模型**：agnes-2.5-flash @ `https://api.agnes-ai.cn/v1`
-- **Agent**：飞虹Code 自研 Orchestrator（ReAct 循环 + 检查点 + 自愈 + 上下文压缩）
+- **Agent**：虹启智Code 自研 Orchestrator（ReAct 循环 + 检查点 + 自愈 + 上下文压缩）
 - **工具**：read_file / write_file / edit_file（平台沙箱，非本地磁盘）
 - **断点续跑**：已评估实例自动跳过，失败实例重试
 - **监督器**：每 5 秒巡检，分片退出自动重启（最多 8 次/分片）
@@ -71,4 +71,4 @@ supervisor.py（常驻监督）
 1. **开启 pytest 验证**：设置 `skip_pytest=0`，为每个仓库配置 Python venv，运行 FAIL_TO_PASS 和 PASS_TO_PASS 测试，获取真实 resolved 率
 2. **降低 notarget 率**：优化目标文件推导逻辑，增加 GitHub raw 兜底拉取，当前 41 个 notarget 实例可重试
 3. **多模型对照**：用同一套基础设施跑 DeepSeek-V3 / Kimi / GLM 等模型，横向对比补丁可应用率
-4. **Pi-Agent 对照**：将 Pi-Agent 接入同一 SWE-bench 评测框架，与飞虹Code 自研内核做端到端对比
+4. **Pi-Agent 对照**：将 Pi-Agent 接入同一 SWE-bench 评测框架，与虹启智Code 自研内核做端到端对比

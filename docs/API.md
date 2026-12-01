@@ -1,4 +1,4 @@
-# 飞虹 Code API 文档
+# 虹启智 Code API 文档
 
 **版本**：v8.0.1  
 **基础 URL**：`http://localhost:8080`  
@@ -25,7 +25,7 @@
 后端启动时自动生成 `FH_WEB_TOKEN`，输出在启动日志中：
 
 ```
-[飞虹 Code] Web 控制台访问令牌 (FH_WEB_TOKEN): xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+[虹启智 Code] Web 控制台访问令牌 (FH_WEB_TOKEN): xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 ```
 
 也可通过环境变量设置：
@@ -67,9 +67,9 @@ GET /api/health
 ```json
 {
   "ok": true,
-  "product": "飞虹 Code",
+  "product": "虹启智 Code",
   "version": "8.11.0",
-  "signature": "晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹",
+  "signature": "晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹",
   "enterprise": true,
   "lang": "zh",
   "wechat": "disabled",
@@ -507,7 +507,7 @@ GET /api/knowledge
   "documents": [
     {
       "id": "doc-001",
-      "title": "飞虹 Code 使用指南",
+      "title": "虹启智 Code 使用指南",
       "type": "markdown",
       "size": 10240,
       "tags": ["指南", "使用"],

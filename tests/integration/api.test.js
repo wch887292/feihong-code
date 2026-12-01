@@ -1,5 +1,5 @@
 /**
- * 飞虹 Code 后端集成测试
+ * 虹启智 Code 后端集成测试
  * 版本：v8.0.0
  * 用法：node tests/integration/api.test.js [--base-url=http://localhost:8080]
  */
@@ -82,7 +82,7 @@ async function suiteHealth() {
     const res = await request('/api/health');
     const data = JSON.parse(res.body);
     assert.ok(data.product, 'product 字段应存在');
-    assert.ok(data.product.includes('飞虹'), 'product 应包含飞虹');
+    assert.ok(data.product.includes('虹启智'), 'product 应包含虹启智');
   });
   await test('健康检查响应时间 < 500ms', async () => {
     const start = Date.now();
@@ -102,9 +102,9 @@ async function suiteHomepage() {
     const res = await request('/');
     assert.ok(res.headers['content-type'].includes('text/html'), `Content-Type: ${res.headers['content-type']}`);
   });
-  await test('首页包含飞虹品牌标识', async () => {
+  await test('首页包含虹启智品牌标识', async () => {
     const res = await request('/');
-    assert.ok(res.body.includes('飞虹'), '首页应包含飞虹');
+    assert.ok(res.body.includes('虹启智'), '首页应包含虹启智');
   });
   await test('首页引用 favicon.svg', async () => {
     const res = await request('/');
@@ -200,7 +200,7 @@ async function suitePerformance() {
 
 async function main() {
   console.log('═══════════════════════════════════════════════');
-  console.log('  飞虹 Code 后端集成测试 v8.0.0');
+  console.log('  虹启智 Code 后端集成测试 v8.0.0');
   console.log(`  目标: ${BASE_URL}`);
   console.log('═══════════════════════════════════════════════');
 

@@ -1,6 +1,6 @@
 /**
  * 基线速度实测：4 模型 × 2 轮（第 1 轮预热含冷加载，第 2 轮为正式数据）
- * 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 吴赐虹
+ * 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 吴赐虹
  * 输出：model-optimize/capability-boost/baseline-speed.json
  */
 import fs from 'fs';

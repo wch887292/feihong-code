@@ -1,5 +1,5 @@
 /**
- * 飞虹 Code Service Worker
+ * 虹启智 Code Service Worker
  * 支持离线缓存、PWA 安装、移动端适配
  */
 
@@ -118,7 +118,7 @@ self.addEventListener('message', (event) => {
 self.addEventListener('push', (event) => {
   if (event.data) {
     const data = event.data.json();
-    const title = data.title || '飞虹 Code';
+    const title = data.title || '虹启智 Code';
     const options = {
       body: data.body || '',
       icon: '/icons/icon-192.png',

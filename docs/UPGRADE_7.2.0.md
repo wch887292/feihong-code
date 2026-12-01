@@ -1,9 +1,9 @@
-# 飞虹 Code v7.2.0 升级说明书
+# 虹启智 Code v7.2.0 升级说明书
 
-> **产品名称**：飞虹 Code（feihong-code）
+> **产品名称**：虹启智 Code（feihong-code）
 > **版本号**：v7.2.0（自 v7.0.0 升级）
 > **发布日期**：2026-08-26
-> **发布方**：晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心
+> **发布方**：晋江市虹启智信息咨询工作室 · 飞扬研发中心
 > **产品定位**：终端 AI 编程智能体，对标 Muse Code / Cursor / Trae / WorkBuddy
 
 ---
@@ -12,7 +12,7 @@
 
 ### 1.1 为什么升级到 v7.2.0
 
-v7.2.0 是飞虹 Code 从"基础可用"迈向"全面成熟"的关键版本。在 v7.0.0（Electron 桌面版 + 对话流重构）的基础上，本次升级围绕 **Agent 能力、生态集成、差异化创新、跨端交付** 四大方向完成 20+ 项新能力落地，并首次发布安卓版。
+v7.2.0 是虹启智 Code 从"基础可用"迈向"全面成熟"的关键版本。在 v7.0.0（Electron 桌面版 + 对话流重构）的基础上，本次升级围绕 **Agent 能力、生态集成、差异化创新、跨端交付** 四大方向完成 20+ 项新能力落地，并首次发布安卓版。
 
 ### 1.2 版本演进
 
@@ -27,8 +27,8 @@ v7.2.0 是飞虹 Code 从"基础可用"迈向"全面成熟"的关键版本。在
 | 形态 | 说明 | 获取方式 |
 |---|---|---|
 | **npm 包** | `feihong-code@7.2.0` | `npm i -g feihong-code` |
-| **Windows 桌面版** | Electron 绿色版 | `H:\feihong-app\飞虹 Code.exe` |
-| **安卓版** | Capacitor APK | `release/飞虹Code-v7.0.0-android.apk`（10.47MB，Android 6.0+） |
+| **Windows 桌面版** | Electron 绿色版 | `H:\feihong-app\虹启智 Code.exe` |
+| **安卓版** | Capacitor APK | `release/虹启智Code-v7.0.0-android.apk`（10.47MB，Android 6.0+） |
 | **Web 版** | 内置服务器 | `fhcode serve` → `http://localhost:8081` |
 
 ---
@@ -131,13 +131,13 @@ v7.2.0 是飞虹 Code 从"基础可用"迈向"全面成熟"的关键版本。在
   - **离线演示模式**（默认）：内置 mock-api.js 拦截层，完整展示 UI
   - **远程连接模式**：设置中填写服务器地址，连接完整后端
 - **图标**：紫蓝渐变 + F 字母自适应图标（5 档密度 + adaptive icon）
-- **应用名**：飞虹 Code（深色主题 #1a1a2e）
+- **应用名**：虹启智 Code（深色主题 #1a1a2e）
 
 ### 2.6 SWE 成绩对外文案（P3-2）
 
 **背景**：早期对外文档中的对标多为无依据定性表述（如"与 Cursor 处于同一梯队"），缺少量化跑分。v7.2.0 更新为"真实跑分 + 来源标注 + 诚实口径"三要素文案。
 
-- **飞虹 Code 真实成绩**（对外唯一声称口径）：自建 SWE-bench 格式任务集（problem_statement + FAIL_TO_PASS）5 个自包含 JS 任务，真实模型驱动 Orchestrator 修复，预定义测试 `node --test` 真实断言验证，**测试通过率 80%（4/5）**；harness 闭环 mock 2/2、真实模型生成率 3/3。复现：`node scripts/_swe-bench-real.mjs`
+- **虹启智 Code 真实成绩**（对外唯一声称口径）：自建 SWE-bench 格式任务集（problem_statement + FAIL_TO_PASS）5 个自包含 JS 任务，真实模型驱动 Orchestrator 修复，预定义测试 `node --test` 真实断言验证，**测试通过率 80%（4/5）**；harness 闭环 mock 2/2、真实模型生成率 3/3。复现：`node scripts/_swe-bench-real.mjs`
 - **行业公开对标**（SWE-bench Verified，2026）：Claude Opus 4.8=88.6%、Opus 4.7=87.6%、GPT-5.2=80.0%、Gemini 3.1 Pro=80.6%、豆包 Doubao-Seed-Code+TRAE=78.80%、TRAE=75.2%（字节官方）、Cursor≈51.7%（默认配置，MarkTechPost）
 - **诚实声明**：
   1. 自建任务集 ≠ 官方 Verified 500 任务，**不可直接横向对比**，仅展示相对量级
@@ -183,14 +183,14 @@ npm start
 
 ### 3.3 Windows 桌面版升级
 
-1. 关闭正在运行的飞虹 Code
+1. 关闭正在运行的虹启智 Code
 2. 替换 `H:\feihong-app` 目录为最新版
-3. 启动 `飞虹 Code.exe`
-4. 验证：托盘图标 → 关于飞虹 Code → 版本应为 v7.2.0
+3. 启动 `虹启智 Code.exe`
+4. 验证：托盘图标 → 关于虹启智 Code → 版本应为 v7.2.0
 
 ### 3.4 安卓版安装
 
-1. 将 `飞虹Code-v7.0.0-android.apk` 传输到手机
+1. 将 `虹启智Code-v7.0.0-android.apk` 传输到手机
 2. 允许"未知来源"后安装
 3. 首次打开进入离线演示模式
 4. 需要完整功能时：设置 → 填写服务器地址 `http://服务器IP:端口`
@@ -198,7 +198,7 @@ npm start
 ### 3.5 配置远程服务器（安卓完整功能）
 
 ```bash
-# 服务器端启动飞虹 Code Web 服务
+# 服务器端启动虹启智 Code Web 服务
 fhcode serve --port 8081 --host 0.0.0.0
 
 # 安卓端设置
@@ -305,5 +305,5 @@ npm i -g feihong-code@7.0.0
 
 ---
 
-*本说明书由晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心编制*
-*如需技术支持请联系：飞虹智（klai.top）*
+*本说明书由晋江市虹启智信息咨询工作室 · 飞扬研发中心编制*
+*如需技术支持请联系：虹启智（klai.top）*

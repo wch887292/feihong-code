@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-飞虹 Code · SWE-bench 官方 harness 验证（Docker 隔离，官方口径）
+虹启智 Code · SWE-bench 官方 harness 验证（Docker 隔离，官方口径）
 
 读自研 harness 生成的模型 patch（bench/real/patches/<instance_id>.patch），
 调用 swebench 官方 run_instances：对每个实例构建 Docker 容器（官方镜像），

@@ -1,13 +1,13 @@
-# 横向测评：Today CN vs fhcode（飞虹 Code）
+# 横向测评：Today CN vs fhcode（虹启智 Code）
 
-> 吴赐虹 · 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 红客 OpenClaw 专家团
+> 吴赐虹 · 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 红客 OpenClaw 专家团
 > 测评日期：2026-10-23　　依据：fullstack-dev skill 七条铁律 + 架构横向对比
 
 ## 一、两项目定位（先说清本质差异）
 
 | 维度 | Today CN | fhcode v8.12.0 |
 |---|---|---|
-| 厂商 | Today AI（新加坡 TODAY AI PTE. LTD.） | 吴赐虹 / 飞虹智（自研开源） |
+| 厂商 | Today AI（新加坡 TODAY AI PTE. LTD.） | 吴赐虹 / 虹启智（自研开源） |
 | 性质 | **闭源** Electron 桌面客户端（UNLICENSED） | **开源** Apache-2.0 终端 AI 编程智能体 |
 | 定位 | 生产力/专注/会议提醒/屏幕捕获 桌面效率工具 | AI 编程 Agent（SWE Agent / 多 Agent 编排） |
 | 交付形态 | 单一 Windows 桌面 exe（asar 封装） | CLI + Web 控制台 + Electron + 手机云桥接 + npm 包 |

@@ -1,5 +1,5 @@
 /**
- * 飞虹 Code - FIM (Fill-In-the-Middle) 训练数据准备 (P3-1)
+ * 虹启智 Code - FIM (Fill-In-the-Middle) 训练数据准备 (P3-1)
  *
  * 从代码库生成 FIM 格式的训练数据，用于专用补全模型微调。
  * FIM 格式：将代码随机分成 prefix / suffix / middle 三部分，

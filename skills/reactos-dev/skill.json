@@ -1,0 +1,14 @@
+{
+  "id": "reactos-dev",
+  "name": "ReactOS 开发助手",
+  "version": "1.0.0",
+  "description": "协助开发 ReactOS 开源操作系统，提供内核调试、驱动开发、系统架构咨询",
+  "permissions": ["read", "write", "execute"],
+  "entry": "scripts/run.mjs",
+  "scripts": {
+    "pre-run": "npm install",
+    "post-run": "npm test"
+  },
+  "dependencies": [],
+  "keywords": ["reactos", "osdev", "c", "kernel"]
+}

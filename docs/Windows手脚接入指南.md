@@ -1,8 +1,8 @@
 # Windows 手脚接入指南（feihong-desktop）
 
-> 版本：v8.0.0+（C 层内化）｜ 更新：2026-09-08 ｜ 晋江市飞虹智科技企业管理有限公司
+> 版本：v8.0.0+（C 层内化）｜ 更新：2026-09-08 ｜ 晋江市虹启智信息咨询工作室
 >
-> 本文档说明如何把 **desktop-touch-mcp**（Windows 桌面自动化引擎）嫁接为飞虹 Code 的「手脚」，
+> 本文档说明如何把 **desktop-touch-mcp**（Windows 桌面自动化引擎）嫁接为虹启智 Code 的「手脚」，
 > 以及三层嫁接（A 配置接入 / B 策略约束 / C 内化封装）的配置与运维口径。
 
 ---
@@ -13,10 +13,10 @@
 desktop-touch-mcp（32 工具 · Rust UIA 引擎 · 自带感知守卫）
    │  A 配置接入（mcpServers 注册）
    ▼
-飞虹 MCP 客户端（src/tools/mcp/mcp-client.ts，纯 Node 零依赖）
+虹启智 MCP 客户端（src/tools/mcp/mcp-client.ts，纯 Node 零依赖）
    │  工具自动注册为 desktop_*（白名单 11 个核心工具）
    ▼
-飞虹 ToolRegistry（zod 校验 → 沙箱 → hook → M4 守卫 → 审计）
+虹启智 ToolRegistry（zod 校验 → 沙箱 → hook → M4 守卫 → 审计）
    │  B 策略约束（policy.ts 角色矩阵 + sandbox.ts 沙箱规则）
    ▼
 feihong-desktop 内化层（src/tools/desktop/）
@@ -53,7 +53,7 @@ npm install -g @harusame64/desktop-touch-mcp
 | `DESKTOP_TOUCH_MCP_OFFLINE_FALLBACK=1` | 离线启动开关（不联网检查更新） |
 | `DESKTOP_TOUCH_MCP_FETCH_TIMEOUT_MS=8000` | 启动拉取超时 |
 
-### 2.2 飞虹配置（fhcode.config.json）
+### 2.2 虹启智配置（fhcode.config.json）
 
 ```json
 {
@@ -79,7 +79,7 @@ npm install -g @harusame64/desktop-touch-mcp
 
 > **注意**：`tools` 是**原始工具名**（不带 `desktop_` 前缀），filter 在注册前生效。
 > 白名单只暴露 11 个核心工具，防止 32 个工具全部进入模型上下文导致注意力稀释。
-> 修改配置后需重启飞虹会话；原配置请先备份（`fhcode.config.json.bak-<日期>`）。
+> 修改配置后需重启虹启智会话；原配置请先备份（`fhcode.config.json.bak-<日期>`）。
 
 ---
 
@@ -175,7 +175,7 @@ npm install -g @harusame64/desktop-touch-mcp
 ## 8. 运维清单
 
 - [ ] 配置修改前备份 `fhcode.config.json`
-- [ ] 变更后重启飞虹会话，确认日志出现 `MCP server attached · desktop · 11 tools`
+- [ ] 变更后重启虹启智会话，确认日志出现 `MCP server attached · desktop · 11 tools`
 - [ ] 修改策略后跑 `npm run typecheck` + `npm test`
 - [ ] 定期检查取证目录容量（截图累积），按需清理
 - [ ] 客户机部署时：每台机需单独安装运行时 + 单独授权（TCC/辅助功能等价物），并配置各自白名单

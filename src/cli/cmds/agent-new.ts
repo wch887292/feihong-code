@@ -1,6 +1,6 @@
 /**
- * 飞虹 Code (对标 Muse Code · 自研内核)
- * 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹
+ * 虹启智 Code (对标 Muse Code · 自研内核)
+ * 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹
  *
  * 对话式专家创建向导（对标纳米Work 定制 AI 专家 4 步）：
  *   1) 选角色/场景   2) 填系统提示与工具集   3) 选算力档位   4) 命名/分类/保存
@@ -55,7 +55,7 @@ export async function runAgentNewCmd(opts: AgentNewOptions = {}): Promise<void> 
   const rl = createInterface({ input: process.stdin, output: process.stdout });
   const ask = (q: string): Promise<string> => new Promise((res) => rl.question(q, res));
 
-  console.log('\n=== 飞虹 Code · 定制 AI 专家（对标纳米Work 4步创建）===\n');
+  console.log('\n=== 虹启智 Code · 定制 AI 专家（对标纳米Work 4步创建）===\n');
   console.log('可选角色模板：');
   BUILTIN_AGENTS.forEach((a, i) => console.log(`  ${i + 1}. ${a.name} — ${a.description}`));
   console.log('  0. 自定义（从空白开始）');

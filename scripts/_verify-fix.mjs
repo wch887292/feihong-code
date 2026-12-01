@@ -23,7 +23,7 @@ async function req(name, method, path, body, token) {
   await req('POST /api/voice/to-code', 'POST', '/api/voice/to-code', { description: '生成一个冒泡排序函数', language: 'typescript' }, token);
 
   console.log('\n===== 知识库 CRUD 闭环 =====');
-  await req('POST /api/knowledge/document', 'POST', '/api/knowledge/document', { title: '飞虹Code部署指南', content: '飞虹 Code 支持 npm 全局安装与私有化部署，详见 docs。', type: 'markdown', category: '部署', tags: ['部署', 'npm'] }, token);
+  await req('POST /api/knowledge/document', 'POST', '/api/knowledge/document', { title: '虹启智Code部署指南', content: '虹启智 Code 支持 npm 全局安装与私有化部署，详见 docs。', type: 'markdown', category: '部署', tags: ['部署', 'npm'] }, token);
   await req('GET /api/knowledge/documents', 'GET', '/api/knowledge/documents', undefined, token);
   await req('GET /api/knowledge/stats', 'GET', '/api/knowledge/stats', undefined, token);
   await req('GET /api/knowledge/categories', 'GET', '/api/knowledge/categories', undefined, token);

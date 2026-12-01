@@ -1,7 +1,7 @@
 /**
  * planner 目标拆解单元测试
  * 覆盖 decomposeGoal 的核心行为（v8.5.0 重构后当前真实 API）。
- * 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹
+ * 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹
  *
  * 说明：v8.5.0 重构后 firstPrinciplesDecompose / classifyDomain / buildWaves
  * 已被移除，目标拆解统一由 decomposeGoal 提供（返回 SubTask[]，字段 id/title/goal），

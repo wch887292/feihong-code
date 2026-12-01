@@ -85,7 +85,7 @@ const md = [
   ...ownerRows,
   '',
   '---',
-  '晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 2026-08-29',
+  '晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 2026-08-29',
   '',
 ].join('\n');
 writeFileSync(join(ROOT, 'docs', 'VOLTAGENT_SKILLS_CATALOG.md'), md, 'utf8');

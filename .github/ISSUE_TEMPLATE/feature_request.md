@@ -1,6 +1,6 @@
 ---
 name: 功能请求
-about: 为飞虹 Code 提出新功能或改进建议
+about: 为虹启智 Code 提出新功能或改进建议
 title: "[Feature] "
 labels: enhancement, needs-triage
 assignees: ''

@@ -1,6 +1,6 @@
 /**
- * 飞虹 Code (对标 Muse Code · 自研内核)
- * 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹
+ * 虹启智 Code (对标 Muse Code · 自研内核)
+ * 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹
  *
  * M5 Web 控制台鉴权：Bearer Token 中间件（FH_WEB_TOKEN）。
  * - 主令牌（FH_WEB_TOKEN）适用于 CLI/自动化场景，无需登录。
@@ -58,7 +58,7 @@ export const WELCOME_TASKS = [
   },
   {
     id: 'welcome-task-3',
-    goal: '请在当前目录创建一个名为 hello.txt 的文件，写入内容"Hello, 飞虹 Code!"',
+    goal: '请在当前目录创建一个名为 hello.txt 的文件，写入内容"Hello, 虹启智 Code!"',
     title: '创建第一个文件',
     description: '体验文件创建功能',
   },

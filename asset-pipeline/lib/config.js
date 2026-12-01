@@ -12,9 +12,9 @@ const os = require('os');
 const DEFAULT_BASE = 'https://api.agnes-ai.cn/v1';
 const DEFAULT_IMAGE_MODEL = 'agnes-image-2.5-flash';
 const DEFAULT_VIDEO_MODEL = 'agnes-video-2.5-flash';
-const DEFAULT_ROOT = path.join('H:\\', '飞虹素材库');
+const DEFAULT_ROOT = path.join('H:\\', '虹启智素材库');
 
-// 创作中心前端路径（飞虹Code 仓库内）
+// 创作中心前端路径（虹启智Code 仓库内）
 const APP_JS_CANDIDATES = [
   path.join('H:\\', 'feihong-code', 'app-mobile', 'js', 'app.js'),
   path.join(__dirname, '..', '..', 'app-mobile', 'js', 'app.js'),

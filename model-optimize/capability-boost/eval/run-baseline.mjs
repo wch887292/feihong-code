@@ -1,6 +1,6 @@
 /**
- * 飞虹 Code · 全模型能力基线评测脚本
- * 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹
+ * 虹启智 Code · 全模型能力基线评测脚本
+ * 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹
  *
  * 用法: node eval/run-baseline.mjs <模型名> [--quality-only] [--speed-only]
  * 依赖: 仅 Node.js 内置 fetch / fs / path，无第三方包。

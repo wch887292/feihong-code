@@ -1,11 +1,11 @@
-# 飞虹 Code · SWE-bench Verified 跑分状态与说明
+# 虹启智 Code · SWE-bench Verified 跑分状态与说明
 
   更新时间：2026-10-18 · 版本：8.11.0
   本文档为 **SWE-bench 硬指标对外文案的事实依据**。所有数字均来自真实运行，不编造。
 
 ## 1. 官方 harness 能力（已集成）
 
-飞虹 Code 内置 SWE-bench 官方评测 harness（`src/harness/`），对接 HuggingFace 官方数据集 `princeton-nlp/SWE-bench`（split 支持 `lite` / `verified`）：
+虹启智 Code 内置 SWE-bench 官方评测 harness（`src/harness/`），对接 HuggingFace 官方数据集 `princeton-nlp/SWE-bench`（split 支持 `lite` / `verified`）：
 
 | 模块 | 作用 |
 |---|---|
@@ -69,5 +69,5 @@ fhcode harness verified --mode real --verifier test --json
 ## 5. 与对标产品的差距定位（供内部参考）
 
 - OpenAI Codex / Cursor / Claude Code 均已公开 SWE-bench Verified 通过率（如 60-75% 量级）
-- 飞虹 Code 尚未完成真实跑分 → 差距仍在，但**从"无 harness"升级为"官方 harness 就绪，待真实跑分"**
+- 虹启智 Code 尚未完成真实跑分 → 差距仍在，但**从"无 harness"升级为"官方 harness 就绪，待真实跑分"**
 - 真实跑分完成后的对标文案更新入口：`docs/BENCHMARK_REPORT_zh.md`

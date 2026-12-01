@@ -1,5 +1,5 @@
 ﻿/* ============================================================
- * 飞虹 Code 移动版 v8.8.1
+ * 虹启智 Code 移动版 v8.8.1
  * 主聊天页 + 左侧导航 + 右侧设置抽屉 + 技能中心 + 小游戏创作 + 附件栏 + 流式对话
  * ============================================================ */
 
@@ -1071,7 +1071,7 @@ function updateTopicTitle(task) {
   if (!el) return;
   var t = task || (state.currentTaskId ? getTask(state.currentTaskId) : null);
   var name = t ? (t.title || t.goal || '') : '';
-  el.textContent = name || '飞虹 Code';
+  el.textContent = name || '虹启智 Code';
 }
 
 function renderThread(task) {
@@ -1126,7 +1126,7 @@ function getPcMode() {
 }
 function setPcMode(m) { try { localStorage.setItem('fh.pc.mode', m); } catch (e) {} }
 function getPcUrl() {
-  // 默认走「飞虹Code 自研轻量中转」（云端 nginx 443 反代 → 家里电脑 8082），零配置、外网可用
+  // 默认走「虹启智Code 自研轻量中转」（云端 nginx 443 反代 → 家里电脑 8082），零配置、外网可用
   var fallback = 'https://api.klai.top/fhrelay';
   try {
     var saved = localStorage.getItem('fh.pc.pcUrl');

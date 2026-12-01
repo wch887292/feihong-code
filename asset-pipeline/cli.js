@@ -30,7 +30,7 @@ function flag(name) {
 }
 
 function help() {
-  console.log(`飞虹Code 素材管理管线 v1.0.0
+  console.log(`虹启智Code 素材管理管线 v1.0.0
 用法:
   node cli.js image  --prompt "描述" --name 名称 --project 项目 [--image 参考图.png] [--size 1024x1024] [--model 模型] [--format url|b64_json]
   node cli.js video  --prompt "描述" --name 名称 --project 项目 [--image 参考图.png] [--seconds 5] [--ratio 16:9] [--model 模型]
@@ -43,7 +43,7 @@ function help() {
   node cli.js list   [--project 项目]
 
 环境变量: AGNES_API_KEY / AGNES_API_BASE / AGNES_IMAGE_MODEL / AGNES_VIDEO_MODEL / FEHONG_ASSET_ROOT
-默认素材库: H:\\飞虹素材库`);
+默认素材库: H:\\虹启智素材库`);
 }
 
 function imageToB64(file) {
@@ -159,7 +159,7 @@ async function runCheck(cfg) {
     { name: '海外 CDN（space）', url: 'https://platform-outputs.agnes-ai.space/' },
     { name: '国内 CDN（cos-cn）', url: 'https://cos-platform-outputs.agnes-ai.cn/' },
   ];
-  console.log('飞虹Code 管线连通性诊断\n');
+  console.log('虹启智Code 管线连通性诊断\n');
   let okAll = true;
   for (const t of targets) {
     const t0 = Date.now();

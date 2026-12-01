@@ -1,5 +1,5 @@
 /* ============================================================
- * 飞虹 Code — Hermes Agent 核心模块
+ * 虹启智 Code — Hermes Agent 核心模块
  * 参照 Nous Research Hermes Agent 架构
  *  - MemoryManager: 持久记忆（MEMORY.md / USER.md / 自动摘要）
  *  - SkillManager: 自演化技能系统（兼容 agentskills.io）
@@ -38,8 +38,8 @@ var MemoryManager = (function () {
 
   function initDefaults() {
     memory = {
-      content: '# MEMORY.md — 飞虹 Agent 持久记忆\n\n' +
-        '## 项目上下文\n- 当前项目：飞虹 Code 移动端 APP\n' +
+      content: '# MEMORY.md — 虹启智 Agent 持久记忆\n\n' +
+        '## 项目上下文\n- 当前项目：虹启智 Code 移动端 APP\n' +
         '- 技术栈：纯前端 + Capacitor 打包 Android\n' +
         '- 核心能力：对话/游戏/创作/免密网络层\n\n' +
         '## 长期记忆\n（自动沉淀中…）\n\n' +

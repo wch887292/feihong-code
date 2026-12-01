@@ -1,6 +1,6 @@
 /**
  * 执行轨迹单元测试（对标 dsh trajectory）
- * 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹
+ * 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹
  *
  * 覆盖：JSONL 解析（跳过损坏行）/ listTrajectories 元信息 / formatReplay 输出 /
  *       buildForkCheckpoint 消息重建（assistant toolCalls ↔ tool 消息成对）

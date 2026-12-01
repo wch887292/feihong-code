@@ -1,14 +1,14 @@
 #!/usr/bin/env node
 /**
- * 飞虹 Code · 主机能力补全 MCP 服务器（工具提供侧，stdio）
- * 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹
+ * 虹启智 Code · 主机能力补全 MCP 服务器（工具提供侧，stdio）
+ * 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹
  *
  * 作用：补齐 desktop-touch-mcp（GUI 级：窗口/键鼠/截图/Excel）所缺的"编程式"主机能力：
  *   - host_shell        ：干净地执行 shell 命令并捕获 stdout/stderr/退出码（desktop 的 terminal 是往可见窗口发键，拿不到结构化输出）
  *   - clipboard_read/write：读写系统剪贴板（跨应用搬运文本）
  *   - host_file_read/write/list：对任意主机路径做文件 IO（不依赖 VS Code 是否打开）
  *
- * 传输：MCP stdio（JSON-RPC 2.0, NDJSON），与飞虹 Code 的 McpClient 对齐（protocolVersion 2024-11-05）。
+ * 传输：MCP stdio（JSON-RPC 2.0, NDJSON），与虹启智 Code 的 McpClient 对齐（protocolVersion 2024-11-05）。
  * 注：clipboard 依赖 Windows PowerShell；文件写操作对 C:/Windows 做硬性护栏以防误伤系统。
  */
 'use strict';

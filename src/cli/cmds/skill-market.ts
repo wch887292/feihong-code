@@ -1,6 +1,6 @@
 /**
- * 飞虹 Code (对标 Muse Code · 自研内核)
- * 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹
+ * 虹启智 Code (对标 Muse Code · 自研内核)
+ * 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹
  *
  * 技能市场与脚手架命令
  * 从 cli/run.ts 抽离（B3 架构治理延续，2026-09-28）。
@@ -61,7 +61,7 @@ const SKILL_CATEGORIES: Record<string, string> = {
   'test-gen': '编码开发', 'doc-gen': '办公文档', 'security-audit': '安全审计', performance: '编码开发',
   'dependency-upgrade': '编码开发', onboarding: '其他',
 };
-/** 飞虹官方精选（★ 标记，作为推荐/信任信号，对标生态平台榜单） */
+/** 虹启智官方精选（★ 标记，作为推荐/信任信号，对标生态平台榜单） */
 const FEATURED = new Set<string>([
   'goal', 'plan', 'grill', 'docx', 'pptx', 'xlsx', 'summarize', 'web-research',
   'code-review', 'security-audit',
@@ -100,7 +100,7 @@ export async function runSkillMarketCmd(action: 'search' | 'install' | 'list', q
         console.log(`    ${s.name.padEnd(22)}${featuredStar(s.name)} ${s.description.slice(0, 48)}`);
       }
     }
-    console.log('\n  ★ = 飞虹官方精选（推荐榜）');
+    console.log('\n  ★ = 虹启智官方精选（推荐榜）');
     return;
   }
 

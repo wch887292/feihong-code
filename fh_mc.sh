@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # ============================================================
-# 飞虹 Code -> MediaCrawler 爬虫调用脚本
+# 虹启智 Code -> MediaCrawler 爬虫调用脚本
 # 用法: bash fh_mc.sh --platform <xhs|dy|ks|zhihu> --keywords "<关键词,关键词2>" [--pages <N>]
 # 示例: bash fh_mc.sh --platform xhs --keywords "鞋材,泉州鞋业"
 # 说明: 修改 /www/dk_project/MediaCrawler/config/base_config.py 的 PLATFORM/KEYWORDS 后执行爬虫,

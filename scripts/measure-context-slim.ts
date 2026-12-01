@@ -1,6 +1,6 @@
 /**
- * 飞虹 Code (对标 Muse Code · 自研内核)
- * 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹
+ * 虹启智 Code (对标 Muse Code · 自研内核)
+ * 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹
  *
  * P0-A / P1 上下文瘦身收益量化脚本（离线、无外部依赖、不触网络）：
  *  - 用仓库自身作真实大 snapshot（readRepository(cwd)），避免凭空造数据
@@ -48,7 +48,7 @@ const fullNewPromptTokens = estimateTokens(newModelPrompt); // 改造后整段�
 
 const lines: string[] = [];
 lines.push('# fhcode 上下文瘦身收益量化（P0-A / P1）');
-lines.push('> 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹');
+lines.push('> 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹');
 lines.push(`> 生成时间：${new Date().toISOString()}`);
 lines.push(`> 实测仓库：${snapshot.root}（索引 ${snapshot.fileCount} 文件${snapshot.truncated ? '，已截断' : ''}）`);
 lines.push('');

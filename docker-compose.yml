@@ -1,4 +1,4 @@
-# 飞虹 Code (fhcode) — 稳定部署编排
+# 虹启智 Code (fhcode) — 稳定部署编排
 # 用法：
 #   docker compose up -d          # 启动 Web 控制台（默认 8080）
 #   FH_WEB_TOKEN=xxx docker compose up -d

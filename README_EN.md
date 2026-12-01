@@ -1,7 +1,7 @@
 # Feihong Code (fhcode)
 
 > **Terminal AI Coding Agent** · Benchmarked against Meta Muse Code / Claude Code / Cursor CLI · Differentiated in-house core · Full M0→M9.1 complete · Enterprise RBAC / Audit / SWE Agent
-> Jinjiang Feihongzhi Technology Enterprise Management Co., Ltd. · Feiyang Qiyuan R&D Center · Lead: Wu Cihong
+> Jinjiang Hongqizhi Technology Enterprise Management Co., Ltd. · Feiyang R&D Center · Lead: Wu Cihong
 
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](./LICENSE)
 [![Node.js >= 22.5.0](https://img.shields.io/badge/node-%3E%3D22.5-brightgreen.svg)](https://nodejs.org)
@@ -24,9 +24,9 @@
 
 ## 🌐 Brand & Official Site
 
-This project is developed and maintained by **Jinjiang Feihongzhi Technology Enterprise Management Co., Ltd. · Feiyang Qiyuan R&D Center**, and is a core component of the Feihongzhi klAI product ecosystem.
+This project is developed and maintained by **Jinjiang Hongqizhi Technology Enterprise Management Co., Ltd. · Feiyang R&D Center**, and is a core component of the Hongqizhi klAI product ecosystem.
 
-- 🏠 **Official site**: [https://www.klai.top](https://www.klai.top) — Feihongzhi klAI · Quanzhou manufacturing-AI service provider
+- 🏠 **Official site**: [https://www.klai.top](https://www.klai.top) — Hongqizhi klAI · Quanzhou manufacturing-AI service provider
 - 📦 **Open-source matrix**: [https://www.klai.top/opensource.html](https://www.klai.top/opensource.html)
 - 🤖 **AI Agent portal**: [https://www.klai.top/openclaw.html](https://www.klai.top/openclaw.html)
 
@@ -520,11 +520,11 @@ node dist/cli/index.js --version
 
 ## 🤝 Community Support
 
-Follow Feihongzhi klAI for the latest product updates and technical tutorials:
+Follow Hongqizhi klAI for the latest product updates and technical tutorials:
 
 ![Community QR](https://github.com/wch887292/feihong-code/releases/download/v1.0.0-community/qrcode-community.png)
 
-Scan to join the **Feihongzhi WeChat assistant** for:
+Scan to join the **Hongqizhi WeChat assistant** for:
 - Technical Q&A and deployment guidance
 - Open-source project update notifications
 - Localization service booking (Quanzhou area)
@@ -532,13 +532,13 @@ Scan to join the **Feihongzhi WeChat assistant** for:
 
 ---
 
-*Jinjiang Feihongzhi Technology Enterprise Management Co., Ltd. · Feiyang Qiyuan R&D Center · Lead: Wu Cihong*
+*Jinjiang Hongqizhi Technology Enterprise Management Co., Ltd. · Feiyang R&D Center · Lead: Wu Cihong*
 
 ## 14. Copyright & Attribution
 
-- **Company**: Jinjiang Feihongzhi Technology Enterprise Management Co., Ltd.
-- **R&D Center**: Feiyang Qiyuan R&D Center
+- **Company**: Jinjiang Hongqizhi Technology Enterprise Management Co., Ltd.
+- **R&D Center**: Feiyang R&D Center
 - **Lead**: Wu Cihong
 
-© 2026 Jinjiang Feihongzhi Technology Enterprise Management Co., Ltd. · Feiyang Qiyuan R&D Center · Lead: Wu Cihong
+© 2026 Jinjiang Hongqizhi Technology Enterprise Management Co., Ltd. · Feiyang R&D Center · Lead: Wu Cihong
 Released under the [Apache License 2.0](./LICENSE). Enterprise add-ons (activation key, private deployment, commercial support) are offered under a separate commercial license — see the dual-licensing notice in [NOTICE](./NOTICE).

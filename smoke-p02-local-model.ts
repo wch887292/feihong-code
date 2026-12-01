@@ -1,6 +1,6 @@
 /**
  * P0-2 本地模型自包含 smoke（tsx 直跑；放 repo 根、不入 tests/ 不污染 CI）
- * 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹
+ * 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹
  *
  * 验证点（全离线：起本地 mock Ollama，随机端口）：
  *  1) catalog：3 个模型元数据齐全（id/sizeGb/quantization/useCase）

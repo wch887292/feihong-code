@@ -160,13 +160,13 @@
           "pass": true,
           "genTokens": 298,
           "tokPerSec": 7.05,
-          "answer": "{\"name\": \"飞虹智\", \"year\": 2026}"
+          "answer": "{\"name\": \"虹启智\", \"year\": 2026}"
         },
         "opt": {
           "pass": true,
           "genTokens": 276,
           "tokPerSec": 7.01,
-          "answer": "{\"name\": \"飞虹智\", \"year\": 2026}"
+          "answer": "{\"name\": \"虹启智\", \"year\": 2026}"
         }
       },
       "instruct3": {
@@ -204,7 +204,7 @@
           "pass": true,
           "genTokens": 22,
           "tokPerSec": 34.54,
-          "answer": "```json\n{\"name\": \"飞虹智\", \"year\": 2026}\n```"
+          "answer": "```json\n{\"name\": \"虹启智\", \"year\": 2026}\n```"
         },
         "opt": {
           "pass": false,
@@ -254,7 +254,7 @@
           "pass": false,
           "genTokens": 400,
           "tokPerSec": 11.26,
-          "answer": "```json\n{\n  \"name\": \"飞虹智\","
+          "answer": "```json\n{\n  \"name\": \"虹启智\","
         }
       },
       "instruct3": {

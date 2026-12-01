@@ -1,5 +1,5 @@
 /**
- * 飞虹 Code - Monaco Editor 封装模块
+ * 虹启智 Code - Monaco Editor 封装模块
  * VSCode 同款编辑器内核，提供语法高亮、智能补全、内联 ghost text 等能力
  *
  * 依赖：index.html 中已加载 vendor/monaco/vs/loader.js（AMD loader）
@@ -257,7 +257,7 @@
             return '**' + icon + ' ' + sevName + '** (L' + x.startLineNumber + ':' + x.startColumn + ')  \n' + x.message;
           }).join('\n\n---\n\n');
           return {
-            contents: [{ value: '#### 飞虹 Code 诊断\n\n' + md, isTrusted: true }],
+            contents: [{ value: '#### 虹启智 Code 诊断\n\n' + md, isTrusted: true }],
             range: new monaco.Range(position.lineNumber, 1, position.lineNumber, 1),
           };
         },

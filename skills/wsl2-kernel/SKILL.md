@@ -2,7 +2,7 @@
 name: wsl2-kernel
 description: 管理本机 WSL2 上的自定义编译 Linux 7.3 内核环境（发行版 Ubuntu-22.04，源码 /root/linux-7.3，内核镜像 H:/wsl/kernel/bzImage）。当用户要求查看内核版本、查看 WSL 运行状态、启动或关机 WSL、重新编译内核、回滚到微软默认内核、启用自定义内核、查看内核源码或编译日志时使用本技能。
 metadata:
-  author: 飞虹智研发中心 · 吴赐虹
+  author: 飞扬研发中心 · 吴赐虹
 ---
 
 # WSL2 自定义内核管理

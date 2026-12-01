@@ -112,7 +112,7 @@ async function checkTasks() {
     // 损坏特征：命令以 "by user disabled" 开头（历史事故：schtasks 创建被打断写坏了命令）
     if (/^by\s+user\s+disabled/i.test(cmd)) {
       bad(`计划任务 ${t.name}`, '执行命令已损坏：' + cmd.slice(0, 90));
-    } else if (!cmd || !/\.js/i.test(cmd)) {
+    } else if (!cmd || !/fh-run-hidden|\.vbs|\.js/i.test(cmd)) {
       bad(`计划任务 ${t.name}`, '执行命令异常：' + (cmd || '(空)').slice(0, 90));
     } else if (/已禁用|Disabled/i.test(out) && !/已启用|Enabled/i.test(out)) {
       bad(`计划任务 ${t.name}`, '任务被禁用');
@@ -136,17 +136,27 @@ async function checkLocal() {
   else ok('保活守护 18777', '运行中');
 }
 
-function checkLocalDevice() {
-  if (!fs.existsSync(DEVICES_FILE)) {
-    bad('本地设备表', '文件不存在：' + DEVICES_FILE);
+async function checkLocalDevice() {
+  const tok = readBridgeToken();
+  if (!tok) {
+    bad('本地「家里电脑-本地」', 'web-token.json 无 bridgeToken，无法调用本机设备表接口');
     return;
   }
-  let list = [];
-  try { list = JSON.parse(fs.readFileSync(DEVICES_FILE, 'utf8')) || []; } catch (e) {
-    bad('本地设备表', '解析失败：' + e.message); return;
+  const r = await httpGet('127.0.0.1', 8082, '/api/bridge/devices', { Authorization: 'Bearer ' + tok });
+  if (r.status !== 200) {
+    bad('本地「家里电脑-本地」', '本机 /api/bridge/devices 返回 HTTP ' + r.status + '（服务未启动或鉴权失败）');
+    return;
   }
-  const local = list.find((d) => String(d.name || '').indexOf('家里电脑-本地') >= 0);
-  if (!local) { bad('本地「家里电脑-本地」', '设备表缺失（bridge 注册失败或被清理）'); return; }
+  let j = {};
+  try { j = JSON.parse(r.body); } catch (e) {
+    bad('本地「家里电脑-本地」', '本机设备表 JSON 解析失败：' + e.message); return;
+  }
+  const devs = j.devices || [];
+  const local = devs.find((d) => String(d.name || '').indexOf('家里电脑-本地') >= 0);
+  if (!local) {
+    bad('本地「家里电脑-本地」', '设备表中未找到「家里电脑-本地」（bridge 注册失败或被清理）');
+    return;
+  }
   const ts = Date.parse(local.lastSeenAt || '');
   const age = Number.isFinite(ts) ? Math.round((Date.now() - ts) / 1000) : null;
   if (age !== null && age <= HOME_ONLINE_MS / 1000) ok('本地「家里电脑-本地」', '在线，心跳 ' + age + 's 前');
@@ -192,9 +202,9 @@ function checkKeepaliveLog() {
   // 只看最近 10 分钟的日志（历史 401 是已修复的旧症，不该持续报警）
   const cutoff = Date.now() - 10 * 60 * 1000;
   const recentLines = txt.split(/\r?\n/).filter((l) => {
-    const m = l.match(/(\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2})/);
+    const m = l.match(/(\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:Z|\.\d+)?)/);
     if (!m) return false;
-    const ts = Date.parse(m[1]);
+    const ts = Date.parse(m[1].indexOf('Z') >= 0 ? m[1] : m[1] + 'Z');
     return Number.isFinite(ts) && ts >= cutoff;
   });
   const m401 = recentLines.filter((l) => l.indexOf('HTTP 401') >= 0);
@@ -216,7 +226,7 @@ function checkKeepaliveLog() {
 
   await checkTasks();
   await checkLocal();
-  checkLocalDevice();
+  await checkLocalDevice();
   checkSecret();
   await checkCloudDevices();
   checkKeepaliveLog();

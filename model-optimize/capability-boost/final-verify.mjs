@@ -2,7 +2,7 @@
  * 最终验证轮：E 配置（OLLAMA_KEEP_ALIVE=1h，其余服务参数全默认）
  * ① 4 个 opt 模型速度 3 轮（口径同基线，但记录 wallMs 与 genTokens 用于"答完即停"对比）
  * ② 输出确定性测试：8b + 4b，JSON 题 × 3 次采样，opt(temp 0.3) vs base(出厂默认温度)
- * 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 吴赐虹
+ * 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 吴赐虹
  * 输出：final-verify.json
  */
 import fs from 'fs';
@@ -16,13 +16,13 @@ const LONG_PROMPT = ('企业数字化转型需要从战略、组织、流程、�
   '战略维度要明确目标与路线图；组织维度要调整人才结构与激励机制；' +
   '流程维度要打通端到端价值链；技术维度要构建数据中台与AI能力。').repeat(18);
 
-const JSON_PROMPT = '输出一个JSON对象，包含键 name（值为"飞虹智"）和 year（值为 2026）。只输出 JSON，不要任何其他文字。';
+const JSON_PROMPT = '输出一个JSON对象，包含键 name（值为"虹启智"）和 year（值为 2026）。只输出 JSON，不要任何其他文字。';
 function stripThink(t) { return t.replace(/<think>[\s\S]*?<\/think>/g, '').replace(/<think>[\s\S]*$/g, '').trim(); }
 function jsonOk(t) {
   try {
     const m = stripThink(t).match(/\{[\s\S]*\}/);
     const o = JSON.parse(m ? m[0] : t);
-    return o.name === '飞虹智' && String(o.year) === '2026';
+    return o.name === '虹启智' && String(o.year) === '2026';
   } catch { return false; }
 }
 

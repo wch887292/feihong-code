@@ -1,14 +1,14 @@
-# 飞虹 Code 开源 Skills 使用说明书
+# 虹启智 Code 开源 Skills 使用说明书
 
-> 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心
-> 版本：2026-10-08 ｜ 适用：`fhcode`（飞虹 Code）v8.x
+> 晋江市虹启智信息咨询工作室 · 飞扬研发中心
+> 版本：2026-10-08 ｜ 适用：`fhcode`（虹启智 Code）v8.x
 > 交付物位置：`H:\feihong-code\.fhcode\skills\`
 
 ---
 
 ## 一、本说明书是什么
 
-本说明书配套**已经安装**到飞虹 Code 的 6 个开源 Agent-Skills。它们原本是 Claude Code / Cursor 生态的社区技能，现已被逐一定制为飞虹 Code 的 `SKILL.md` 格式（frontmatter + 触发/执行/输出），放入 `.fhcode/skills/` 目录，开箱即用。
+本说明书配套**已经安装**到虹启智 Code 的 6 个开源 Agent-Skills。它们原本是 Claude Code / Cursor 生态的社区技能，现已被逐一定制为虹启智 Code 的 `SKILL.md` 格式（frontmatter + 触发/执行/输出），放入 `.fhcode/skills/` 目录，开箱即用。
 
 | # | Skill 目录名 | 名称 | 上游仓库 |
 |---|---|---|---|
@@ -25,7 +25,7 @@
 
 ## 二、安装位置与机制
 
-- 飞虹 Code 的 Skills 统一放在：`H:\feihong-code\.fhcode\skills\<目录名>\SKILL.md`
+- 虹启智 Code 的 Skills 统一放在：`H:\feihong-code\.fhcode\skills\<目录名>\SKILL.md`
 - 每个 Skill 是一个文件夹 + 一个 `SKILL.md`，采用 YAML frontmatter（`name` / `description`）+ 正文（触发 / 执行步骤 / 输出格式 / 边界）。
 - 结构示例（已存在）：
   ```
@@ -44,7 +44,7 @@
 
 ### 3.1 REA 逆向工程助手（`rea`）
 - **用途**：逆向分析原生二进制、JS/Electron 应用（含 ASAR）、.NET 程序集、APK、固件、网站；不依赖源码解释功能原理并输出带证据的结论。
-- **使用方式**：直接告诉飞虹 Code"帮我逆向分析 X / 弄懂这个功能怎么实现的"。
+- **使用方式**：直接告诉虹启智 Code"帮我逆向分析 X / 弄懂这个功能怎么实现的"。
 - **一次性初始化**：
   ```bash
   npx rea-agents setup          # 注册 MCP + 工作流
@@ -101,7 +101,7 @@ npx skills add <owner/repo>            # 通用安装
 # 单个 skill 指定安装，如 REA：
 npx skills add morluto/rea --skill reverse-engineer-anything
 ```
-> 安装后建议按飞虹 Code 格式核对一遍 `SKILL.md` 的 frontmatter 与正文结构。
+> 安装后建议按虹启智 Code 格式核对一遍 `SKILL.md` 的 frontmatter 与正文结构。
 
 ### 4.3 卸载
 直接删除对应目录即可：
@@ -129,5 +129,5 @@ Remove-Item -Recurse -Force .fhcode/skills/<名字>
 
 ## 六、维护建议
 - 定期核对上游仓库更新（尤其 REA、claude-mem 这类依赖版本的工具型 Skill）。
-- 保持每个 Skill 只做一件事，`description` 描述"触发场景"而非"实现细节"，便于飞虹 Code 自动命中。
-- 涉及权限、外部部署、写共享系统的动作，仍按飞虹 Code 审批策略执行（`FH_REQUIRE_APPROVAL`）。
+- 保持每个 Skill 只做一件事，`description` 描述"触发场景"而非"实现细节"，便于虹启智 Code 自动命中。
+- 涉及权限、外部部署、写共享系统的动作，仍按虹启智 Code 审批策略执行（`FH_REQUIRE_APPROVAL`）。

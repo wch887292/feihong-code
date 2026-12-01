@@ -1,6 +1,6 @@
 /**
- * 飞虹 Code (对标 Muse Code · 自研内核)
- * 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹
+ * 虹启智 Code (对标 Muse Code · 自研内核)
+ * 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹
  *
  * M5 Web 控制台：自包含 Express 服务骨架 + 多视图 API。
  *   - 任务队列（P4-1 / P5-2 / P6-4）
@@ -105,6 +105,9 @@ import { findRecoverable } from '../runtime/recovery';
 import { verifyCheckpointManifest } from '../runtime/provenance';
 import { listCheckpoints, loadCheckpoint } from '../runtime/session-persist';
 import { getSessionHome, isOfflineByDefault } from '../core/task-executor';
+import { Orchestrator, type OrchestratorDeps } from '../agent/orchestrator';
+import { registerOrchestratorPortFactory } from '../core/orchestrator-port';
+registerOrchestratorPortFactory((deps) => new Orchestrator(deps as OrchestratorDeps));
 
 export interface ServeOptions {
   port?: number;
@@ -1141,7 +1144,7 @@ export function startWebServer(opts: ServeOptions = {}): {
     { name: 'fhcode_list_models', description: '列出 fhcode 当前配置的可用大模型与默认模型。无需参数。', inputSchema: { type: 'object', properties: {}, required: [] } },
     { name: 'fhcode_run', description: '调用 fhcode 在真实沙箱中执行工程级编程任务（写/改/重构代码、跑测试、执行命令、修 bug、审查）。参数：goal(必填), agent_type(write-code/fix-code/exec-command/code-review/general), workspace_dir, model_id, timeout。', inputSchema: { type: 'object', properties: { goal: { type: 'string' }, agent_type: { type: 'string' }, workspace_dir: { type: 'string' }, model_id: { type: 'string' }, timeout: { type: 'number' } }, required: ['goal'] } },
     { name: 'fhcode_local_exec', description: '在本地 Windows 电脑直接执行一条 shell 命令并返回输出（不经审批，即时生效）。参数：command(必填), timeout。用绝对路径 C:\\Users\\Administrator\\...。', inputSchema: { type: 'object', properties: { command: { type: 'string' }, timeout: { type: 'number' } }, required: ['command'] } },
-    { name: 'fhcode_run_with_approval', description: '申请一次需手机审批的本地电脑操作，进入待审批队列，返回 approval_id；用户在飞虹智语音App审批通过后由 fhcode_approve 执行。参数：command(本地命令, 必填, 也可用 goal 代替), timeout, reason(给用户在App上看到的说明)。desc 永远非空，避免手机端审批卡片空白卡死。', inputSchema: { type: 'object', properties: { command: { type: 'string' }, goal: { type: 'string' }, timeout: { type: 'number' }, reason: { type: 'string' } }, required: [] } },
+    { name: 'fhcode_run_with_approval', description: '申请一次需手机审批的本地电脑操作，进入待审批队列，返回 approval_id；用户在虹启智语音App审批通过后由 fhcode_approve 执行。参数：command(本地命令, 必填, 也可用 goal 代替), timeout, reason(给用户在App上看到的说明)。desc 永远非空，避免手机端审批卡片空白卡死。', inputSchema: { type: 'object', properties: { command: { type: 'string' }, goal: { type: 'string' }, timeout: { type: 'number' }, reason: { type: 'string' } }, required: [] } },
     { name: 'fhcode_approve', description: '对 fhcode_run_with_approval 产生的待审批操作决定并落地：approve=true 执行，approve=false 取消。参数：approval_id(必填), approve(必填), timeout。', inputSchema: { type: 'object', properties: { approval_id: { type: 'string' }, approve: { type: 'boolean' }, timeout: { type: 'number' } }, required: ['approval_id', 'approve'] } },
     { name: 'fhcode_list_pending', description: '列出所有待手机审批的操作（pending 状态），返回 JSON 数组。无需参数。', inputSchema: { type: 'object', properties: {}, required: [] } },
   ];
@@ -1175,7 +1178,7 @@ export function startWebServer(opts: ServeOptions = {}): {
         const desc = (args.reason && String(args.reason).trim()) || cmd;
         mcpPending.set(aid, { desc: desc.slice(0, 200), command: cmd, timeout: (Number(args.timeout) || 120), ts: Date.now(), status: 'pending' });
         // 同时回传 command，供手机端在 desc 字段缺失时兜底渲染，杜绝空白审批
-        return JSON.stringify({ approval_id: aid, desc: desc.slice(0, 200), command: cmd, status: 'pending', tip: '操作已暂停，请在飞虹智语音App审批通过后执行' }, null, 2);
+        return JSON.stringify({ approval_id: aid, desc: desc.slice(0, 200), command: cmd, status: 'pending', tip: '操作已暂停，请在虹启智语音App审批通过后执行' }, null, 2);
       }
       if (name === 'fhcode_approve') {
         const item = mcpPending.get(String(args.approval_id || ''));
@@ -1231,9 +1234,9 @@ export function startWebServer(opts: ServeOptions = {}): {
     }
   });
   return {
-    port: (server.address() as AddressInfo).port,
+    port,
     token,
-    url: `http://localhost:${(server.address() as AddressInfo).port}`,
+    url: `http://localhost:${port}`,
     close: () => server.close(),
   };
 }

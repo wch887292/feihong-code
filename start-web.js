@@ -1,6 +1,6 @@
 /**
- * 飞虹 Code (对标 Muse Code · 自研内核)
- * 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹
+ * 虹启智 Code (对标 Muse Code · 自研内核)
+ * 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹
  *
  * Web 控制台一键启动脚本（简化版）
  */
@@ -21,8 +21,8 @@ const _portArgSp = process.argv.find((a, i) => a === '--port' && process.argv[i 
 const PORT = parseInt(_portArgEq ?? _portArgSp ?? '8080');
 
 console.log(`\n${'═'.repeat(50)}`);
-console.log('  飞虹 Code Web 控制台 启动');
-console.log('  晋江市飞虹智科技企业管理有限公司');
+console.log('  虹启智 Code Web 控制台 启动');
+console.log('  晋江市虹启智信息咨询工作室');
 console.log(`${'═'.repeat(50)}\n`);
 
 // 1. 编译检查

@@ -94,7 +94,7 @@ python -m swebench.harness.make_report \
 
 ## 六、基础设施说明
 
-- 评测框架: 飞虹Code 自研 Agent 内核 (ReAct 循环 + SEARCH/REPLACE 补丁)
+- 评测框架: 虹启智Code 自研 Agent 内核 (ReAct 循环 + SEARCH/REPLACE 补丁)
 - 并发: 2 分片 (免费 API 限流防护)
 - 实例间隔: 10s
 - TIME_CAP: 3600s/分片

@@ -1,6 +1,6 @@
 /**
- * 飞虹 Code (对标 Muse Code · 自研内核)
- * 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹
+ * 虹启智 Code (对标 Muse Code · 自研内核)
+ * 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹
  *
  * 微信桥接（WeChat Bridge）：
  *  - 企业微信应用：入站消息回调 + 出站主动回复（双向对话）
@@ -426,7 +426,7 @@ export async function handleWechatCallback(
     // 事件消息（关注/取消关注等）→ 简单响应
     if (msg.msgType === 'event') {
       if (msg.event === 'subscribe' || msg.event === 'enter_agent') {
-        const reply = buildTextReply(msg, '欢迎使用飞虹 Code AI 助手！直接发送消息即可开始对话，支持代码编写、问题排查、文档生成等。');
+        const reply = buildTextReply(msg, '欢迎使用虹启智 Code AI 助手！直接发送消息即可开始对话，支持代码编写、问题排查、文档生成等。');
         return { status: 200, body: reply, contentType: 'application/xml' };
       }
       return { status: 200, body: 'success', contentType: 'text/plain' };

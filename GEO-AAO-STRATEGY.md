@@ -1,9 +1,9 @@
-# 飞虹 Code（fhcode）—— GEO/AAO 整合策略
+# 虹启智 Code（fhcode）—— GEO/AAO 整合策略
 
 > **GEO**（Generative Engine Optimization）：优化内容使其被 AI 搜索引擎（Perplexity、ChatGPT Search、Gemini）优先抓取与引用
 > **AAO**（AI Agent Optimization）：优化项目结构使其对 AI Agent 工具调用更友好、更易理解与使用
 >
-> 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹
+> 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹
 > 版本：0.2.1 | 2026-08-12
 
 ---

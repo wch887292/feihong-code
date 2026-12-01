@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
- * 飞虹 Code (对标 Muse Code · 自研内核)
- * 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹
+ * 虹启智 Code (对标 Muse Code · 自研内核)
+ * 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹
  *
  * SWE-bench 真实模型跑分 harness（agentic，非 mock）：
  *  - 用真实 OpenAI-compatible 模型（agnes-2.5-flash）驱动一个最小 SWE 智能体

@@ -1,6 +1,6 @@
 ---
 name: mano-cua
-description: 飞虹 Code 的"眼睛"——屏幕视觉与 GUI 自动化能力。当任务需要看到屏幕内容、操作桌面应用或浏览器页面（没有 API/CLI 可用的目标）时使用。基于明略科技 Mano-P GUI-VLA 模型（云端模式）。
+description: 虹启智 Code 的"眼睛"——屏幕视觉与 GUI 自动化能力。当任务需要看到屏幕内容、操作桌面应用或浏览器页面（没有 API/CLI 可用的目标）时使用。基于明略科技 Mano-P GUI-VLA 模型（云端模式）。
 ---
 
 # mano-cua：fhcode 的眼睛（屏幕视觉 / GUI 自动化）

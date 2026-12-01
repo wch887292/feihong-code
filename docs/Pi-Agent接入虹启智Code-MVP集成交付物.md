@@ -1,18 +1,18 @@
-# Pi-Agent 接入飞虹Code — MVP 集成交付物
+# Pi-Agent 接入虹启智Code — MVP 集成交付物
 
-> **文档定位**：按「Pi-Agent 接入飞虹Code 价值分析」一文末尾要求，输出两份可扩展交付物：
-> ① `pi-agent-core` 对接飞虹Code 自定义工具的最小集成伪代码示例；
+> **文档定位**：按「Pi-Agent 接入虹启智Code 价值分析」一文末尾要求，输出两份可扩展交付物：
+> ① `pi-agent-core` 对接虹启智Code 自定义工具的最小集成伪代码示例；
 > ② MVP 版本完整开发任务拆解清单。
 >
-> **基线声明**：本交付物以 `docs/Pi-Agent接入飞虹Code价值分析-开发文档.md`（v1.0，2026-09-05，源码实证）为事实基线。该文档核验结论：飞虹Code 现有自研内核已覆盖 Pi 约 80% 能力（Agent 循环、工具系统、沙箱/RBAC、哈希链审计、多模型路由、变更管理、Web 控制台）。因此：
+> **基线声明**：本交付物以 `docs/Pi-Agent接入虹启智Code价值分析-开发文档.md`（v1.0，2026-09-05，源码实证）为事实基线。该文档核验结论：虹启智Code 现有自研内核已覆盖 Pi 约 80% 能力（Agent 循环、工具系统、沙箱/RBAC、哈希链审计、多模型路由、变更管理、Web 控制台）。因此：
 > - 伪代码提供**方案 B（SDK 嵌入 pi-agent-core）**的完整最小实现，供决策层若选接入时使用，并附不可妥协的安全红线；
 > - 任务拆解按**方案 A（特性移植，推荐）**落地，复用现有组件，仅补齐已验证的真实缺口（仓库级 ACL、Web 变更面板接线、steer()、事件 Schema、审计查询）。
 >
-> *编制：飞扬企源研发中心 · 2026-09-05*
+> *编制：飞扬研发中心 · 2026-09-05*
 
 ---
 
-## 交付物一：pi-agent-core 对接飞虹Code 自定义工具 · 最小集成伪代码
+## 交付物一：pi-agent-core 对接虹启智Code 自定义工具 · 最小集成伪代码
 
 ### 0. 使用前提与安全红线（先读）
 
@@ -22,9 +22,9 @@
 |---|------|------|
 | 1 | **不注册 Pi 原生工具** | 禁止注册 Pi 内置 `read/write/edit/bash`（无沙箱、无审批、无审计），全部替换为下方平台封装工具 |
 | 2 | **beforeToolCall 挂平台守卫** | 必须复用 `src/enterprise/guard.ts` 的 RBAC 策略检查，deny 优先，审计失败=拒绝 |
-| 3 | **Pi 进程禁止持有服务器文件系统句柄** | 文件 IO 只能经飞虹Code 内部 HTTP API；Pi 内核运行在受限进程/容器内 |
+| 3 | **Pi 进程禁止持有服务器文件系统句柄** | 文件 IO 只能经虹启智Code 内部 HTTP API；Pi 内核运行在受限进程/容器内 |
 | 4 | **审计以平台为准** | 哈希链审计（`audit.ts`）与事件日志（`event-log.ts`）为唯一权威记录，Pi 事件流仅作入参 |
-| 5 | **不采用 pi-tui** | Web 端交互 UI 全部由飞虹Code 自研（现有 Web 控制台 + Monaco） |
+| 5 | **不采用 pi-tui** | Web 端交互 UI 全部由虹启智Code 自研（现有 Web 控制台 + Monaco） |
 | 6 | **上游依赖核验** | 引入前完成：许可证商用条款核验、版本锁死、源码审计、数据留存策略确认 |
 
 ### 1. SDK 嵌入模式 · 完整最小实现
@@ -37,7 +37,7 @@
 
 import { createAgent, defineTool } from '@earendil-works/pi-agent-core';
 import { createModelAdapter } from 'pi-ai';
-import { feihongApi } from './feihong-api-client';      // 飞虹Code 内部 HTTP 客户端
+import { feihongApi } from './feihong-api-client';      // 虹启智Code 内部 HTTP 客户端
 import { enterpriseGuard } from '../enterprise/guard';  // 复用平台 RBAC 守卫
 import { audit, eventLog } from '../enterprise/audit';  // 复用平台审计/事件日志
 import { sseChannel } from '../web/sse-channel';        // 复用平台 SSE 通道
@@ -67,7 +67,7 @@ const feihongReadFile = defineTool({
     maxDepth: { type: 'number', optional: true },   // 目录展开深度
   },
   async run(args, ctx) {
-    // 全部操作经飞虹Code 内部接口，服务器磁盘不可达
+    // 全部操作经虹启智Code 内部接口，服务器磁盘不可达
     const res = await feihongApi.repo.read({
       repoId: args.repoId, path: args.path, ref: args.ref,
       userId: ctx.userId,
@@ -248,7 +248,7 @@ async function checkSteer(state: AgentState): Promise<void> {
 
 ### 1. MVP 目标与范围
 
-**产品目标**：用户在飞虹Code Web 工作台输入自然语言开发需求 → Agent 仅读取用户有权限的仓库上下文 → 生成代码 Diff 草稿（不直接合并主分支）→ 用户预览确认后合并 → 全链路可审计。
+**产品目标**：用户在虹启智Code Web 工作台输入自然语言开发需求 → Agent 仅读取用户有权限的仓库上下文 → 生成代码 Diff 草稿（不直接合并主分支）→ 用户预览确认后合并 → 全链路可审计。
 
 **范围边界（MVP 不做）**：
 - ❌ 多智能体 / 子 Plan / 子 Agent
@@ -269,7 +269,7 @@ async function checkSteer(state: AgentState): Promise<void> {
 |------|------|----------|------|------|
 | P0.1 | 复跑源码核验清单：确认 orchestrator/tools/guard/audit/model-router/change-manager 现状与《开发文档》一致 | 核验表 10 项全部勾对；如有偏差更新基线文档 | — | 0.5 |
 | P0.2 | 定义统一事件 Schema：`agent_start / tool_call / tool_result / steer / turn_end / session_end` | Schema 版本 v1 评审通过，字段含 sessionId/iteration/tool/args(脱敏)/usage | P0.1 | 0.5 |
-| P0.3 | 定义飞虹Code 内部 API 契约：`repo/read`、`repo/search`、`repo/stage-diff`、`repo/commit-draft`、`sandbox/exec`、`audit/query` | OpenAPI 草稿评审通过；鉴权方式（服务间 token）明确 | P0.1 | 0.5 |
+| P0.3 | 定义虹启智Code 内部 API 契约：`repo/read`、`repo/search`、`repo/stage-diff`、`repo/commit-draft`、`sandbox/exec`、`audit/query` | OpenAPI 草稿评审通过；鉴权方式（服务间 token）明确 | P0.1 | 0.5 |
 | P0.4 | 搭后端工程骨架：Web 服务独立模块 + 会话存储 schema 迁移 | 服务可启动，空会话可建可查 | — | 0.5 |
 
 #### 阶段 P1：内核服务化（Web 平台底座，5 人·日）
@@ -352,4 +352,4 @@ async function checkSteer(state: AgentState): Promise<void> {
 
 ---
 
-*文档版本：v1.0（2026-09-05）· 关联文档：Pi-Agent接入飞虹Code价值分析-开发文档.md · 编制：飞扬企源研发中心*
+*文档版本：v1.0（2026-09-05）· 关联文档：Pi-Agent接入虹启智Code价值分析-开发文档.md · 编制：飞扬研发中心*

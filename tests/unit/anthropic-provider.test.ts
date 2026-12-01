@@ -1,6 +1,6 @@
 /**
  * Anthropic Messages Provider 单元测试
- * 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹
+ * 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹
  *
  * 覆盖：system 抽取 / 消息与工具映射 / tool_use→ToolCall 归一 / 非 200 → ModelError
  */

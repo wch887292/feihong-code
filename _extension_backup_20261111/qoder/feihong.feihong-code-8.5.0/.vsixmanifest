@@ -2,8 +2,8 @@
 	<PackageManifest Version="2.0.0" xmlns="http://schemas.microsoft.com/developer/vsx-schema/2011" xmlns:d="http://schemas.microsoft.com/developer/vsx-schema-design/2011">
 		<Metadata>
 			<Identity Language="en-US" Id="feihong-code" Version="8.5.0" Publisher="feihong" />
-			<DisplayName>飞虹 Code</DisplayName>
-			<Description xml:space="preserve">飞虹 Code AI 编程助手 - 对话、代码生成、任务派发</Description>
+			<DisplayName>虹启智 Code</DisplayName>
+			<Description xml:space="preserve">虹启智 Code AI 编程助手 - 对话、代码生成、任务派发</Description>
 			<Tags></Tags>
 			<Categories>AI,Programming Languages</Categories>
 			<GalleryFlags>Public</GalleryFlags>

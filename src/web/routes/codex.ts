@@ -1,6 +1,6 @@
 /**
- * 飞虹 Code - Codex 进程级嫁接路由（B3-c 拆分自 web/server.ts）
- * 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹
+ * 虹启智 Code - Codex 进程级嫁接路由（B3-c 拆分自 web/server.ts）
+ * 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹
  *
  * fhcode 调度 → Codex CLI 执行（需 OpenAI 账号登录）
  *  - /api/codex/status  检测 Codex 安装/版本/登录状态 + 派发开关状态

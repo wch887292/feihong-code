@@ -1,4 +1,4 @@
-# 飞虹 Code (fhcode) — 稳定部署镜像
+# 虹启智 Code (fhcode) — 稳定部署镜像
 # 多阶段构建：构建阶段编译 TS -> dist，运行阶段仅携带生产依赖。
 # 注意：本项目用 src/web/express.d.ts 提供本地 Express 类型声明，
 # 不依赖 @types/express，因此构建是密封（hermetic）且可复现的。

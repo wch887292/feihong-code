@@ -1,7 +1,7 @@
 {
   "name": "feihong-code",
   "version": "8.13.8",
-  "description": "fhcode（飞虹 Code）— 终端 AI 编程智能体：多模型路由（DeepSeek/通义/Ollama/OpenAI）、企业级 RBAC 审计、全自动 SWE Agent、支持离线私有化。源代码 Apache-2.0 开源自托管，企业版增值能力（激活码、完全私有化部署与商业支持）采用商业授权双轨模式。",
+  "description": "fhcode（虹启智 Code）— 终端 AI 编程智能体：多模型路由（DeepSeek/通义/Ollama/OpenAI）、企业级 RBAC 审计、全自动 SWE Agent、支持离线私有化。源代码 Apache-2.0 开源自托管，企业版增值能力（激活码、完全私有化部署与商业支持）采用商业授权双轨模式。",
   "bin": {
     "fhcode": "dist/cli/index.js"
   },
@@ -36,9 +36,9 @@
     "check:compliance": "node scripts/check-compliance-claims.mjs",
     "bump": "node scripts/bump-version.mjs",
     "eval": "node scripts/eval.mjs",
-    "test": "node --test-force-exit --import tsx --import ./tests/helpers/force-offline.mjs --test tests/unit/*.test.ts",
-    "test:integration": "node --import tsx --import ./tests/helpers/force-offline.mjs --test tests/integration/*.test.ts",
-    "verify": "npm run typecheck && npm run check:version && npm run check:catalog && npm run build && npm run verify:m4 && npm run verify:m6 && npm run verify:m7 && npm run verify:m8 && npm run verify:m9 && npm run verify:routines && npm run verify:policy && npm run verify:boundary",
+    "test": "node --test-force-exit --import tsx --import ./tests/helpers/force-offline.ts --test tests/unit/*.test.ts",
+    "test:integration": "node --import tsx --import ./tests/helpers/force-offline.ts --test tests/integration/*.test.ts",
+    "verify": "npm run typecheck && npm run check:version && npm run check:catalog && npm run build && npm run verify:m4 && npm run verify:m6 && npm run verify:m7 && npm run verify:m8 && npm run verify:m9 && npm run verify:routines && npm run verify:policy && npm run verify:boundary && npm run verify:skills",
     "prepublishOnly": "npm run build",
     "electron": "electron .",
     "electron:dev": "electron .",
@@ -48,7 +48,8 @@
     "security": "node scripts/_security-check.cjs",
     "secret-scan": "node scripts/_secret-scan.cjs",
     "secret-scan:ci": "node scripts/_secret-scan.cjs",
-    "verify:boundary": "node scripts/check-layer-boundary.mjs"
+    "verify:boundary": "node scripts/check-layer-boundary.mjs",
+    "verify:skills": "node scripts/gen-skill-manifest.mjs"
   },
   "keywords": [
     "ai",
@@ -92,7 +93,7 @@
     "agentic-ai",
     "prompt-template"
   ],
-  "author": "吴赐虹 (晋江市飞虹智科技企业管理有限公司) <wch887292@gmail.com>",
+  "author": "吴赐虹 (晋江市虹启智信息咨询工作室) <wch887292@gmail.com>",
   "license": "Apache-2.0",
   "repository": {
     "type": "git",
@@ -144,8 +145,8 @@
   },
   "build": {
     "appId": "com.feihong.code",
-    "productName": "飞虹 Code",
-    "copyright": "Copyright © 2026 晋江市飞虹智科技企业管理有限公司",
+    "productName": "虹启智 Code",
+    "copyright": "Copyright © 2026 晋江市虹启智信息咨询工作室",
     "directories": {
       "output": "release"
     },
@@ -183,10 +184,10 @@
       "allowToChangeInstallationDirectory": true,
       "createDesktopShortcut": true,
       "createStartMenuShortcut": true,
-      "shortcutName": "飞虹 Code"
+      "shortcutName": "虹启智 Code"
     },
     "portable": {
-      "artifactName": "飞虹Code-Portable-${version}.exe"
+      "artifactName": "虹启智Code-Portable-${version}.exe"
     },
     "linux": {
       "target": [
@@ -205,8 +206,8 @@
       ],
       "icon": "electron/icon.png",
       "category": "Development",
-      "maintainer": "晋江市飞虹智科技企业管理有限公司",
-      "synopsis": "飞虹 Code 智能开发平台"
+      "maintainer": "晋江市虹启智信息咨询工作室",
+      "synopsis": "虹启智 Code 智能开发平台"
     },
     "mac": {
       "target": [

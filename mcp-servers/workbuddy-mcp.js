@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * 飞虹 Code · WorkBuddy MCP 服务器
+ * 虹启智 Code · WorkBuddy MCP 服务器
  * 腾讯 WorkBuddy（腾讯云 AI 编程助手）接入
  *
  * 环境变量：

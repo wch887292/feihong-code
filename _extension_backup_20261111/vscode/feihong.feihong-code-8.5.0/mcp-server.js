@@ -1,16 +1,16 @@
 /**
- * 飞虹 Code VS Code 扩展 · 内置 MCP 服务器（工具提供侧）
- * 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹
+ * 虹启智 Code VS Code 扩展 · 内置 MCP 服务器（工具提供侧）
+ * 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹
  *
  * 作用：把 VS Code 的能力（读/写/改文件、列文件、搜索、跑命令、取诊断、执行命令）
- *       作为 MCP 工具暴露给飞虹 Code（智能体）。
+ *       作为 MCP 工具暴露给虹启智 Code（智能体）。
  *
  * 传输：本模块在扩展宿主内监听本地 TCP（127.0.0.1:9599），使用 NDJSON 信封
  *       { id, tool, args } -> { id, ok, output, error }。
- *       真正的 MCP stdio 协议由同目录 mcp-bridge.js 承接（被飞虹 Code spawn），
+ *       真正的 MCP stdio 协议由同目录 mcp-bridge.js 承接（被虹启智 Code spawn），
  *       桥只负责把 tools/call 转发到本 socket。
  *
- * 为什么拆两层：飞虹 Code 的 MCP 客户端是 stdio-only（spawn 子进程）。而 VS Code 的
+ * 为什么拆两层：虹启智 Code 的 MCP 客户端是 stdio-only（spawn 子进程）。而 VS Code 的
  *       vscode.* API 只能在扩展宿主内调用，无法被外部 spawn 的进程直接访问。因此
  *       由"扩展内 socket 服务"持有真实能力，"stdio 桥"只做协议转换与转发。
  */
@@ -28,7 +28,7 @@ let outChannel = null;
 
 function log(...args) {
   if (!outChannel) {
-    try { outChannel = vscode.window.createOutputChannel('飞虹 Code MCP'); } catch { /* noop */ }
+    try { outChannel = vscode.window.createOutputChannel('虹启智 Code MCP'); } catch { /* noop */ }
   }
   const line = args.map((a) => (typeof a === 'string' ? a : JSON.stringify(a))).join(' ');
   if (outChannel) outChannel.appendLine('[vscode-mcp] ' + line);

@@ -1,9 +1,9 @@
 #!/usr/bin/env node
 /**
- * 飞虹 Code · 数据库 MCP 服务器（工具提供侧，stdio）
- * 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹
+ * 虹启智 Code · 数据库 MCP 服务器（工具提供侧，stdio）
+ * 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹
  *
- * 作用：把"查库"能力作为 MCP 工具暴露给飞虹 Code，让智能体能够直接对数据库执行查询、
+ * 作用：把"查库"能力作为 MCP 工具暴露给虹启智 Code，让智能体能够直接对数据库执行查询、
  *       列表明细、查看表结构，从而理解业务数据、核对结果、辅助生成报表/SQL。
  *
  * 引擎：
@@ -17,7 +17,7 @@
  *     并在参数里携带，且 db_query 会二次校验语句类型，写语句未授权一律拒绝。
  *   - 不在任何日志/返回里泄露数据库密码。
  *
- * 传输：MCP stdio（JSON-RPC 2.0, NDJSON），与飞虹 Code 的 McpClient 对齐（protocolVersion 2024-11-05）。
+ * 传输：MCP stdio（JSON-RPC 2.0, NDJSON），与虹启智 Code 的 McpClient 对齐（protocolVersion 2024-11-05）。
  */
 'use strict';
 const fs = require('fs');

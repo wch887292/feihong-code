@@ -1,5 +1,5 @@
 {
-  "description": "飞虹 Code MCP 服务器配置 - 5大平台接入",
+  "description": "虹启智 Code MCP 服务器配置 - 5大平台接入",
   "mcpServers": {
     "doubao": {
       "name": "doubao",

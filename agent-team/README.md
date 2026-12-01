@@ -1,4 +1,4 @@
-# 飞虹智 · AI 员工军团系统（feihongzhi_agents）
+# 虹启智 · AI 员工军团系统（hongqizhi_agents）
 
 17 个 AI 员工模块 + 11 调度官的一人公司运营系统。按开发文档《AI 员工军团系统开发文档》实现。
 

@@ -1,7 +1,7 @@
 /**
  * 第二轮消测①：num_thread 扫描（API options.num_thread 覆盖 Modelfile）
  * 当前服务配置：PARALLEL=2 / KV=q8_0 / FA=1（第一轮 A 组合）
- * 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 吴赐虹
+ * 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 吴赐虹
  */
 import fs from 'fs';
 

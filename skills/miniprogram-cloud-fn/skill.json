@@ -1,0 +1,10 @@
+{
+  "id": "miniprogram-cloud-fn",
+  "name": "微信小程序云开发助手",
+  "version": "1.0.0",
+  "description": "协助开发微信小程序云函数与云数据库",
+  "author": "虹启智科",
+  "category": "miniapp",
+  "permissions": ["read:src", "write:src"],
+  "entry": "scripts/main.mjs"
+}

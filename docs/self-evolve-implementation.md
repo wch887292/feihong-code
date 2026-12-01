@@ -162,4 +162,4 @@ class CustomHook {
 
 - Node.js >= 22.5.0
 - TypeScript >= 5.0
-- 飞虹 Code >= 0.5.0
+- 虹启智 Code >= 0.5.0

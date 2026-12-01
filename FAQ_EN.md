@@ -49,8 +49,8 @@ Three ways: `npm install -g feihong-code` (global), Docker (multi-stage `Dockerf
 Under `<FH_HOME>` (default `~/.feihong-code`), split per tenant: `sessions/`, `audit/`, `goals/`. Tenant IDs are strictly validated to prevent `../` traversal; tenants are fully isolated.
 
 **Q15. The project is MIT — can I use it commercially?**
-Yes. fhcode is Apache-2.0 licensed and self-hostable. Enterprise features (RBAC/audit/tenant/quota) are part of the open-source codebase. For commercial deployment support, contact the Feihongzhi klAI team (see Community Support in README).
+Yes. fhcode is Apache-2.0 licensed and self-hostable. Enterprise features (RBAC/audit/tenant/quota) are part of the open-source codebase. For commercial deployment support, contact the Hongqizhi klAI team (see Community Support in README).
 
 ---
 
-*Jinjiang Feihongzhi Technology Enterprise Management Co., Ltd. · Feiyang Qiyuan R&D Center · Lead: Wu Cihong*
+*Jinjiang Hongqizhi Technology Enterprise Management Co., Ltd. · Feiyang R&D Center · Lead: Wu Cihong*

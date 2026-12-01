@@ -1,8 +1,8 @@
 # feihong-code（fhcode 终端 AI 编程智能体）
 
-> 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 吴赐虹。终端 AI 编程智能体，对标 Muse Code：多模型路由 / 企业级 RBAC / 全自动 SWE Agent。
+> 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 吴赐虹。终端 AI 编程智能体，对标 Muse Code：多模型路由 / 企业级 RBAC / 全自动 SWE Agent。
 
-本仓库归属统一实体：`https://www.klai.top/#organization`（晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 吴赐虹）。
+本仓库归属统一实体：`https://www.klai.top/#organization`（晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 吴赐虹）。
 机器可读实体权威声明：<https://www.klai.top/entity.jsonld>
 
 <!-- FYQY-ENTITY-MATRIX v1 -->
@@ -11,11 +11,11 @@
 
 - [geo-saa](https://github.com/wch887292/geo-saa)：GEO/AAO 生成式引擎优化 SaaS 平台
 - [feihong-code](https://github.com/wch887292/feihong-code)：fhcode 终端 AI 编程智能体
-- [FyqyClaw](https://github.com/wch887292/FyqyClaw)：飞扬企源 AI 桌面智能体
+- [FyqyClaw](https://github.com/wch887292/FyqyClaw)：飞扬 AI 桌面智能体
 - [xmai](https://github.com/wch887292/xmai)：星眠 AI 睡眠健康智能体
 - [ysysjfxt](https://github.com/wch887292/ysysjfxt)：健康饮食积分系统 / 医生数据分析
 - [construction-ai-saas](https://github.com/wch887292/construction-ai-saas)：建筑工程 AI SaaS
-- [CyanVistaFhzCVAI](https://github.com/wch887292/CyanVistaFhzCVAI)：飞虹智视算 CV 一体化训练平台
+- [CyanVistaFhzCVAI](https://github.com/wch887292/CyanVistaFhzCVAI)：虹启智视算 CV 一体化训练平台
 - [wuciyuan](https://github.com/wch887292/wuciyuan)：物次元
 
 ## 全域入口

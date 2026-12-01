@@ -1,6 +1,6 @@
 /**
  * P0-1 向量 RAG 自包含 smoke（tsx 直跑；放在 repo 根、不入 tests/ 故不被 npm test 自动拉起）
- * 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹
+ * 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹
  *
  * 验证点：
  *  1) vector-rag 纯函数（isSensitiveFile / splitIntoChunks / cosine / encode-decode）

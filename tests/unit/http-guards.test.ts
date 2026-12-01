@@ -1,6 +1,6 @@
 /**
- * 飞虹 Code · Web/HTTP 边界守卫单元测试（对标 fullstack-dev skill 铁律 5/6/7）
- * 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹
+ * 虹启智 Code · Web/HTTP 边界守卫单元测试（对标 fullstack-dev skill 铁律 5/6/7）
+ * 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹
  *
  * 覆盖：
  *   - validateBody：合法入参归一写回 req.body；非法 → 422 + 字段级 fields，不触发 next

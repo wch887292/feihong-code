@@ -1,6 +1,6 @@
 /**
- * 飞虹 Code (对标 Muse Code · 自研内核)
- * 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹
+ * 虹启智 Code (对标 Muse Code · 自研内核)
+ * 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹
  *
  * ④ 工作记忆增强 CLI（对标纳米Work 记忆复用 / Codex memories 命名空间）：
  *   fhcode memory profile   业务画像：跨会话沉淀的任务/决策/产物/偏好总览
@@ -32,7 +32,7 @@ export async function runMemoryCmd(
     }
     case 'stats': {
       const s = lm.getStats();
-      console.log('飞虹 Code 分层记忆统计');
+      console.log('虹启智 Code 分层记忆统计');
       console.log(`  工作记忆消息数：${s.workingMemoryCount}`);
       console.log(`  任务记忆 Checkpoint：${s.taskMemoryCount}（累计 ${s.totalCheckpoints}）`);
       console.log(`  项目记忆条目：${s.projectMemoryCount}`);

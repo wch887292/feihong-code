@@ -1,0 +1,1814 @@
+{
+ "dirs": [
+  {
+   "name": "bench",
+   "files": 62407,
+   "bytes": 1001401693
+  },
+  {
+   "name": "node_modules",
+   "files": 27708,
+   "bytes": 957780111
+  },
+  {
+   "name": "release",
+   "files": 77,
+   "bytes": 396633428
+  },
+  {
+   "name": "runtime",
+   "files": 88,
+   "bytes": 396536389
+  },
+  {
+   "name": "_OLD_BRAND_ARCHIVE_20261119",
+   "files": 5,
+   "bytes": 289328998
+  },
+  {
+   "name": "android",
+   "files": 1801,
+   "bytes": 36282527
+  },
+  {
+   "name": "dist",
+   "files": 680,
+   "bytes": 29393237
+  },
+  {
+   "name": "skills",
+   "files": 1340,
+   "bytes": 11305567
+  },
+  {
+   "name": ".fhhome",
+   "files": 11,
+   "bytes": 4631257
+  },
+  {
+   "name": "docs",
+   "files": 78,
+   "bytes": 4190751
+  },
+  {
+   "name": "~",
+   "files": 15,
+   "bytes": 3691881
+  },
+  {
+   "name": "src",
+   "files": 280,
+   "bytes": 3326941
+  },
+  {
+   "name": ".fhcode",
+   "files": 378,
+   "bytes": 3043855
+  },
+  {
+   "name": "sync-server",
+   "files": 635,
+   "bytes": 2466886
+  },
+  {
+   "name": "public",
+   "files": 1,
+   "bytes": 1298961
+  },
+  {
+   "name": "scripts",
+   "files": 99,
+   "bytes": 1109749
+  },
+  {
+   "name": "fhcode云电脑调研",
+   "files": 8,
+   "bytes": 1103124
+  },
+  {
+   "name": "exports",
+   "files": 2,
+   "bytes": 709378
+  },
+  {
+   "name": "pelican-coast-3d",
+   "files": 2,
+   "bytes": 629169
+  },
+  {
+   "name": "agent-team",
+   "files": 97,
+   "bytes": 610785
+  },
+  {
+   "name": "tests",
+   "files": 116,
+   "bytes": 603054
+  },
+  {
+   "name": "app-mobile",
+   "files": 10,
+   "bytes": 432762
+  },
+  {
+   "name": ".ui-check",
+   "files": 5,
+   "bytes": 431035
+  },
+  {
+   "name": "cloud-agent",
+   "files": 35,
+   "bytes": 241468
+  },
+  {
+   "name": "logs",
+   "files": 27,
+   "bytes": 198654
+  },
+  {
+   "name": ".tmp-upstream",
+   "files": 11,
+   "bytes": 196797
+  },
+  {
+   "name": "vscode-extension",
+   "files": 11,
+   "bytes": 181589
+  },
+  {
+   "name": "_extension_backup_20261111",
+   "files": 29,
+   "bytes": 155169
+  },
+  {
+   "name": "electron",
+   "files": 4,
+   "bytes": 139552
+  },
+  {
+   "name": "mcp-servers",
+   "files": 15,
+   "bytes": 118817
+  },
+  {
+   "name": "model-optimize",
+   "files": 26,
+   "bytes": 107705
+  },
+  {
+   "name": "asset-pipeline",
+   "files": 12,
+   "bytes": 57795
+  },
+  {
+   "name": "fhcode-theone-enhance",
+   "files": 11,
+   "bytes": 43506
+  },
+  {
+   "name": "reports",
+   "files": 8,
+   "bytes": 42438
+  },
+  {
+   "name": ".github",
+   "files": 12,
+   "bytes": 35563
+  },
+  {
+   "name": "复盘分析_2026-09-14",
+   "files": 1,
+   "bytes": 30612
+  },
+  {
+   "name": "templates",
+   "files": 17,
+   "bytes": 29381
+  },
+  {
+   "name": "qwen3-optimize",
+   "files": 6,
+   "bytes": 28527
+  },
+  {
+   "name": "integrations",
+   "files": 2,
+   "bytes": 20791
+  },
+  {
+   "name": "funasr-server",
+   "files": 3,
+   "bytes": 11679
+  },
+  {
+   "name": "submission",
+   "files": 4,
+   "bytes": 10025
+  },
+  {
+   "name": "artifacts",
+   "files": 1,
+   "bytes": 5784
+  },
+  {
+   "name": "custom-agents",
+   "files": 5,
+   "bytes": 5650
+  },
+  {
+   "name": "doc-fetch-resources",
+   "files": 1,
+   "bytes": 4692
+  },
+  {
+   "name": ".fhcode-ci",
+   "files": 2,
+   "bytes": 4522
+  },
+  {
+   "name": ".agents",
+   "files": 1,
+   "bytes": 4429
+  },
+  {
+   "name": "docker-cloudpc",
+   "files": 2,
+   "bytes": 3559
+  },
+  {
+   "name": ".workbuddy",
+   "files": 1,
+   "bytes": 3191
+  },
+  {
+   "name": "deploy-apk",
+   "files": 1,
+   "bytes": 2888
+  },
+  {
+   "name": "qwen35-4b-kimik3",
+   "files": 1,
+   "bytes": 2321
+  },
+  {
+   "name": "feihong-code",
+   "files": 3,
+   "bytes": 1009
+  },
+  {
+   "name": ".feihong-code",
+   "files": 1,
+   "bytes": 54
+  },
+  {
+   "name": "event-driven",
+   "files": 0,
+   "bytes": 0
+  }
+ ],
+ "rootFiles": 105,
+ "rootBytes": 5595485,
+ "sensitiveFiles": [
+  {
+   "path": ".env",
+   "size": 11221
+  },
+  {
+   "path": ".env.bak-2026-10-18T06-50-35-980Z",
+   "size": 4868
+  },
+  {
+   "path": ".env.bak-2026-11-15T15-10-31-773Z",
+   "size": 10111
+  },
+  {
+   "path": ".env.bak-20261021-225624-addmaxapi",
+   "size": 8081
+  },
+  {
+   "path": ".env.bak-81b",
+   "size": 10388
+  },
+  {
+   "path": ".env.bak-editproviders-1792804363881",
+   "size": 8723
+  },
+  {
+   "path": ".env.bak-mosi-2026-11-15T15-10-49-384Z",
+   "size": 10212
+  },
+  {
+   "path": ".env.bak-zengate-20261107",
+   "size": 9241
+  },
+  {
+   "path": ".env.example",
+   "size": 5018
+  },
+  {
+   "path": "agent-team/.env",
+   "size": 910
+  },
+  {
+   "path": "agent-team/.env.example",
+   "size": 372
+  },
+  {
+   "path": "android/fhcode-release.jks",
+   "size": 2760
+  },
+  {
+   "path": "bench/real/base_images/flask/src/tests/test_apps/.env",
+   "size": 37
+  },
+  {
+   "path": "bench/real/base_images/sphinx/src/tests/certs/cert.pem",
+   "size": 3104
+  },
+  {
+   "path": "bench/real/venv38/Lib/site-packages/pip/_vendor/certifi/cacert.pem",
+   "size": 275233
+  },
+  {
+   "path": "bench/real/work/astropy__astropy-12907/.verify_venv/Lib/site-packages/pip/_vendor/certifi/cacert.pem",
+   "size": 275233
+  },
+  {
+   "path": "bench/real/work/astropy__astropy-7746/.verify_venv/Lib/site-packages/pip/_vendor/certifi/cacert.pem",
+   "size": 275233
+  },
+  {
+   "path": "bench/real/work/django__django-14787/.verify_venv/Lib/site-packages/pip/_vendor/certifi/cacert.pem",
+   "size": 299427
+  },
+  {
+   "path": "bench/real/work/matplotlib__matplotlib-25079/.verify_venv/Lib/site-packages/pip/_vendor/certifi/cacert.pem",
+   "size": 275233
+  },
+  {
+   "path": "bench/real/work/mwaskom__seaborn-2848/.verify_venv/Lib/site-packages/pip/_vendor/certifi/cacert.pem",
+   "size": 275233
+  },
+  {
+   "path": "bench/real/work/pallets__flask-4992/.verify_venv/Lib/site-packages/pip/_vendor/certifi/cacert.pem",
+   "size": 299427
+  },
+  {
+   "path": "bench/real/work/pallets__flask-4992/tests/test_apps/.env",
+   "size": 37
+  },
+  {
+   "path": "bench/real/work/pydata__xarray-4493/.verify_venv/Lib/site-packages/pip/_vendor/certifi/cacert.pem",
+   "size": 275233
+  },
+  {
+   "path": "bench/real/work/pytest-dev__pytest-9359/.verify_venv/Lib/site-packages/pip/_vendor/certifi/cacert.pem",
+   "size": 275233
+  },
+  {
+   "path": "bench/real/work/scikit-learn__scikit-learn-13439/.verify_venv/Lib/site-packages/pip/_vendor/certifi/cacert.pem",
+   "size": 299427
+  },
+  {
+   "path": "bench/real/work/sphinx-doc__sphinx-8595/.verify_venv/Lib/site-packages/certifi/cacert.pem",
+   "size": 235863
+  },
+  {
+   "path": "bench/real/work/sphinx-doc__sphinx-8595/.verify_venv/Lib/site-packages/pip/_vendor/certifi/cacert.pem",
+   "size": 299427
+  },
+  {
+   "path": "bench/real/work/sphinx-doc__sphinx-8595/tests/certs/cert.pem",
+   "size": 3104
+  },
+  {
+   "path": "bench/real/work/sympy__sympy-12236/.verify_venv/Lib/site-packages/pip/_vendor/certifi/cacert.pem",
+   "size": 275233
+  },
+  {
+   "path": "~/.feihong-code/web-token.json",
+   "size": 108
+  }
+ ],
+ "backups": [
+  {
+   "path": ".fhcode/skills/archive",
+   "files": 1,
+   "bytes": 1473
+  },
+  {
+   "path": "skills/cold-email",
+   "files": 12,
+   "bytes": 77937
+  },
+  {
+   "path": "_extension_backup_20261111",
+   "files": 29,
+   "bytes": 155169
+  },
+  {
+   "path": "_OLD_BRAND_ARCHIVE_20261119",
+   "files": 5,
+   "bytes": 289328998
+  }
+ ],
+ "trackedSensitive": [
+  ".env.example",
+  "agent-team/.env.example"
+ ],
+ "execFiles": [
+  {
+   "path": ".fhcode-ci/run-ci.ps1",
+   "size": 3507
+  },
+  {
+   "path": "android/gradlew.bat",
+   "size": 2966
+  },
+  {
+   "path": "bench/real/base_images/astropy/src/docs/make.bat",
+   "size": 4721
+  },
+  {
+   "path": "bench/real/base_images/django/src/docs/make.bat",
+   "size": 6332
+  },
+  {
+   "path": "bench/real/base_images/flask/src/docs/make.bat",
+   "size": 795
+  },
+  {
+   "path": "bench/real/base_images/matplotlib/src/doc/make.bat",
+   "size": 1864
+  },
+  {
+   "path": "bench/real/base_images/scikit-learn/src/doc/make.bat",
+   "size": 3924
+  },
+  {
+   "path": "bench/real/base_images/seaborn/src/doc/make.bat",
+   "size": 800
+  },
+  {
+   "path": "bench/real/base_images/sphinx/src/doc/make.bat",
+   "size": 784
+  },
+  {
+   "path": "bench/real/base_images/sympy/src/doc/make.bat",
+   "size": 1793
+  },
+  {
+   "path": "bench/real/venv38/Lib/site-packages/pip/_vendor/distlib/t32.exe",
+   "size": 97792
+  },
+  {
+   "path": "bench/real/venv38/Lib/site-packages/pip/_vendor/distlib/t64-arm.exe",
+   "size": 182784
+  },
+  {
+   "path": "bench/real/venv38/Lib/site-packages/pip/_vendor/distlib/t64.exe",
+   "size": 108032
+  },
+  {
+   "path": "bench/real/venv38/Lib/site-packages/pip/_vendor/distlib/w32.exe",
+   "size": 91648
+  },
+  {
+   "path": "bench/real/venv38/Lib/site-packages/pip/_vendor/distlib/w64-arm.exe",
+   "size": 168448
+  },
+  {
+   "path": "bench/real/venv38/Lib/site-packages/pip/_vendor/distlib/w64.exe",
+   "size": 101888
+  },
+  {
+   "path": "bench/real/venv38/Lib/site-packages/setuptools/cli-32.exe",
+   "size": 65536
+  },
+  {
+   "path": "bench/real/venv38/Lib/site-packages/setuptools/cli-64.exe",
+   "size": 74752
+  },
+  {
+   "path": "bench/real/venv38/Lib/site-packages/setuptools/cli.exe",
+   "size": 65536
+  },
+  {
+   "path": "bench/real/venv38/Lib/site-packages/setuptools/gui-32.exe",
+   "size": 65536
+  },
+  {
+   "path": "bench/real/venv38/Lib/site-packages/setuptools/gui-64.exe",
+   "size": 75264
+  },
+  {
+   "path": "bench/real/venv38/Lib/site-packages/setuptools/gui.exe",
+   "size": 65536
+  },
+  {
+   "path": "bench/real/venv38/Scripts/activate.bat",
+   "size": 972
+  },
+  {
+   "path": "bench/real/venv38/Scripts/Activate.ps1",
+   "size": 8834
+  },
+  {
+   "path": "bench/real/venv38/Scripts/deactivate.bat",
+   "size": 368
+  },
+  {
+   "path": "bench/real/venv38/Scripts/pip.exe",
+   "size": 108411
+  },
+  {
+   "path": "bench/real/venv38/Scripts/pip3.8.exe",
+   "size": 108411
+  },
+  {
+   "path": "bench/real/venv38/Scripts/pip3.exe",
+   "size": 108411
+  },
+  {
+   "path": "bench/real/venv38/Scripts/python.exe",
+   "size": 588800
+  },
+  {
+   "path": "bench/real/venv38/Scripts/pythonw.exe",
+   "size": 588288
+  },
+  {
+   "path": "bench/real/work/astropy__astropy-12907/.verify_venv/Lib/site-packages/numpy/.libs/libopenblas.XWYDX2IKJW2NMTWSFYNGFUWKQU3LYTCZ.gfortran-win_amd64.dll",
+   "size": 34522650
+  },
+  {
+   "path": "bench/real/work/astropy__astropy-12907/.verify_venv/Lib/site-packages/pip/_vendor/distlib/t32.exe",
+   "size": 97792
+  },
+  {
+   "path": "bench/real/work/astropy__astropy-12907/.verify_venv/Lib/site-packages/pip/_vendor/distlib/t64-arm.exe",
+   "size": 182784
+  },
+  {
+   "path": "bench/real/work/astropy__astropy-12907/.verify_venv/Lib/site-packages/pip/_vendor/distlib/t64.exe",
+   "size": 108032
+  },
+  {
+   "path": "bench/real/work/astropy__astropy-12907/.verify_venv/Lib/site-packages/pip/_vendor/distlib/w32.exe",
+   "size": 91648
+  },
+  {
+   "path": "bench/real/work/astropy__astropy-12907/.verify_venv/Lib/site-packages/pip/_vendor/distlib/w64-arm.exe",
+   "size": 168448
+  },
+  {
+   "path": "bench/real/work/astropy__astropy-12907/.verify_venv/Lib/site-packages/pip/_vendor/distlib/w64.exe",
+   "size": 101888
+  },
+  {
+   "path": "bench/real/work/astropy__astropy-12907/.verify_venv/Lib/site-packages/setuptools/cli-32.exe",
+   "size": 65536
+  },
+  {
+   "path": "bench/real/work/astropy__astropy-12907/.verify_venv/Lib/site-packages/setuptools/cli-64.exe",
+   "size": 74752
+  },
+  {
+   "path": "bench/real/work/astropy__astropy-12907/.verify_venv/Lib/site-packages/setuptools/cli.exe",
+   "size": 65536
+  },
+  {
+   "path": "bench/real/work/astropy__astropy-12907/.verify_venv/Lib/site-packages/setuptools/gui-32.exe",
+   "size": 65536
+  },
+  {
+   "path": "bench/real/work/astropy__astropy-12907/.verify_venv/Lib/site-packages/setuptools/gui-64.exe",
+   "size": 75264
+  },
+  {
+   "path": "bench/real/work/astropy__astropy-12907/.verify_venv/Lib/site-packages/setuptools/gui.exe",
+   "size": 65536
+  },
+  {
+   "path": "bench/real/work/astropy__astropy-12907/.verify_venv/Scripts/activate.bat",
+   "size": 1012
+  },
+  {
+   "path": "bench/real/work/astropy__astropy-12907/.verify_venv/Scripts/Activate.ps1",
+   "size": 8834
+  },
+  {
+   "path": "bench/real/work/astropy__astropy-12907/.verify_venv/Scripts/coverage-3.8.exe",
+   "size": 108439
+  },
+  {
+   "path": "bench/real/work/astropy__astropy-12907/.verify_venv/Scripts/coverage.exe",
+   "size": 108439
+  },
+  {
+   "path": "bench/real/work/astropy__astropy-12907/.verify_venv/Scripts/coverage3.exe",
+   "size": 108439
+  },
+  {
+   "path": "bench/real/work/astropy__astropy-12907/.verify_venv/Scripts/cygdb.exe",
+   "size": 108444
+  },
+  {
+   "path": "bench/real/work/astropy__astropy-12907/.verify_venv/Scripts/cython.exe",
+   "size": 108465
+  },
+  {
+   "path": "bench/real/work/astropy__astropy-12907/.verify_venv/Scripts/cythonize.exe",
+   "size": 108445
+  },
+  {
+   "path": "bench/real/work/astropy__astropy-12907/.verify_venv/Scripts/deactivate.bat",
+   "size": 368
+  },
+  {
+   "path": "bench/real/work/astropy__astropy-12907/.verify_venv/Scripts/f2py.exe",
+   "size": 108440
+  },
+  {
+   "path": "bench/real/work/astropy__astropy-12907/.verify_venv/Scripts/hypothesis.exe",
+   "size": 108443
+  },
+  {
+   "path": "bench/real/work/astropy__astropy-12907/.verify_venv/Scripts/pip.exe",
+   "size": 108445
+  },
+  {
+   "path": "bench/real/work/astropy__astropy-12907/.verify_venv/Scripts/pip3.8.exe",
+   "size": 108445
+  },
+  {
+   "path": "bench/real/work/astropy__astropy-12907/.verify_venv/Scripts/pip3.exe",
+   "size": 108445
+  },
+  {
+   "path": "bench/real/work/astropy__astropy-12907/.verify_venv/Scripts/py.test.exe",
+   "size": 108445
+  },
+  {
+   "path": "bench/real/work/astropy__astropy-12907/.verify_venv/Scripts/pytest.exe",
+   "size": 108445
+  },
+  {
+   "path": "bench/real/work/astropy__astropy-12907/.verify_venv/Scripts/python.exe",
+   "size": 588800
+  },
+  {
+   "path": "bench/real/work/astropy__astropy-12907/.verify_venv/Scripts/pythonw.exe",
+   "size": 588288
+  },
+  {
+   "path": "bench/real/work/astropy__astropy-12907/.verify_venv/Scripts/wheel.exe",
+   "size": 108432
+  },
+  {
+   "path": "bench/real/work/astropy__astropy-12907/docs/make.bat",
+   "size": 4721
+  },
+  {
+   "path": "bench/real/work/astropy__astropy-7746/.verify_venv/Lib/site-packages/pip/_vendor/distlib/t32.exe",
+   "size": 97792
+  },
+  {
+   "path": "bench/real/work/astropy__astropy-7746/.verify_venv/Lib/site-packages/pip/_vendor/distlib/t64-arm.exe",
+   "size": 182784
+  },
+  {
+   "path": "bench/real/work/astropy__astropy-7746/.verify_venv/Lib/site-packages/pip/_vendor/distlib/t64.exe",
+   "size": 108032
+  },
+  {
+   "path": "bench/real/work/astropy__astropy-7746/.verify_venv/Lib/site-packages/pip/_vendor/distlib/w32.exe",
+   "size": 91648
+  },
+  {
+   "path": "bench/real/work/astropy__astropy-7746/.verify_venv/Lib/site-packages/pip/_vendor/distlib/w64-arm.exe",
+   "size": 168448
+  },
+  {
+   "path": "bench/real/work/astropy__astropy-7746/.verify_venv/Lib/site-packages/pip/_vendor/distlib/w64.exe",
+   "size": 101888
+  },
+  {
+   "path": "bench/real/work/astropy__astropy-7746/.verify_venv/Lib/site-packages/setuptools/cli-32.exe",
+   "size": 65536
+  },
+  {
+   "path": "bench/real/work/astropy__astropy-7746/.verify_venv/Lib/site-packages/setuptools/cli-64.exe",
+   "size": 74752
+  },
+  {
+   "path": "bench/real/work/astropy__astropy-7746/.verify_venv/Lib/site-packages/setuptools/cli.exe",
+   "size": 65536
+  },
+  {
+   "path": "bench/real/work/astropy__astropy-7746/.verify_venv/Lib/site-packages/setuptools/gui-32.exe",
+   "size": 65536
+  },
+  {
+   "path": "bench/real/work/astropy__astropy-7746/.verify_venv/Lib/site-packages/setuptools/gui-64.exe",
+   "size": 75264
+  },
+  {
+   "path": "bench/real/work/astropy__astropy-7746/.verify_venv/Lib/site-packages/setuptools/gui.exe",
+   "size": 65536
+  },
+  {
+   "path": "bench/real/work/astropy__astropy-7746/.verify_venv/Scripts/activate.bat",
+   "size": 1011
+  },
+  {
+   "path": "bench/real/work/astropy__astropy-7746/.verify_venv/Scripts/Activate.ps1",
+   "size": 8834
+  },
+  {
+   "path": "bench/real/work/astropy__astropy-7746/.verify_venv/Scripts/deactivate.bat",
+   "size": 368
+  },
+  {
+   "path": "bench/real/work/astropy__astropy-7746/.verify_venv/Scripts/pip.exe",
+   "size": 108444
+  },
+  {
+   "path": "bench/real/work/astropy__astropy-7746/.verify_venv/Scripts/pip3.8.exe",
+   "size": 108444
+  },
+  {
+   "path": "bench/real/work/astropy__astropy-7746/.verify_venv/Scripts/pip3.exe",
+   "size": 108444
+  },
+  {
+   "path": "bench/real/work/astropy__astropy-7746/.verify_venv/Scripts/python.exe",
+   "size": 588800
+  },
+  {
+   "path": "bench/real/work/astropy__astropy-7746/.verify_venv/Scripts/pythonw.exe",
+   "size": 588288
+  },
+  {
+   "path": "bench/real/work/astropy__astropy-7746/cextern/expat/bcb5/setup.bat",
+   "size": 562
+  },
+  {
+   "path": "bench/real/work/astropy__astropy-7746/docs/make.bat",
+   "size": 4683
+  },
+  {
+   "path": "bench/real/work/django__django-14787/.verify_venv/Lib/site-packages/pip/_vendor/distlib/t32.exe",
+   "size": 97792
+  },
+  {
+   "path": "bench/real/work/django__django-14787/.verify_venv/Lib/site-packages/pip/_vendor/distlib/t64-arm.exe",
+   "size": 182784
+  },
+  {
+   "path": "bench/real/work/django__django-14787/.verify_venv/Lib/site-packages/pip/_vendor/distlib/t64.exe",
+   "size": 108032
+  },
+  {
+   "path": "bench/real/work/django__django-14787/.verify_venv/Lib/site-packages/pip/_vendor/distlib/w32.exe",
+   "size": 91648
+  },
+  {
+   "path": "bench/real/work/django__django-14787/.verify_venv/Lib/site-packages/pip/_vendor/distlib/w64-arm.exe",
+   "size": 168448
+  },
+  {
+   "path": "bench/real/work/django__django-14787/.verify_venv/Lib/site-packages/pip/_vendor/distlib/w64.exe",
+   "size": 101888
+  },
+  {
+   "path": "bench/real/work/django__django-14787/.verify_venv/Lib/site-packages/setuptools/cli-32.exe",
+   "size": 11776
+  },
+  {
+   "path": "bench/real/work/django__django-14787/.verify_venv/Lib/site-packages/setuptools/cli-64.exe",
+   "size": 14336
+  },
+  {
+   "path": "bench/real/work/django__django-14787/.verify_venv/Lib/site-packages/setuptools/cli-arm64.exe",
+   "size": 13824
+  },
+  {
+   "path": "bench/real/work/django__django-14787/.verify_venv/Lib/site-packages/setuptools/cli.exe",
+   "size": 11776
+  },
+  {
+   "path": "bench/real/work/django__django-14787/.verify_venv/Lib/site-packages/setuptools/gui-32.exe",
+   "size": 11776
+  },
+  {
+   "path": "bench/real/work/django__django-14787/.verify_venv/Lib/site-packages/setuptools/gui-64.exe",
+   "size": 14336
+  },
+  {
+   "path": "bench/real/work/django__django-14787/.verify_venv/Lib/site-packages/setuptools/gui-arm64.exe",
+   "size": 13824
+  },
+  {
+   "path": "bench/real/work/django__django-14787/.verify_venv/Lib/site-packages/setuptools/gui.exe",
+   "size": 11776
+  },
+  {
+   "path": "bench/real/work/django__django-14787/.verify_venv/Scripts/activate.bat",
+   "size": 1010
+  },
+  {
+   "path": "bench/real/work/django__django-14787/.verify_venv/Scripts/Activate.ps1",
+   "size": 8834
+  },
+  {
+   "path": "bench/real/work/django__django-14787/.verify_venv/Scripts/deactivate.bat",
+   "size": 368
+  },
+  {
+   "path": "bench/real/work/django__django-14787/.verify_venv/Scripts/django-admin.exe",
+   "size": 108483
+  },
+  {
+   "path": "bench/real/work/django__django-14787/.verify_venv/Scripts/docutils.exe",
+   "size": 108436
+  },
+  {
+   "path": "bench/real/work/django__django-14787/.verify_venv/Scripts/pip.exe",
+   "size": 108443
+  },
+  {
+   "path": "bench/real/work/django__django-14787/.verify_venv/Scripts/pip3.8.exe",
+   "size": 108443
+  },
+  {
+   "path": "bench/real/work/django__django-14787/.verify_venv/Scripts/pip3.exe",
+   "size": 108443
+  },
+  {
+   "path": "bench/real/work/django__django-14787/.verify_venv/Scripts/py.test.exe",
+   "size": 108441
+  },
+  {
+   "path": "bench/real/work/django__django-14787/.verify_venv/Scripts/pytest.exe",
+   "size": 108441
+  },
+  {
+   "path": "bench/real/work/django__django-14787/.verify_venv/Scripts/python.exe",
+   "size": 588800
+  },
+  {
+   "path": "bench/real/work/django__django-14787/.verify_venv/Scripts/pythonw.exe",
+   "size": 588288
+  },
+  {
+   "path": "bench/real/work/django__django-14787/.verify_venv/Scripts/sqlformat.exe",
+   "size": 108436
+  },
+  {
+   "path": "bench/real/work/django__django-14787/.verify_venv/Scripts/wheel.exe",
+   "size": 108430
+  },
+  {
+   "path": "bench/real/work/django__django-14787/docs/make.bat",
+   "size": 5552
+  },
+  {
+   "path": "bench/real/work/matplotlib__matplotlib-25079/.verify_venv/Lib/site-packages/pip/_vendor/distlib/t32.exe",
+   "size": 97792
+  },
+  {
+   "path": "bench/real/work/matplotlib__matplotlib-25079/.verify_venv/Lib/site-packages/pip/_vendor/distlib/t64-arm.exe",
+   "size": 182784
+  },
+  {
+   "path": "bench/real/work/matplotlib__matplotlib-25079/.verify_venv/Lib/site-packages/pip/_vendor/distlib/t64.exe",
+   "size": 108032
+  },
+  {
+   "path": "bench/real/work/matplotlib__matplotlib-25079/.verify_venv/Lib/site-packages/pip/_vendor/distlib/w32.exe",
+   "size": 91648
+  },
+  {
+   "path": "bench/real/work/matplotlib__matplotlib-25079/.verify_venv/Lib/site-packages/pip/_vendor/distlib/w64-arm.exe",
+   "size": 168448
+  },
+  {
+   "path": "bench/real/work/matplotlib__matplotlib-25079/.verify_venv/Lib/site-packages/pip/_vendor/distlib/w64.exe",
+   "size": 101888
+  },
+  {
+   "path": "bench/real/work/matplotlib__matplotlib-25079/.verify_venv/Lib/site-packages/setuptools/cli-32.exe",
+   "size": 65536
+  },
+  {
+   "path": "bench/real/work/matplotlib__matplotlib-25079/.verify_venv/Lib/site-packages/setuptools/cli-64.exe",
+   "size": 74752
+  },
+  {
+   "path": "bench/real/work/matplotlib__matplotlib-25079/.verify_venv/Lib/site-packages/setuptools/cli.exe",
+   "size": 65536
+  },
+  {
+   "path": "bench/real/work/matplotlib__matplotlib-25079/.verify_venv/Lib/site-packages/setuptools/gui-32.exe",
+   "size": 65536
+  },
+  {
+   "path": "bench/real/work/matplotlib__matplotlib-25079/.verify_venv/Lib/site-packages/setuptools/gui-64.exe",
+   "size": 75264
+  },
+  {
+   "path": "bench/real/work/matplotlib__matplotlib-25079/.verify_venv/Lib/site-packages/setuptools/gui.exe",
+   "size": 65536
+  },
+  {
+   "path": "bench/real/work/matplotlib__matplotlib-25079/.verify_venv/Scripts/activate.bat",
+   "size": 1018
+  },
+  {
+   "path": "bench/real/work/matplotlib__matplotlib-25079/.verify_venv/Scripts/Activate.ps1",
+   "size": 8834
+  },
+  {
+   "path": "bench/real/work/matplotlib__matplotlib-25079/.verify_venv/Scripts/deactivate.bat",
+   "size": 368
+  },
+  {
+   "path": "bench/real/work/matplotlib__matplotlib-25079/.verify_venv/Scripts/pip.exe",
+   "size": 108451
+  },
+  {
+   "path": "bench/real/work/matplotlib__matplotlib-25079/.verify_venv/Scripts/pip3.8.exe",
+   "size": 108451
+  },
+  {
+   "path": "bench/real/work/matplotlib__matplotlib-25079/.verify_venv/Scripts/pip3.exe",
+   "size": 108451
+  },
+  {
+   "path": "bench/real/work/matplotlib__matplotlib-25079/.verify_venv/Scripts/python.exe",
+   "size": 588800
+  },
+  {
+   "path": "bench/real/work/matplotlib__matplotlib-25079/.verify_venv/Scripts/pythonw.exe",
+   "size": 588288
+  },
+  {
+   "path": "bench/real/work/matplotlib__matplotlib-25079/doc/make.bat",
+   "size": 1687
+  },
+  {
+   "path": "bench/real/work/mwaskom__seaborn-2848/.verify_venv/Lib/site-packages/pip/_vendor/distlib/t32.exe",
+   "size": 97792
+  },
+  {
+   "path": "bench/real/work/mwaskom__seaborn-2848/.verify_venv/Lib/site-packages/pip/_vendor/distlib/t64-arm.exe",
+   "size": 182784
+  },
+  {
+   "path": "bench/real/work/mwaskom__seaborn-2848/.verify_venv/Lib/site-packages/pip/_vendor/distlib/t64.exe",
+   "size": 108032
+  },
+  {
+   "path": "bench/real/work/mwaskom__seaborn-2848/.verify_venv/Lib/site-packages/pip/_vendor/distlib/w32.exe",
+   "size": 91648
+  },
+  {
+   "path": "bench/real/work/mwaskom__seaborn-2848/.verify_venv/Lib/site-packages/pip/_vendor/distlib/w64-arm.exe",
+   "size": 168448
+  },
+  {
+   "path": "bench/real/work/mwaskom__seaborn-2848/.verify_venv/Lib/site-packages/pip/_vendor/distlib/w64.exe",
+   "size": 101888
+  },
+  {
+   "path": "bench/real/work/mwaskom__seaborn-2848/.verify_venv/Lib/site-packages/setuptools/cli-32.exe",
+   "size": 65536
+  },
+  {
+   "path": "bench/real/work/mwaskom__seaborn-2848/.verify_venv/Lib/site-packages/setuptools/cli-64.exe",
+   "size": 74752
+  },
+  {
+   "path": "bench/real/work/mwaskom__seaborn-2848/.verify_venv/Lib/site-packages/setuptools/cli.exe",
+   "size": 65536
+  },
+  {
+   "path": "bench/real/work/mwaskom__seaborn-2848/.verify_venv/Lib/site-packages/setuptools/gui-32.exe",
+   "size": 65536
+  },
+  {
+   "path": "bench/real/work/mwaskom__seaborn-2848/.verify_venv/Lib/site-packages/setuptools/gui-64.exe",
+   "size": 75264
+  },
+  {
+   "path": "bench/real/work/mwaskom__seaborn-2848/.verify_venv/Lib/site-packages/setuptools/gui.exe",
+   "size": 65536
+  },
+  {
+   "path": "bench/real/work/mwaskom__seaborn-2848/.verify_venv/Scripts/activate.bat",
+   "size": 1011
+  },
+  {
+   "path": "bench/real/work/mwaskom__seaborn-2848/.verify_venv/Scripts/Activate.ps1",
+   "size": 8834
+  },
+  {
+   "path": "bench/real/work/mwaskom__seaborn-2848/.verify_venv/Scripts/deactivate.bat",
+   "size": 368
+  },
+  {
+   "path": "bench/real/work/mwaskom__seaborn-2848/.verify_venv/Scripts/pip.exe",
+   "size": 108444
+  },
+  {
+   "path": "bench/real/work/mwaskom__seaborn-2848/.verify_venv/Scripts/pip3.8.exe",
+   "size": 108444
+  },
+  {
+   "path": "bench/real/work/mwaskom__seaborn-2848/.verify_venv/Scripts/pip3.exe",
+   "size": 108444
+  },
+  {
+   "path": "bench/real/work/mwaskom__seaborn-2848/.verify_venv/Scripts/python.exe",
+   "size": 588800
+  },
+  {
+   "path": "bench/real/work/mwaskom__seaborn-2848/.verify_venv/Scripts/pythonw.exe",
+   "size": 588288
+  },
+  {
+   "path": "bench/real/work/pallets__flask-4992/.verify_venv/Lib/site-packages/pip/_vendor/distlib/t32.exe",
+   "size": 97792
+  },
+  {
+   "path": "bench/real/work/pallets__flask-4992/.verify_venv/Lib/site-packages/pip/_vendor/distlib/t64-arm.exe",
+   "size": 182784
+  },
+  {
+   "path": "bench/real/work/pallets__flask-4992/.verify_venv/Lib/site-packages/pip/_vendor/distlib/t64.exe",
+   "size": 108032
+  },
+  {
+   "path": "bench/real/work/pallets__flask-4992/.verify_venv/Lib/site-packages/pip/_vendor/distlib/w32.exe",
+   "size": 91648
+  },
+  {
+   "path": "bench/real/work/pallets__flask-4992/.verify_venv/Lib/site-packages/pip/_vendor/distlib/w64-arm.exe",
+   "size": 168448
+  },
+  {
+   "path": "bench/real/work/pallets__flask-4992/.verify_venv/Lib/site-packages/pip/_vendor/distlib/w64.exe",
+   "size": 101888
+  },
+  {
+   "path": "bench/real/work/pallets__flask-4992/.verify_venv/Lib/site-packages/setuptools/cli-32.exe",
+   "size": 11776
+  },
+  {
+   "path": "bench/real/work/pallets__flask-4992/.verify_venv/Lib/site-packages/setuptools/cli-64.exe",
+   "size": 14336
+  },
+  {
+   "path": "bench/real/work/pallets__flask-4992/.verify_venv/Lib/site-packages/setuptools/cli-arm64.exe",
+   "size": 13824
+  },
+  {
+   "path": "bench/real/work/pallets__flask-4992/.verify_venv/Lib/site-packages/setuptools/cli.exe",
+   "size": 11776
+  },
+  {
+   "path": "bench/real/work/pallets__flask-4992/.verify_venv/Lib/site-packages/setuptools/gui-32.exe",
+   "size": 11776
+  },
+  {
+   "path": "bench/real/work/pallets__flask-4992/.verify_venv/Lib/site-packages/setuptools/gui-64.exe",
+   "size": 14336
+  },
+  {
+   "path": "bench/real/work/pallets__flask-4992/.verify_venv/Lib/site-packages/setuptools/gui-arm64.exe",
+   "size": 13824
+  },
+  {
+   "path": "bench/real/work/pallets__flask-4992/.verify_venv/Lib/site-packages/setuptools/gui.exe",
+   "size": 11776
+  },
+  {
+   "path": "bench/real/work/pallets__flask-4992/.verify_venv/Scripts/activate.bat",
+   "size": 1009
+  },
+  {
+   "path": "bench/real/work/pallets__flask-4992/.verify_venv/Scripts/Activate.ps1",
+   "size": 8834
+  },
+  {
+   "path": "bench/real/work/pallets__flask-4992/.verify_venv/Scripts/deactivate.bat",
+   "size": 368
+  },
+  {
+   "path": "bench/real/work/pallets__flask-4992/.verify_venv/Scripts/flask.exe",
+   "size": 108427
+  },
+  {
+   "path": "bench/real/work/pallets__flask-4992/.verify_venv/Scripts/pip.exe",
+   "size": 108442
+  },
+  {
+   "path": "bench/real/work/pallets__flask-4992/.verify_venv/Scripts/pip3.8.exe",
+   "size": 108442
+  },
+  {
+   "path": "bench/real/work/pallets__flask-4992/.verify_venv/Scripts/pip3.exe",
+   "size": 108442
+  },
+  {
+   "path": "bench/real/work/pallets__flask-4992/.verify_venv/Scripts/py.test.exe",
+   "size": 108440
+  },
+  {
+   "path": "bench/real/work/pallets__flask-4992/.verify_venv/Scripts/pytest.exe",
+   "size": 108440
+  },
+  {
+   "path": "bench/real/work/pallets__flask-4992/.verify_venv/Scripts/python.exe",
+   "size": 588800
+  },
+  {
+   "path": "bench/real/work/pallets__flask-4992/.verify_venv/Scripts/pythonw.exe",
+   "size": 588288
+  },
+  {
+   "path": "bench/real/work/pallets__flask-4992/.verify_venv/Scripts/wheel.exe",
+   "size": 108429
+  },
+  {
+   "path": "bench/real/work/pallets__flask-4992/docs/make.bat",
+   "size": 795
+  },
+  {
+   "path": "bench/real/work/pydata__xarray-4493/.verify_venv/Lib/site-packages/pip/_vendor/distlib/t32.exe",
+   "size": 97792
+  },
+  {
+   "path": "bench/real/work/pydata__xarray-4493/.verify_venv/Lib/site-packages/pip/_vendor/distlib/t64-arm.exe",
+   "size": 182784
+  },
+  {
+   "path": "bench/real/work/pydata__xarray-4493/.verify_venv/Lib/site-packages/pip/_vendor/distlib/t64.exe",
+   "size": 108032
+  },
+  {
+   "path": "bench/real/work/pydata__xarray-4493/.verify_venv/Lib/site-packages/pip/_vendor/distlib/w32.exe",
+   "size": 91648
+  },
+  {
+   "path": "bench/real/work/pydata__xarray-4493/.verify_venv/Lib/site-packages/pip/_vendor/distlib/w64-arm.exe",
+   "size": 168448
+  },
+  {
+   "path": "bench/real/work/pydata__xarray-4493/.verify_venv/Lib/site-packages/pip/_vendor/distlib/w64.exe",
+   "size": 101888
+  },
+  {
+   "path": "bench/real/work/pydata__xarray-4493/.verify_venv/Lib/site-packages/setuptools/cli-32.exe",
+   "size": 65536
+  },
+  {
+   "path": "bench/real/work/pydata__xarray-4493/.verify_venv/Lib/site-packages/setuptools/cli-64.exe",
+   "size": 74752
+  },
+  {
+   "path": "bench/real/work/pydata__xarray-4493/.verify_venv/Lib/site-packages/setuptools/cli.exe",
+   "size": 65536
+  },
+  {
+   "path": "bench/real/work/pydata__xarray-4493/.verify_venv/Lib/site-packages/setuptools/gui-32.exe",
+   "size": 65536
+  },
+  {
+   "path": "bench/real/work/pydata__xarray-4493/.verify_venv/Lib/site-packages/setuptools/gui-64.exe",
+   "size": 75264
+  },
+  {
+   "path": "bench/real/work/pydata__xarray-4493/.verify_venv/Lib/site-packages/setuptools/gui.exe",
+   "size": 65536
+  },
+  {
+   "path": "bench/real/work/pydata__xarray-4493/.verify_venv/Scripts/activate.bat",
+   "size": 1009
+  },
+  {
+   "path": "bench/real/work/pydata__xarray-4493/.verify_venv/Scripts/Activate.ps1",
+   "size": 8834
+  },
+  {
+   "path": "bench/real/work/pydata__xarray-4493/.verify_venv/Scripts/deactivate.bat",
+   "size": 368
+  },
+  {
+   "path": "bench/real/work/pydata__xarray-4493/.verify_venv/Scripts/pip.exe",
+   "size": 108442
+  },
+  {
+   "path": "bench/real/work/pydata__xarray-4493/.verify_venv/Scripts/pip3.8.exe",
+   "size": 108442
+  },
+  {
+   "path": "bench/real/work/pydata__xarray-4493/.verify_venv/Scripts/pip3.exe",
+   "size": 108442
+  },
+  {
+   "path": "bench/real/work/pydata__xarray-4493/.verify_venv/Scripts/python.exe",
+   "size": 588800
+  },
+  {
+   "path": "bench/real/work/pydata__xarray-4493/.verify_venv/Scripts/pythonw.exe",
+   "size": 588288
+  },
+  {
+   "path": "bench/real/work/pytest-dev__pytest-9359/.verify_venv/Lib/site-packages/pip/_vendor/distlib/t32.exe",
+   "size": 97792
+  },
+  {
+   "path": "bench/real/work/pytest-dev__pytest-9359/.verify_venv/Lib/site-packages/pip/_vendor/distlib/t64-arm.exe",
+   "size": 182784
+  },
+  {
+   "path": "bench/real/work/pytest-dev__pytest-9359/.verify_venv/Lib/site-packages/pip/_vendor/distlib/t64.exe",
+   "size": 108032
+  },
+  {
+   "path": "bench/real/work/pytest-dev__pytest-9359/.verify_venv/Lib/site-packages/pip/_vendor/distlib/w32.exe",
+   "size": 91648
+  },
+  {
+   "path": "bench/real/work/pytest-dev__pytest-9359/.verify_venv/Lib/site-packages/pip/_vendor/distlib/w64-arm.exe",
+   "size": 168448
+  },
+  {
+   "path": "bench/real/work/pytest-dev__pytest-9359/.verify_venv/Lib/site-packages/pip/_vendor/distlib/w64.exe",
+   "size": 101888
+  },
+  {
+   "path": "bench/real/work/pytest-dev__pytest-9359/.verify_venv/Lib/site-packages/setuptools/cli-32.exe",
+   "size": 65536
+  },
+  {
+   "path": "bench/real/work/pytest-dev__pytest-9359/.verify_venv/Lib/site-packages/setuptools/cli-64.exe",
+   "size": 74752
+  },
+  {
+   "path": "bench/real/work/pytest-dev__pytest-9359/.verify_venv/Lib/site-packages/setuptools/cli.exe",
+   "size": 65536
+  },
+  {
+   "path": "bench/real/work/pytest-dev__pytest-9359/.verify_venv/Lib/site-packages/setuptools/gui-32.exe",
+   "size": 65536
+  },
+  {
+   "path": "bench/real/work/pytest-dev__pytest-9359/.verify_venv/Lib/site-packages/setuptools/gui-64.exe",
+   "size": 75264
+  },
+  {
+   "path": "bench/real/work/pytest-dev__pytest-9359/.verify_venv/Lib/site-packages/setuptools/gui.exe",
+   "size": 65536
+  },
+  {
+   "path": "bench/real/work/pytest-dev__pytest-9359/.verify_venv/Scripts/activate.bat",
+   "size": 1013
+  },
+  {
+   "path": "bench/real/work/pytest-dev__pytest-9359/.verify_venv/Scripts/Activate.ps1",
+   "size": 8834
+  },
+  {
+   "path": "bench/real/work/pytest-dev__pytest-9359/.verify_venv/Scripts/deactivate.bat",
+   "size": 368
+  },
+  {
+   "path": "bench/real/work/pytest-dev__pytest-9359/.verify_venv/Scripts/pip.exe",
+   "size": 108446
+  },
+  {
+   "path": "bench/real/work/pytest-dev__pytest-9359/.verify_venv/Scripts/pip3.8.exe",
+   "size": 108446
+  },
+  {
+   "path": "bench/real/work/pytest-dev__pytest-9359/.verify_venv/Scripts/pip3.exe",
+   "size": 108446
+  },
+  {
+   "path": "bench/real/work/pytest-dev__pytest-9359/.verify_venv/Scripts/py.test.exe",
+   "size": 108446
+  },
+  {
+   "path": "bench/real/work/pytest-dev__pytest-9359/.verify_venv/Scripts/pytest.exe",
+   "size": 108446
+  },
+  {
+   "path": "bench/real/work/pytest-dev__pytest-9359/.verify_venv/Scripts/python.exe",
+   "size": 588800
+  },
+  {
+   "path": "bench/real/work/pytest-dev__pytest-9359/.verify_venv/Scripts/pythonw.exe",
+   "size": 588288
+  },
+  {
+   "path": "bench/real/work/pytest-dev__pytest-9359/pip-build-env-a5iqz49b/overlay/Lib/site-packages/setuptools/cli-32.exe",
+   "size": 11776
+  },
+  {
+   "path": "bench/real/work/pytest-dev__pytest-9359/pip-build-env-a5iqz49b/overlay/Lib/site-packages/setuptools/cli-64.exe",
+   "size": 14336
+  },
+  {
+   "path": "bench/real/work/pytest-dev__pytest-9359/pip-build-env-a5iqz49b/overlay/Lib/site-packages/setuptools/cli-arm64.exe",
+   "size": 13824
+  },
+  {
+   "path": "bench/real/work/pytest-dev__pytest-9359/pip-build-env-a5iqz49b/overlay/Lib/site-packages/setuptools/cli.exe",
+   "size": 11776
+  },
+  {
+   "path": "bench/real/work/pytest-dev__pytest-9359/pip-build-env-a5iqz49b/overlay/Lib/site-packages/setuptools/gui-32.exe",
+   "size": 11776
+  },
+  {
+   "path": "bench/real/work/pytest-dev__pytest-9359/pip-build-env-a5iqz49b/overlay/Lib/site-packages/setuptools/gui-64.exe",
+   "size": 14336
+  },
+  {
+   "path": "bench/real/work/pytest-dev__pytest-9359/pip-build-env-a5iqz49b/overlay/Lib/site-packages/setuptools/gui-arm64.exe",
+   "size": 13824
+  },
+  {
+   "path": "bench/real/work/pytest-dev__pytest-9359/pip-build-env-a5iqz49b/overlay/Lib/site-packages/setuptools/gui.exe",
+   "size": 11776
+  },
+  {
+   "path": "bench/real/work/scikit-learn__scikit-learn-13439/.verify_venv/Lib/site-packages/numpy/.libs/libopenblas.XWYDX2IKJW2NMTWSFYNGFUWKQU3LYTCZ.gfortran-win_amd64.dll",
+   "size": 34522650
+  },
+  {
+   "path": "bench/real/work/scikit-learn__scikit-learn-13439/.verify_venv/Lib/site-packages/pip/_vendor/distlib/t32.exe",
+   "size": 97792
+  },
+  {
+   "path": "bench/real/work/scikit-learn__scikit-learn-13439/.verify_venv/Lib/site-packages/pip/_vendor/distlib/t64-arm.exe",
+   "size": 182784
+  },
+  {
+   "path": "bench/real/work/scikit-learn__scikit-learn-13439/.verify_venv/Lib/site-packages/pip/_vendor/distlib/t64.exe",
+   "size": 108032
+  },
+  {
+   "path": "bench/real/work/scikit-learn__scikit-learn-13439/.verify_venv/Lib/site-packages/pip/_vendor/distlib/w32.exe",
+   "size": 91648
+  },
+  {
+   "path": "bench/real/work/scikit-learn__scikit-learn-13439/.verify_venv/Lib/site-packages/pip/_vendor/distlib/w64-arm.exe",
+   "size": 168448
+  },
+  {
+   "path": "bench/real/work/scikit-learn__scikit-learn-13439/.verify_venv/Lib/site-packages/pip/_vendor/distlib/w64.exe",
+   "size": 101888
+  },
+  {
+   "path": "bench/real/work/scikit-learn__scikit-learn-13439/.verify_venv/Lib/site-packages/scipy.libs/libopenblas-802f9ed1179cb9c9b03d67ff79f48187.dll",
+   "size": 35559981
+  },
+  {
+   "path": "bench/real/work/scikit-learn__scikit-learn-13439/.verify_venv/Lib/site-packages/setuptools/cli-32.exe",
+   "size": 65536
+  },
+  {
+   "path": "bench/real/work/scikit-learn__scikit-learn-13439/.verify_venv/Lib/site-packages/setuptools/cli-64.exe",
+   "size": 74752
+  },
+  {
+   "path": "bench/real/work/scikit-learn__scikit-learn-13439/.verify_venv/Lib/site-packages/setuptools/cli-arm64.exe",
+   "size": 137216
+  },
+  {
+   "path": "bench/real/work/scikit-learn__scikit-learn-13439/.verify_venv/Lib/site-packages/setuptools/cli.exe",
+   "size": 65536
+  },
+  {
+   "path": "bench/real/work/scikit-learn__scikit-learn-13439/.verify_venv/Lib/site-packages/setuptools/gui-32.exe",
+   "size": 65536
+  },
+  {
+   "path": "bench/real/work/scikit-learn__scikit-learn-13439/.verify_venv/Lib/site-packages/setuptools/gui-64.exe",
+   "size": 75264
+  },
+  {
+   "path": "bench/real/work/scikit-learn__scikit-learn-13439/.verify_venv/Lib/site-packages/setuptools/gui-arm64.exe",
+   "size": 137728
+  },
+  {
+   "path": "bench/real/work/scikit-learn__scikit-learn-13439/.verify_venv/Lib/site-packages/setuptools/gui.exe",
+   "size": 65536
+  },
+  {
+   "path": "bench/real/work/scikit-learn__scikit-learn-13439/.verify_venv/Scripts/activate.bat",
+   "size": 1022
+  },
+  {
+   "path": "bench/real/work/scikit-learn__scikit-learn-13439/.verify_venv/Scripts/Activate.ps1",
+   "size": 8834
+  },
+  {
+   "path": "bench/real/work/scikit-learn__scikit-learn-13439/.verify_venv/Scripts/cygdb.exe",
+   "size": 108452
+  },
+  {
+   "path": "bench/real/work/scikit-learn__scikit-learn-13439/.verify_venv/Scripts/cython.exe",
+   "size": 108473
+  },
+  {
+   "path": "bench/real/work/scikit-learn__scikit-learn-13439/.verify_venv/Scripts/cythonize.exe",
+   "size": 108453
+  },
+  {
+   "path": "bench/real/work/scikit-learn__scikit-learn-13439/.verify_venv/Scripts/deactivate.bat",
+   "size": 368
+  },
+  {
+   "path": "bench/real/work/scikit-learn__scikit-learn-13439/.verify_venv/Scripts/f2py.exe",
+   "size": 108448
+  },
+  {
+   "path": "bench/real/work/scikit-learn__scikit-learn-13439/.verify_venv/Scripts/pip.exe",
+   "size": 108455
+  },
+  {
+   "path": "bench/real/work/scikit-learn__scikit-learn-13439/.verify_venv/Scripts/pip3.8.exe",
+   "size": 108455
+  },
+  {
+   "path": "bench/real/work/scikit-learn__scikit-learn-13439/.verify_venv/Scripts/pip3.exe",
+   "size": 108455
+  },
+  {
+   "path": "bench/real/work/scikit-learn__scikit-learn-13439/.verify_venv/Scripts/py.test.exe",
+   "size": 108453
+  },
+  {
+   "path": "bench/real/work/scikit-learn__scikit-learn-13439/.verify_venv/Scripts/pytest.exe",
+   "size": 108453
+  },
+  {
+   "path": "bench/real/work/scikit-learn__scikit-learn-13439/.verify_venv/Scripts/python.exe",
+   "size": 588800
+  },
+  {
+   "path": "bench/real/work/scikit-learn__scikit-learn-13439/.verify_venv/Scripts/pythonw.exe",
+   "size": 588288
+  },
+  {
+   "path": "bench/real/work/scikit-learn__scikit-learn-13439/.verify_venv/Scripts/wheel.exe",
+   "size": 108442
+  },
+  {
+   "path": "bench/real/work/scikit-learn__scikit-learn-13439/build_tools/appveyor/install.ps1",
+   "size": 7426
+  },
+  {
+   "path": "bench/real/work/scikit-learn__scikit-learn-13439/build_tools/appveyor/run_with_env.cmd",
+   "size": 3456
+  },
+  {
+   "path": "bench/real/work/scikit-learn__scikit-learn-13439/build_tools/azure/install.cmd",
+   "size": 1124
+  },
+  {
+   "path": "bench/real/work/scikit-learn__scikit-learn-13439/build_tools/azure/test_script.cmd",
+   "size": 379
+  },
+  {
+   "path": "bench/real/work/scikit-learn__scikit-learn-13439/build_tools/azure/upload_codecov.cmd",
+   "size": 166
+  },
+  {
+   "path": "bench/real/work/scikit-learn__scikit-learn-13439/doc/make.bat",
+   "size": 3428
+  },
+  {
+   "path": "bench/real/work/sphinx-doc__sphinx-8595/.verify_venv/Lib/site-packages/pip/_vendor/distlib/t32.exe",
+   "size": 97792
+  },
+  {
+   "path": "bench/real/work/sphinx-doc__sphinx-8595/.verify_venv/Lib/site-packages/pip/_vendor/distlib/t64-arm.exe",
+   "size": 182784
+  },
+  {
+   "path": "bench/real/work/sphinx-doc__sphinx-8595/.verify_venv/Lib/site-packages/pip/_vendor/distlib/t64.exe",
+   "size": 108032
+  },
+  {
+   "path": "bench/real/work/sphinx-doc__sphinx-8595/.verify_venv/Lib/site-packages/pip/_vendor/distlib/w32.exe",
+   "size": 91648
+  },
+  {
+   "path": "bench/real/work/sphinx-doc__sphinx-8595/.verify_venv/Lib/site-packages/pip/_vendor/distlib/w64-arm.exe",
+   "size": 168448
+  },
+  {
+   "path": "bench/real/work/sphinx-doc__sphinx-8595/.verify_venv/Lib/site-packages/pip/_vendor/distlib/w64.exe",
+   "size": 101888
+  },
+  {
+   "path": "bench/real/work/sphinx-doc__sphinx-8595/.verify_venv/Lib/site-packages/setuptools/cli-32.exe",
+   "size": 11776
+  },
+  {
+   "path": "bench/real/work/sphinx-doc__sphinx-8595/.verify_venv/Lib/site-packages/setuptools/cli-64.exe",
+   "size": 14336
+  },
+  {
+   "path": "bench/real/work/sphinx-doc__sphinx-8595/.verify_venv/Lib/site-packages/setuptools/cli-arm64.exe",
+   "size": 13824
+  },
+  {
+   "path": "bench/real/work/sphinx-doc__sphinx-8595/.verify_venv/Lib/site-packages/setuptools/cli.exe",
+   "size": 11776
+  },
+  {
+   "path": "bench/real/work/sphinx-doc__sphinx-8595/.verify_venv/Lib/site-packages/setuptools/gui-32.exe",
+   "size": 11776
+  },
+  {
+   "path": "bench/real/work/sphinx-doc__sphinx-8595/.verify_venv/Lib/site-packages/setuptools/gui-64.exe",
+   "size": 14336
+  },
+  {
+   "path": "bench/real/work/sphinx-doc__sphinx-8595/.verify_venv/Lib/site-packages/setuptools/gui-arm64.exe",
+   "size": 13824
+  },
+  {
+   "path": "bench/real/work/sphinx-doc__sphinx-8595/.verify_venv/Lib/site-packages/setuptools/gui.exe",
+   "size": 11776
+  },
+  {
+   "path": "bench/real/work/sphinx-doc__sphinx-8595/.verify_venv/Scripts/activate.bat",
+   "size": 1013
+  },
+  {
+   "path": "bench/real/work/sphinx-doc__sphinx-8595/.verify_venv/Scripts/Activate.ps1",
+   "size": 8834
+  },
+  {
+   "path": "bench/real/work/sphinx-doc__sphinx-8595/.verify_venv/Scripts/deactivate.bat",
+   "size": 368
+  },
+  {
+   "path": "bench/real/work/sphinx-doc__sphinx-8595/.verify_venv/Scripts/normalizer.exe",
+   "size": 108456
+  },
+  {
+   "path": "bench/real/work/sphinx-doc__sphinx-8595/.verify_venv/Scripts/pip.exe",
+   "size": 108446
+  },
+  {
+   "path": "bench/real/work/sphinx-doc__sphinx-8595/.verify_venv/Scripts/pip3.8.exe",
+   "size": 108446
+  },
+  {
+   "path": "bench/real/work/sphinx-doc__sphinx-8595/.verify_venv/Scripts/pip3.exe",
+   "size": 108446
+  },
+  {
+   "path": "bench/real/work/sphinx-doc__sphinx-8595/.verify_venv/Scripts/py.test.exe",
+   "size": 108444
+  },
+  {
+   "path": "bench/real/work/sphinx-doc__sphinx-8595/.verify_venv/Scripts/pybabel.exe",
+   "size": 108445
+  },
+  {
+   "path": "bench/real/work/sphinx-doc__sphinx-8595/.verify_venv/Scripts/pygmentize.exe",
+   "size": 108438
+  },
+  {
+   "path": "bench/real/work/sphinx-doc__sphinx-8595/.verify_venv/Scripts/pytest.exe",
+   "size": 108444
+  },
+  {
+   "path": "bench/real/work/sphinx-doc__sphinx-8595/.verify_venv/Scripts/python.exe",
+   "size": 588800
+  },
+  {
+   "path": "bench/real/work/sphinx-doc__sphinx-8595/.verify_venv/Scripts/pythonw.exe",
+   "size": 588288
+  },
+  {
+   "path": "bench/real/work/sphinx-doc__sphinx-8595/.verify_venv/Scripts/sphinx-apidoc.exe",
+   "size": 14336
+  },
+  {
+   "path": "bench/real/work/sphinx-doc__sphinx-8595/.verify_venv/Scripts/sphinx-autogen.exe",
+   "size": 14336
+  },
+  {
+   "path": "bench/real/work/sphinx-doc__sphinx-8595/.verify_venv/Scripts/sphinx-build.exe",
+   "size": 14336
+  },
+  {
+   "path": "bench/real/work/sphinx-doc__sphinx-8595/.verify_venv/Scripts/sphinx-quickstart.exe",
+   "size": 14336
+  },
+  {
+   "path": "bench/real/work/sphinx-doc__sphinx-8595/.verify_venv/Scripts/wheel.exe",
+   "size": 108433
+  },
+  {
+   "path": "bench/real/work/sphinx-doc__sphinx-8595/doc/make.bat",
+   "size": 779
+  },
+  {
+   "path": "bench/real/work/sympy__sympy-12236/.verify_venv/Lib/site-packages/pip/_vendor/distlib/t32.exe",
+   "size": 97792
+  },
+  {
+   "path": "bench/real/work/sympy__sympy-12236/.verify_venv/Lib/site-packages/pip/_vendor/distlib/t64-arm.exe",
+   "size": 182784
+  },
+  {
+   "path": "bench/real/work/sympy__sympy-12236/.verify_venv/Lib/site-packages/pip/_vendor/distlib/t64.exe",
+   "size": 108032
+  },
+  {
+   "path": "bench/real/work/sympy__sympy-12236/.verify_venv/Lib/site-packages/pip/_vendor/distlib/w32.exe",
+   "size": 91648
+  },
+  {
+   "path": "bench/real/work/sympy__sympy-12236/.verify_venv/Lib/site-packages/pip/_vendor/distlib/w64-arm.exe",
+   "size": 168448
+  },
+  {
+   "path": "bench/real/work/sympy__sympy-12236/.verify_venv/Lib/site-packages/pip/_vendor/distlib/w64.exe",
+   "size": 101888
+  },
+  {
+   "path": "bench/real/work/sympy__sympy-12236/.verify_venv/Lib/site-packages/setuptools/cli-32.exe",
+   "size": 65536
+  },
+  {
+   "path": "bench/real/work/sympy__sympy-12236/.verify_venv/Lib/site-packages/setuptools/cli-64.exe",
+   "size": 74752
+  },
+  {
+   "path": "bench/real/work/sympy__sympy-12236/.verify_venv/Lib/site-packages/setuptools/cli.exe",
+   "size": 65536
+  },
+  {
+   "path": "bench/real/work/sympy__sympy-12236/.verify_venv/Lib/site-packages/setuptools/gui-32.exe",
+   "size": 65536
+  },
+  {
+   "path": "bench/real/work/sympy__sympy-12236/.verify_venv/Lib/site-packages/setuptools/gui-64.exe",
+   "size": 75264
+  },
+  {
+   "path": "bench/real/work/sympy__sympy-12236/.verify_venv/Lib/site-packages/setuptools/gui.exe",
+   "size": 65536
+  },
+  {
+   "path": "bench/real/work/sympy__sympy-12236/.verify_venv/Scripts/activate.bat",
+   "size": 1008
+  },
+  {
+   "path": "bench/real/work/sympy__sympy-12236/.verify_venv/Scripts/Activate.ps1",
+   "size": 8834
+  },
+  {
+   "path": "bench/real/work/sympy__sympy-12236/.verify_venv/Scripts/deactivate.bat",
+   "size": 368
+  },
+  {
+   "path": "bench/real/work/sympy__sympy-12236/.verify_venv/Scripts/pip.exe",
+   "size": 108441
+  },
+  {
+   "path": "bench/real/work/sympy__sympy-12236/.verify_venv/Scripts/pip3.8.exe",
+   "size": 108441
+  },
+  {
+   "path": "bench/real/work/sympy__sympy-12236/.verify_venv/Scripts/pip3.exe",
+   "size": 108441
+  },
+  {
+   "path": "bench/real/work/sympy__sympy-12236/.verify_venv/Scripts/python.exe",
+   "size": 588800
+  },
+  {
+   "path": "bench/real/work/sympy__sympy-12236/.verify_venv/Scripts/pythonw.exe",
+   "size": 588288
+  },
+  {
+   "path": "cloud-agent/restart-web.cmd",
+   "size": 587
+  },
+  {
+   "path": "cloud-agent/启动保活.vbs",
+   "size": 414
+  },
+  {
+   "path": "cloud-agent/隧道保活.cmd",
+   "size": 1655
+  },
+  {
+   "path": "funasr-server/启动语音识别服务.bat",
+   "size": 1710
+  },
+  {
+   "path": "model-optimize/capability-boost/tuned/ollama-env.cmd",
+   "size": 1862
+  },
+  {
+   "path": "release/win-unpacked/d3dcompiler_47.dll",
+   "size": 4741488
+  },
+  {
+   "path": "release/win-unpacked/dxcompiler.dll",
+   "size": 25745408
+  },
+  {
+   "path": "release/win-unpacked/dxil.dll",
+   "size": 1509760
+  },
+  {
+   "path": "release/win-unpacked/ffmpeg.dll",
+   "size": 3113472
+  },
+  {
+   "path": "release/win-unpacked/vk_swiftshader.dll",
+   "size": 5520384
+  },
+  {
+   "path": "release/win-unpacked/vulkan-1.dll",
+   "size": 939520
+  },
+  {
+   "path": "release/win-unpacked/虹启智 Code.exe",
+   "size": 245726720
+  },
+  {
+   "path": "runtime/d3dcompiler_47.dll",
+   "size": 4741488
+  },
+  {
+   "path": "runtime/dxcompiler.dll",
+   "size": 25745408
+  },
+  {
+   "path": "runtime/dxil.dll",
+   "size": 1509760
+  },
+  {
+   "path": "runtime/ffmpeg.dll",
+   "size": 3113472
+  },
+  {
+   "path": "runtime/vk_swiftshader.dll",
+   "size": 5520384
+  },
+  {
+   "path": "runtime/vulkan-1.dll",
+   "size": 939520
+  },
+  {
+   "path": "runtime/虹启智 Code.exe",
+   "size": 245726208
+  },
+  {
+   "path": "一键启动Cline面板.bat",
+   "size": 115
+  },
+  {
+   "path": "一键启动Web控制台.bat",
+   "size": 1314
+  },
+  {
+   "path": "一键启动云中转隧道.bat",
+   "size": 1176
+  },
+  {
+   "path": "一键启动桌面版.bat",
+   "size": 1250
+  },
+  {
+   "path": "启动Web控制台.ps1",
+   "size": 4950
+  },
+  {
+   "path": "启动保活.bat",
+   "size": 813
+  },
+  {
+   "path": "启动虹启智Code.bat",
+   "size": 718
+  }
+ ],
+ "lifecycle": {}
+}

@@ -1,5 +1,5 @@
 /**
- * 飞虹 Code v7.2.0 LSP 语义服务层（P0-2 修复）
+ * 虹启智 Code v7.2.0 LSP 语义服务层（P0-2 修复）
  *
  * 补齐"标准 LSP 服务层"缺口：复用项目已有的语义底座（symbol-index 代码图 +
  * type-checker 类型诊断），对外提供 LSP 风格接口，供 agent 循环 / Web API / IDE 使用：

@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * 飞虹 Code · MCP 服务器连通性测试
+ * 虹启智 Code · MCP 服务器连通性测试
  * 用法：node mcp-servers/test-mcp.js [server-name]
  * 不传参数则测试全部 5 个平台
  */
@@ -78,7 +78,7 @@ async function main() {
     console.log('未知的服务器名称。可用：' + Object.keys(SERVERS).join(', '));
     process.exit(1);
   }
-  console.log('=== 飞虹 Code MCP 连通性测试 ===\n');
+  console.log('=== 虹启智 Code MCP 连通性测试 ===\n');
   for (const [name, file] of Object.entries(targets)) {
     process.stdout.write(`测试 ${name}... `);
     const result = await testServer(name, file);

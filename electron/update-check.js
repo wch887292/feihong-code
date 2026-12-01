@@ -1,5 +1,5 @@
 /**
- * 飞虹 Code 桌面端更新检查
+ * 虹启智 Code 桌面端更新检查
  *
  * 对标 Today AI 桌面端的更新通道做法（app-update.yml + channel + 静默检查 + 失败降级）：
  * 这里不引入 electron-updater（需要签名与 latest.yml 托管），只用 GitHub Releases API 做

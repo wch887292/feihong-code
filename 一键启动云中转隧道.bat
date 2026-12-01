@@ -1,12 +1,12 @@
 @echo off
 chcp 65001 >nul
 cd /d "%~dp0"
-title 飞虹云中转隧道 home-pc
+title 虹启智云中转隧道 home-pc
 
 echo.
 echo ============================================================
-echo   飞虹云中转隧道 - One-Click Startup
-echo   晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 吴赐虹
+echo   虹启智云中转隧道 - One-Click Startup
+echo   晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 吴赐虹
 echo   手机 → api.klai.top/fhrelay → 本机 fhcode(8082)
 echo ============================================================
 echo.

@@ -1,7 +1,7 @@
 /**
  * 优化版模型复测：速度（3 轮）+ 质量（3 道机器可判题）
  * 对比基线：baseline-speed.json（同 options 口径）
- * 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 吴赐虹
+ * 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 吴赐虹
  * 输出：opt-speed.json
  */
 import fs from 'fs';
@@ -26,12 +26,12 @@ const LONG_PROMPT = ('企业数字化转型需要从战略、组织、流程、�
 const QA = [
   {
     id: 'json',
-    prompt: '输出一个JSON对象，包含键 name（值为"飞虹智"）和 year（值为 2026）。只输出 JSON，不要任何其他文字。',
+    prompt: '输出一个JSON对象，包含键 name（值为"虹启智"）和 year（值为 2026）。只输出 JSON，不要任何其他文字。',
     check: (t) => {
       try {
         const m = t.match(/\{[\s\S]*\}/);
         const o = JSON.parse(m ? m[0] : t);
-        return o.name === '飞虹智' && String(o.year) === '2026';
+        return o.name === '虹启智' && String(o.year) === '2026';
       } catch { return false; }
     },
   },

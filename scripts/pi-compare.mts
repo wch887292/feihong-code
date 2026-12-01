@@ -1,6 +1,6 @@
 /**
- * P5 Pi vs 飞虹Code 对照评测（支持 Mock / 真实模型双模式）
- * 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心
+ * P5 Pi vs 虹启智Code 对照评测（支持 Mock / 真实模型双模式）
+ * 晋江市虹启智信息咨询工作室 · 飞扬研发中心
  *
  * 用法：
  *   # Mock 模式（默认，无需 API key）
@@ -19,7 +19,7 @@ import { tmpdir } from 'os';
 import { join } from 'path';
 import { randomUUID } from 'crypto';
 
-// ========== 飞虹Code 侧 ==========
+// ========== 虹启智Code 侧 ==========
 import { createAgentSession } from '../src/agent/agent-session';
 import { OpenAICompatibleProvider } from '../src/models/providers/openai-compatible.provider';
 import { ModelRouter } from '../src/models/model-router';
@@ -46,7 +46,7 @@ const OUTPUT_PATH = args.find((a) => a.startsWith('--output='))?.split('=')[1];
 interface BenchTask {
   id: string;
   description: string;
-  /** Mock 模式：飞虹Code 脚本化响应 */
+  /** Mock 模式：虹启智Code 脚本化响应 */
   fhcodeResponses?: Array<{ content?: string; toolCalls?: Array<{ name: string; args: Record<string, unknown> }> }>;
   /** Mock 模式：Pi 脚本化响应 */
   piResponses?: Array<{ content?: string; toolCalls?: Array<{ name: string; args: Record<string, unknown> }> }>;
@@ -106,7 +106,7 @@ const REAL_TASKS: BenchTask[] = [
   {
     id: 'R1-create-file',
     description: '真实模型：创建文件任务',
-    realPrompt: '在当前目录创建一个 hello.ts 文件，内容为：console.log("Hello, 飞虹Code!");',
+    realPrompt: '在当前目录创建一个 hello.ts 文件，内容为：console.log("Hello, 虹启智Code!");',
     verify: (cwd: string) => {
       const p = join(cwd, 'hello.ts');
       if (!existsSync(p)) return { ok: false, reason: 'hello.ts 未创建' };
@@ -157,7 +157,7 @@ interface TaskMetrics {
   verifyReason?: string;
 }
 
-// ========== 飞虹Code Mock Router ==========
+// ========== 虹启智Code Mock Router ==========
 function createFhcodeMockRouter(
   responses: BenchTask['fhcodeResponses'],
   onSteerObserved: () => void,
@@ -183,7 +183,7 @@ function createFhcodeMockRouter(
   } as unknown as ModelRouter;
 }
 
-// ========== 飞虹Code 真实 Router ==========
+// ========== 虹启智Code 真实 Router ==========
 function createFhcodeRealRouter(): ModelRouter {
   const provider = new OpenAICompatibleProvider({
     id: 'agnes',
@@ -196,7 +196,7 @@ function createFhcodeRealRouter(): ModelRouter {
   return new ModelRouter([provider], 'cost', 0);
 }
 
-// ========== 飞虹Code Mock Tools ==========
+// ========== 虹启智Code Mock Tools ==========
 function createFhcodeMockTools(onToolCall: () => void, onExecute?: () => void): ToolRegistry {
   return {
     definitions: () => [
@@ -207,7 +207,7 @@ function createFhcodeMockTools(onToolCall: () => void, onExecute?: () => void): 
   } as unknown as ToolRegistry;
 }
 
-// ========== 飞虹Code 执行器 ==========
+// ========== 虹启智Code 执行器 ==========
 async function runFhcodeTask(task: BenchTask): Promise<TaskMetrics> {
   const cwd = mkdtempSync(join(tmpdir(), 'fhcode-bench-'));
   // 真实模式：在 cwd 放一个 package.json 供 R2 读取
@@ -575,12 +575,12 @@ async function runPiTask(task: BenchTask): Promise<TaskMetrics> {
 
 // ========== 主流程 ==========
 async function main() {
-  console.log(`\n========== P5 Pi vs 飞虹Code 对照评测（${REAL_MODE ? '真实模型' : 'Mock'} 模式）==========`);
+  console.log(`\n========== P5 Pi vs 虹启智Code 对照评测（${REAL_MODE ? '真实模型' : 'Mock'} 模式）==========`);
   console.log(`任务数: ${ACTIVE_TASKS.length}`);
   if (REAL_MODE) {
     console.log(`模型: ${MODEL} @ ${BASE_URL}`);
   }
-  console.log(`飞虹Code: ${REAL_MODE ? 'OpenAICompatibleProvider + 真实工具' : 'createAgentSession + mock router'}`);
+  console.log(`虹启智Code: ${REAL_MODE ? 'OpenAICompatibleProvider + 真实工具' : 'createAgentSession + mock router'}`);
   console.log(`Pi: ${REAL_MODE ? '自定义 streamFn + agnes Chat Completions' : '@earendil-works/pi-agent-core + fauxProvider'}`);
   console.log('');
 
@@ -589,7 +589,7 @@ async function main() {
   for (const task of ACTIVE_TASKS) {
     console.log(`\n--- [${task.id}] ${task.description} ---`);
 
-    console.log('  飞虹Code 执行中...');
+    console.log('  虹启智Code 执行中...');
     const fhMetrics = await runFhcodeTask(task);
     console.log(`    迭代=${fhMetrics.iterations} 工具调用=${fhMetrics.toolCalls} 耗时=${fhMetrics.durationMs}ms 成功=${fhMetrics.success}`);
     if (task.steerAtRound) console.log(`    steer: 注入=${fhMetrics.steerInjected} 模型观察到=${fhMetrics.steerObserved}`);
@@ -648,7 +648,7 @@ async function main() {
   const piSuccess = allMetrics.filter((m) => m.agent === 'pi' && m.success).length;
 
   console.log('\n--- 总体 ---');
-  console.log(`  飞虹Code: 平均迭代=${fhAvgIter.toFixed(1)} 成功=${fhSuccess}/${ACTIVE_TASKS.length}`);
+  console.log(`  虹启智Code: 平均迭代=${fhAvgIter.toFixed(1)} 成功=${fhSuccess}/${ACTIVE_TASKS.length}`);
   console.log(`  Pi:       平均迭代=${piAvgIter.toFixed(1)} 成功=${piSuccess}/${ACTIVE_TASKS.length}`);
 
   if (OUTPUT_PATH) {

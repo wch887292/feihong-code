@@ -1,4 +1,4 @@
-# 飞虹 Code Electron 桌面版
+# 虹启智 Code Electron 桌面版
 
 ## 快速开始
 

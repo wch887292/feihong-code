@@ -1,5 +1,5 @@
-# 飞虹 Code 发布工作流
-# 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹
+# 虹启智 Code 发布工作流
+# 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹
 #
 # 触发条件：
 #   1. 推送 v* 标签（如 v1.0.0）→ 自动发布 npm 包 + Docker 镜像 + GitHub Release
@@ -193,7 +193,7 @@ jobs:
       - name: 生成变更日志
         id: changelog
         run: |
-          echo "## 飞虹 Code v${{ needs.version.outputs.version }}" > RELEASE_NOTES.md
+          echo "## 虹启智 Code v${{ needs.version.outputs.version }}" > RELEASE_NOTES.md
           echo "" >> RELEASE_NOTES.md
           echo "### 发布说明" >> RELEASE_NOTES.md
           echo "" >> RELEASE_NOTES.md
@@ -210,7 +210,7 @@ jobs:
         uses: softprops/action-gh-release@v3
         with:
           tag_name: ${{ needs.version.outputs.tag }}
-          name: 飞虹 Code ${{ needs.version.outputs.tag }}
+          name: 虹启智 Code ${{ needs.version.outputs.tag }}
           body_path: RELEASE_NOTES.md
           draft: false
           prerelease: false

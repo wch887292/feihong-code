@@ -1,6 +1,6 @@
 """LLM 工厂：按配置返回 mock / openai_compat / doubao 客户端。
 
-晋江市飞虹智科技企业管理有限公司 / 飞虹智研发中心 / 负责人：吴赐虹
+晋江市虹启智信息咨询工作室 / 飞扬研发中心 / 负责人：吴赐虹
 
 优先级（配置回退链）：
     LLM_PROVIDER 显式指定 > 有 API Key 时自动用 openai_compat > mock

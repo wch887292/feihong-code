@@ -1,6 +1,6 @@
 /**
- * 飞虹 Code (对标 Muse Code · 自研内核)
- * 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹
+ * 虹启智 Code (对标 Muse Code · 自研内核)
+ * 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹
  *
  * O2 补全质量评测（可量化闭环）：
  *  运行：npx tsx scripts/eval-completion.ts
@@ -53,7 +53,7 @@ const SYNTHETIC: { input: string; suffix: string; expectChange: boolean }[] = [
 ];
 
 async function main() {
-  console.log('=== 飞虹 Code 补全质量评测 (O2) ===\n');
+  console.log('=== 虹启智 Code 补全质量评测 (O2) ===\n');
 
   // ---- 离线：后处理函数自检 ----
   console.log('【离线自检】后处理函数正确性：');

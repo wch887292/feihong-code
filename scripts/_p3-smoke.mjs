@@ -32,7 +32,7 @@ report('含诚实声明 not directly comparable', en.includes('not directly comp
 report('含污染注记 contamination', en.toLowerCase().includes('contamination'));
 
 console.log('\n===== P3-2 推广页 GEO =====');
-report('含 SWE 成绩 FAQ', geo.includes('飞虹 Code 的 SWE-bench 跑分是多少'));
+report('含 SWE 成绩 FAQ', geo.includes('虹启智 Code 的 SWE-bench 跑分是多少'));
 report('FAQ 诚实表述（自建任务集）', geo.includes('自建 SWE-bench 格式任务集'));
 report('FAQ 不含官方 Verified 冒用', geo.includes('非官方 SWE-bench Verified'));
 // 校验 JSON-LD 全部合法
@@ -45,7 +45,7 @@ for (const [i, blk] of ldBlocks.entries()) {
 report('JSON-LD 全部合法', jsonOk, jsonErr);
 // 新 FAQ 在 JSON-LD 内
 const faqBlock = ldBlocks.find((b) => b.includes('FAQPage')) || '';
-report('新 FAQ 已入 JSON-LD', faqBlock.includes('飞虹 Code 的 SWE-bench 跑分是多少'));
+report('新 FAQ 已入 JSON-LD', faqBlock.includes('虹启智 Code 的 SWE-bench 跑分是多少'));
 
 console.log('\n===== P3-2 升级说明书 =====');
 report('含 2.6 SWE 成绩对外文案', upgrade.includes('2.6 SWE 成绩对外文案'));

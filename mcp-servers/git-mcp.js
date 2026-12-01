@@ -1,9 +1,9 @@
 #!/usr/bin/env node
 /**
- * 飞虹 Code · Git 仓库 MCP 服务器（工具提供侧，stdio）
- * 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹
+ * 虹启智 Code · Git 仓库 MCP 服务器（工具提供侧，stdio）
+ * 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹
  *
- * 作用：把本机 git 仓库的"只读审察 + 受护栏写操作"作为 MCP 工具暴露给飞虹 Code。
+ * 作用：把本机 git 仓库的"只读审察 + 受护栏写操作"作为 MCP 工具暴露给虹启智 Code。
  *       让智能体能够直接：看状态 / 列分支 / 看提交历史 / 看 diff / 看某次提交改动 / 审远程，
  *       从而在"改代码 → 自测 → 提交"的链路里，AI 可以自主审分支、理解改动、按需提交。
  *
@@ -12,7 +12,7 @@
  *   - 写操作（add/commit/checkout/create_branch/reset）必须显式传 confirm:true，
  *     且 commit 只允许在当前分支原地提交（不强制 push），避免误推/误删。
  *
- * 传输：MCP stdio（JSON-RPC 2.0, NDJSON），与飞虹 Code 的 McpClient 对齐（protocolVersion 2024-11-05）。
+ * 传输：MCP stdio（JSON-RPC 2.0, NDJSON），与虹启智 Code 的 McpClient 对齐（protocolVersion 2024-11-05）。
  */
 'use strict';
 const cp = require('child_process');

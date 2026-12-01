@@ -1,6 +1,6 @@
 # 客户 POC 演示脚本：AI 操控 Windows 桌面（端到端闭环）
 
-> 用途：给企业客户演示「飞虹 Code 指挥中心 → AI 手脚 → 操控 Windows 原生应用 → 全程留痕」
+> 用途：给企业客户演示「虹启智 Code 指挥中心 → AI 手脚 → 操控 Windows 原生应用 → 全程留痕」
 > 时长：约 3 分钟 ｜ 前置：已完成《Windows 手脚接入指南》安装配置 ｜ 更新：2026-09-08
 
 ---
@@ -8,7 +8,7 @@
 ## 0. 演示前检查（30 秒 · 安全第一）
 
 ```powershell
-# 1. 确认 desktop MCP 已挂载（启动飞虹时日志出现）
+# 1. 确认 desktop MCP 已挂载（启动虹启智时日志出现）
 #    MCP server attached · desktop · 11 tools / feihong-desktop 已挂载
 
 # 2. 确认取证目录可写
@@ -27,7 +27,7 @@ dir %USERPROFILE%\.feihong-code\forensics
 
 > 客户您好，接下来 3 分钟您会看到：**AI 不只是聊天，它能直接操作您电脑里的软件**——
 > 打开程序、输入内容、验证结果，而且每一步都有留痕记录，出了问题可以复盘、可以追责。
-> 这就是飞虹企业 AI 底座的「手脚」能力。
+> 这就是虹启智企业 AI 底座的「手脚」能力。
 
 ---
 
@@ -58,7 +58,7 @@ dir %USERPROFILE%\.feihong-code\forensics
 
 ### 2.4 输入内容（动）
 
-**对话**：「在记事本里输入：飞虹 Code 企业 AI 底座演示 2026-09-08」
+**对话**：「在记事本里输入：虹启智 Code 企业 AI 底座演示 2026-09-08」
 
 **预期**：`feihong_desktop_act { action: 'type', windowTitle: 'Notepad', text: '...' }`，
 返回 `typed: N` 成功。
@@ -112,7 +112,7 @@ powershell -Command "Get-Process notepad | Where-Object { $_.Id -notin @(<演示
   A：能。Excel 内置 VBA 直连（可读写单元格/宏）；ERP 等桌面软件通过 UIA 语义点击，
   不需要对方开放 API。
 - **Q：部署在我们公司电脑上安全吗？**
-  A：飞虹离线私有化部署，运行时装在本机，不依赖外网；权限按角色划分（operator/admin），
+  A：虹启智离线私有化部署，运行时装在本机，不依赖外网；权限按角色划分（operator/admin），
   审计全量留痕。
 - **Q：中文软件能操作吗？**
   A：能。UIA 引擎支持中文界面元素定位；键盘输入支持 CJK（自动剪贴板）。
@@ -125,7 +125,7 @@ powershell -Command "Get-Process notepad | Where-Object { $_.Id -notin @(<演示
 看看当前桌面有哪些窗口
 打开记事本
 确认记事本窗口出现了
-在记事本里输入：飞虹 Code 企业 AI 底座演示 2026-09-08
+在记事本里输入：虹启智 Code 企业 AI 底座演示 2026-09-08
 验证一下输入是否成功
 把这次操作的留痕记录给我看
 ```

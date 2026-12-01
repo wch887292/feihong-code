@@ -1,7 +1,7 @@
-# 飞虹 Code (fhcode) Web 控制台 一键启动脚本
-# 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹
+# 虹启智 Code (fhcode) Web 控制台 一键启动脚本
+# 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹
 # 用法：
-#   .\启动Web控制台.ps1            # 默认端口 8082（飞虹云中转固定上游）
+#   .\启动Web控制台.ps1            # 默认端口 8082（虹启智云中转固定上游）
 #   .\启动Web控制台.ps1 -Port 9000 # 自定义端口
 #   .\启动Web控制台.ps1 -NoBuild   # 跳过编译（dist 已是最新时）
 [CmdletBinding()]
@@ -37,8 +37,8 @@ function Write-Ok($msg)       { Write-Host "      [✓] $msg" -ForegroundColor G
 function Write-Warn($msg)     { Write-Host "      [!] $msg" -ForegroundColor Yellow }
 
 Write-Host "`n============================================" -ForegroundColor DarkCyan
-Write-Host "   飞虹 Code (fhcode) Web 控制台 一键启动" -ForegroundColor Magenta
-Write-Host "   晋江市飞虹智科技企业管理有限公司" -ForegroundColor DarkGray
+Write-Host "   虹启智 Code (fhcode) Web 控制台 一键启动" -ForegroundColor Magenta
+Write-Host "   晋江市虹启智信息咨询工作室" -ForegroundColor DarkGray
 Write-Host "============================================" -ForegroundColor DarkCyan
 
 # 1. 编译

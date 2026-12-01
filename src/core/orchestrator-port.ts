@@ -1,6 +1,6 @@
 /**
- * 飞虹 Code (对标 Muse Code · 自研内核)
- * 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹
+ * 虹启智 Code (对标 Muse Code · 自研内核)
+ * 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹
  *
  * S1 强隔离双层架构：执行层只依赖此最小接口，禁止反向 import 决策层模块。
  * 通过工厂注册模式解耦：执行层（core/harness）经 resolveOrchestratorPortFactory
@@ -85,6 +85,16 @@ let registeredFactory: OrchestratorPortFactory | null = null;
  */
 export function registerOrchestratorPortFactory(factory: OrchestratorPortFactory): void {
   registeredFactory = factory;
+}
+
+/**
+ * 清空已注册的工厂（仅供测试隔离使用）。
+ * 测试进程经 --import 预加载会在全局注册一个工厂，而 orchestrator-port 自身的
+ * 单元测试需要验证「未注册时应抛错」的初始状态，故提供此重置入口。
+ * 生产代码不应调用。
+ */
+export function resetOrchestratorPortFactory(): void {
+  registeredFactory = null;
 }
 
 /**

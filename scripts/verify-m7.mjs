@@ -1,6 +1,6 @@
 /**
- * 飞虹 Code (对标 Muse Code · 自研内核)
- * 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹
+ * 虹启智 Code (对标 Muse Code · 自研内核)
+ * 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹
  *
  * M7 验证脚本：代码分析 + 代码生成 + 代码审查 + 仓库理解 + 测试生成
  */
@@ -24,7 +24,7 @@ const { reviewCode, reviewDirectory, loadReviewRules } = require(join(distDir, '
 const { analyzeRepo, generateArchitectureSummary, analyzeModuleDependencies } = require(join(distDir, 'agent', 'repo-underwriter'));
 const { generateTests, saveTestFile } = require(join(distDir, 'tools', 'generator', 'test-generator'));
 
-console.log('\n飞虹 Code M7 编程自主编写代码能力验证\n');
+console.log('\n虹启智 Code M7 编程自主编写代码能力验证\n');
 console.log('='.repeat(60));
 
 // M7-A: 代码分析
@@ -101,5 +101,5 @@ if (failed > 0) {
   process.exit(1);
 } else {
   console.log('✅ M7 验证全部通过');
-  console.log('晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹');
+  console.log('晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹');
 }

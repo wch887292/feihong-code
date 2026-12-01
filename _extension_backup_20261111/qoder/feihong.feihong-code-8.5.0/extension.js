@@ -1,6 +1,6 @@
 /**
- * 飞虹 Code VS Code 扩展
- * 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹
+ * 虹启智 Code VS Code 扩展
+ * 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹
  *
  * 对话链路（与 Web 控制台同源）：
  *   POST /api/auth/login（手机号登录，免签）→ POST /api/tasks（建任务，F2 签名）
@@ -114,7 +114,7 @@ class FeihongChatViewProvider {
     let phone = (cfg.get('phone', '') || '').trim();
     if (!phone) {
       phone = await vscode.window.showInputBox({
-        prompt: '飞虹 Code：输入手机号登录（6-20 位数字，本地服务免验证码）',
+        prompt: '虹启智 Code：输入手机号登录（6-20 位数字，本地服务免验证码）',
         placeHolder: '13800000000',
         ignoreFocusOut: true,
       });
@@ -205,7 +205,7 @@ class FeihongChatViewProvider {
       this._view?.webview.postMessage({
         type: 'error',
         text: (e && e.message ? e.message : String(e)) +
-          '\n\n排查提示：\n1. 确认飞虹 Code 后端已启动（一键启动Web控制台.bat，默认 http://127.0.0.1:8082）\n2. 确认设置中 feihong-code.serverUrl 与实际端口一致\n3. 若服务端重启，任务队列会清空，请点「清空」重新发起',
+          '\n\n排查提示：\n1. 确认虹启智 Code 后端已启动（一键启动Web控制台.bat，默认 http://127.0.0.1:8082）\n2. 确认设置中 feihong-code.serverUrl 与实际端口一致\n3. 若服务端重启，任务队列会清空，请点「清空」重新发起',
       });
     } finally {
       this._busy = false;
@@ -273,7 +273,7 @@ body{margin:0;padding:12px;font-family:var(--vscode-font-family);font-size:13px;
 .code-block .copy-btn{position:absolute;top:4px;right:4px;font-size:11px;padding:2px 6px;background:var(--vscode-button-background);color:var(--vscode-button-foreground);border:none;border-radius:3px;cursor:pointer;opacity:0;transition:opacity .15s}
 .code-block:hover .copy-btn{opacity:1}
 </style></head><body>
-<div class="header"><span>🧠 飞虹 Code</span><span class="actions"><button id="clearBtn">清空(新任务)</button></span></div>
+<div class="header"><span>🧠 虹启智 Code</span><span class="actions"><button id="clearBtn">清空(新任务)</button></span></div>
 <div class="statusbar" id="statusbar"><span id="statusText"></span><button class="stop" id="stopBtn" style="display:none">停止</button></div>
 <div class="messages" id="messages"></div>
 <div class="input-row">

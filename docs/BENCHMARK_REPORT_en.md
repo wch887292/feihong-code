@@ -2,7 +2,7 @@
 
 **Benchmark Date**: August 27, 2026
 **Version**: Feihong Code v7.6.0
-**Benchmark Team**: Feiyang Qiyuan R&D Center
+**Benchmark Team**: Feiyang R&D Center
 **Nature**: Objective Public Benchmark (with quantified results and sources)
 
 ---
@@ -382,5 +382,5 @@ This benchmark is based on publicly available information and actual usage exper
 
 ---
 
-*Feiyang Qiyuan R&D Center*
+*Feiyang R&D Center*
 *August 24, 2026*

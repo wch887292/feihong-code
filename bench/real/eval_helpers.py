@@ -42,6 +42,26 @@ def cmd_instance(args):
     print(val)
 
 
+def cmd_inst(args):
+    """inst <idx> -> 一次性输出实例全部字段（减少 bash fork 往返）。
+
+    输出格式：每行一个字段，形如 key<TAB>value，字段顺序固定：
+    instance_id / repo / base_commit / FAIL_TO_PASS。
+    值中的 TAB/CR/LF 一律替换为单个空格，保证 bash read 按行切分安全。
+    """
+    idx = int(args[0])
+    inst = load()[idx]
+    fields = ("instance_id", "repo", "base_commit", "FAIL_TO_PASS")
+    out = []
+    for f in fields:
+        v = inst.get(f, "")
+        if not isinstance(v, str):
+            v = json.dumps(v, ensure_ascii=False)
+        v = v.replace("\t", " ").replace("\r", " ").replace("\n", " ")
+        out.append(f"{f}\t{v}")
+    sys.stdout.write("\n".join(out) + "\n")
+
+
 def _derive_source_path(inst):
     """由 FAIL_TO_PASS 测试路径推导最相关源文件相对路径；推导不到返回 ''。"""
     try:
@@ -936,6 +956,8 @@ def main():
     rest = sys.argv[2:]
     if sub == "instance":
         cmd_instance(rest)
+    elif sub == "inst":
+        cmd_inst(rest)
     elif sub == "prompt":
         cmd_prompt(rest)
     elif sub == "target":

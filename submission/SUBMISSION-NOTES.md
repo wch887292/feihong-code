@@ -76,5 +76,5 @@ The project is a terminal-based AI coding assistant that helps developers write,
 ---
 
 *Submitted by: 吴赐虹 (Wu Cihong)*
-*Organization: 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心*
+*Organization: 晋江市虹启智信息咨询工作室 · 飞扬研发中心*
 *Date: 2026-08-22*

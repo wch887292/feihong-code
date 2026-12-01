@@ -310,4 +310,4 @@ interface LearnedLesson {
 
 ---
 
-*本系统由飞扬企源研发中心 (FyqyRDC) 开发*
+*本系统由飞扬研发中心 (FyqyRDC) 开发*

@@ -1,16 +1,16 @@
-# 飞虹 Code 外部 MCP 工具源（Git / 数据库 / Figma / 浏览器 / 主机能力补全）
+# 虹启智 Code 外部 MCP 工具源（Git / 数据库 / Figma / 浏览器 / 主机能力补全）
 
-晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹
+晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹
 
-本目录提供若干**独立 stdio MCP 服务器**，挂到飞虹 Code 配置（`~/.feihong-code/fhcode.config.json` 的 `mcp.servers`）后，飞虹 Code（智能体）即可调用其工具，成为它的"手"。
+本目录提供若干**独立 stdio MCP 服务器**，挂到虹启智 Code 配置（`~/.feihong-code/fhcode.config.json` 的 `mcp.servers`）后，虹启智 Code（智能体）即可调用其工具，成为它的"手"。
 
-> 协议：MCP stdio（JSON-RPC 2.0, NDJSON），与飞虹 Code 的 `McpClient` 对齐（`protocolVersion: 2024-11-05`）。工具名在飞虹 Code 侧以 `<serverName>_*` 前缀注册。
+> 协议：MCP stdio（JSON-RPC 2.0, NDJSON），与虹启智 Code 的 `McpClient` 对齐（`protocolVersion: 2024-11-05`）。工具名在虹启智 Code 侧以 `<serverName>_*` 前缀注册。
 
 ---
 
 ## 1. Git 仓库服务器 `git-mcp.js`（源名 `git`）
 
-让飞虹 Code 直接**审分支、看改动、看历史**，从而在"改代码 → 自测 → 提交"链路里自主理解仓库状态、按需提交。
+让虹启智 Code 直接**审分支、看改动、看历史**，从而在"改代码 → 自测 → 提交"链路里自主理解仓库状态、按需提交。
 
 **安全设计**：默认全部只读（status/log/diff/show/branch/remote/stash）；写操作（add/commit/create_branch/checkout）必须显式传 `confirm:true`，且 `commit` 不自动 push，避免误推/误删。
 
@@ -34,7 +34,7 @@
 
 ## 2. 数据库服务器 `db-mcp.js`（源名 `db`）
 
-让飞虹 Code 直接**查库、列表明细、看表结构**，理解业务数据、核对结果、辅助生成 SQL/报表。
+让虹启智 Code 直接**查库、列表明细、看表结构**，理解业务数据、核对结果、辅助生成 SQL/报表。
 
 **引擎**：
 - **SQLite（默认，零依赖，Node 内置 `node:sqlite`）**：环境变量 `DB_PATH` 指向 `.db` 文件。
@@ -56,9 +56,9 @@
 
 ## 3. Figma 设计稿服务器 `figma-mcp.js`（源名 `figma`）
 
-让飞虹 Code 读取 Figma 设计稿结构、导出节点为图片、读取评审评论，辅助"设计 → 代码"落地。
+让虹启智 Code 读取 Figma 设计稿结构、导出节点为图片、读取评审评论，辅助"设计 → 代码"落地。
 
-**鉴权**：环境变量 `FIGMA_TOKEN`（Figma Personal Access Token，见 https://www.figma.com/developers/api#access-tokens）。未设置时调用会返回明确指引，不影响飞虹 Code 启动。
+**鉴权**：环境变量 `FIGMA_TOKEN`（Figma Personal Access Token，见 https://www.figma.com/developers/api#access-tokens）。未设置时调用会返回明确指引，不影响虹启智 Code 启动。
 
 > 说明：Typora 等"纯 GUI 本地编辑器"没有可编程接口，无法直接桥接为 MCP；本地文档自动化可用 `desktopplus` 的 `host_file_*` 操作 `.md` 文件替代。
 
@@ -74,7 +74,7 @@
 
 ## 4. 浏览器服务器 `browser-mcp.js`（源名 `browser`）
 
-用本机 **Microsoft Edge（Chromium 内核）** 驱动网页自动化，让飞虹 Code 能"打开网页 / 截图取证 / 取 HTML 文本 / 点击填充 / 执行 JS / 读控制台"，从而**验证它改出来的前端效果**。依赖 `puppeteer-core`（本机需已装 Edge，或设 `EDGE_PATH`）。
+用本机 **Microsoft Edge（Chromium 内核）** 驱动网页自动化，让虹启智 Code 能"打开网页 / 截图取证 / 取 HTML 文本 / 点击填充 / 执行 JS / 读控制台"，从而**验证它改出来的前端效果**。依赖 `puppeteer-core`（本机需已装 Edge，或设 `EDGE_PATH`）。
 
 工具（`browser_*`）：`browser_launch / navigate / screenshot / get_html / get_text / click / fill / evaluate / console / close`（共 10 个）。
 
@@ -115,7 +115,7 @@
 }
 ```
 
-启动飞虹 Code 即自动挂载 `git_*` / `db_*` / `figma_*` 等全部工具。
+启动虹启智 Code 即自动挂载 `git_*` / `db_*` / `figma_*` 等全部工具。
 
 ## 验证
 

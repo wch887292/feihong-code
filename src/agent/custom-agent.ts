@@ -1,5 +1,5 @@
 /**
- * 飞虹 Code - 自定义 Agent 框架 (阶段二-3)
+ * 虹启智 Code - 自定义 Agent 框架 (阶段二-3)
  *
  * 允许用户通过 Prompt + 工具集定义自定义 Agent，成为可复用的团队资产。
  *
@@ -94,7 +94,7 @@ export const BUILTIN_AGENTS: Omit<CustomAgentDefinition, 'id' | 'createdAt' | 'u
     icon: '🔍',
     category: 'review',
     enabled: true,
-    author: '飞虹 Code',
+    author: '虹启智 Code',
     version: '1.0.0',
   },
   {
@@ -117,7 +117,7 @@ export const BUILTIN_AGENTS: Omit<CustomAgentDefinition, 'id' | 'createdAt' | 'u
     icon: '🧪',
     category: 'testing',
     enabled: true,
-    author: '飞虹 Code',
+    author: '虹启智 Code',
     version: '1.0.0',
   },
   {
@@ -140,7 +140,7 @@ export const BUILTIN_AGENTS: Omit<CustomAgentDefinition, 'id' | 'createdAt' | 'u
     icon: '📝',
     category: 'documentation',
     enabled: true,
-    author: '飞虹 Code',
+    author: '虹启智 Code',
     version: '1.0.0',
   },
   {
@@ -164,7 +164,7 @@ export const BUILTIN_AGENTS: Omit<CustomAgentDefinition, 'id' | 'createdAt' | 'u
     icon: '🔧',
     category: 'refactoring',
     enabled: true,
-    author: '飞虹 Code',
+    author: '虹启智 Code',
     version: '1.0.0',
   },
   {
@@ -188,7 +188,7 @@ export const BUILTIN_AGENTS: Omit<CustomAgentDefinition, 'id' | 'createdAt' | 'u
     icon: '🐛',
     category: 'debugging',
     enabled: true,
-    author: '飞虹 Code',
+    author: '虹启智 Code',
     version: '1.0.0',
   },
 ];

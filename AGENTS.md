@@ -1,4 +1,4 @@
-# 飞虹 Code 开发规范（AGENTS.md）
+# 虹启智 Code 开发规范（AGENTS.md）
 
 本文件指导 fhcode 项目的开发与运维，所有 AI 代理在本项目工作时必须遵循。
 

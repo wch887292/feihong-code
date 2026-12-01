@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """投资研究咨询官（17）独立运行器。
 
-由 feihongzhi_agents 导出：自包含、仅标准库，可被其他智能体直接调用或安装为 Skill。
+由 hongqizhi_agents 导出：自包含、仅标准库，可被其他智能体直接调用或安装为 Skill。
 用法：
     python3 run.py --input '{"field": "value"}'
     echo '{"field": "value"}' | python3 run.py

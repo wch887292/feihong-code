@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
- * 飞虹 Code (对标 Muse Code · 自研内核)
- * 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹
+ * 虹启智 Code (对标 Muse Code · 自研内核)
+ * 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹
  *
  * v0.5.0-b M2.1：SWE-bench 数据集加载器（下载 + 缓存 + 解析）。
  *
@@ -266,7 +266,7 @@ async function main() {
       if (json) console.log('\n=== JSON ===\n' + JSON.stringify(rep.json, null, 2));
       // 有失败实例 → 退出码非零（供 CI 门禁复用）
       if (rep.json.summary.completed < rep.json.summary.total) process.exitCode = 1;
-      console.log(`\n晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹`);
+      console.log(`\n晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹`);
       return;
     }
 
@@ -284,7 +284,7 @@ async function main() {
     console.error('提示：可用 FH_SWEBENCH_DATA_URL 指向镜像/离线 JSON，或检查网络后重试。');
     process.exit(1);
   }
-  console.log(`\n晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹`);
+  console.log(`\n晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹`);
 }
 
 // 直接运行（node scripts/eval-swebench.mjs）时执行 main

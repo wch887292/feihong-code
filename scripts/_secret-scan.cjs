@@ -1,5 +1,5 @@
 /**
- * 飞虹 Code - 密钥扫描门禁（H2 安全修复）
+ * 虹启智 Code - 密钥扫描门禁（H2 安全修复）
  * 运行：node scripts/_secret-scan.cjs          （退出码 0=通过，1=发现疑似密钥）
  *
  * 策略：
@@ -45,11 +45,27 @@ const SKIP_DIRS = new Set([
   'qwen35-4b-kimik3', 'qwen3-optimize', 'doc-fetch-resources',
   '~', // 家目录备份（web-token.json 等本地凭据容器）
 ]);
+
+// 对齐 .gitignore：动态读取顶层排除项，跳过「本地运行数据 / 本地凭据容器」目录。
+// 典型场景：.fhhome（FH_HOME 运行时目录，含会话/密钥，.gitignore 已排除、绝不入库），
+// 若写死在 SKIP_DIRS 则新增的本地数据目录需手工维护；动态读取可让门禁真正只校验「将入库的文件」。
+try {
+  const ig = fs.readFileSync(path.join(root, '.gitignore'), 'utf8');
+  for (const line of ig.split(/\r?\n/)) {
+    let d = line.trim();
+    if (!d || d.startsWith('#')) continue;
+    if (d.endsWith('/')) d = d.slice(0, -1);
+    // 仅取顶层（无子路径、非通配）的目录排除项，避免误跳过正常代码目录
+    if (!d.includes('/') && !d.includes('*')) SKIP_DIRS.add(d);
+  }
+} catch { /* .gitignore 缺失时退化为手写 SKIP_DIRS */ }
 // 跳过的文件（密钥容器 / 数据文件 / 本地凭据 / 测试脚本中的已知脱敏样例 / 临时冒烟夹具）
 const SKIP_FILES = new Set([
   '.env', 'package-lock.json', 'swebench_lite.json', 'tool-schema.json',
   'web-token.json', 'ui-check.cjs', 'twitter-client-base.js',
   '.wsl-fullstack.ts', // 临时冒烟夹具，内含测试用假 token（非真实密钥）
+  'verify-v78-release.js', // 发布验证脚本，内含 deadbeef... 负例乱序令牌（故意非真实密钥）
+  'code-audit.test.ts', // 密钥审计单测夹具，内含 sk-proj-...xxxx 占位符样例（故意非真实密钥）
 ]);
 
 function walk(dir, out = []) {

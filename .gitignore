@@ -147,6 +147,9 @@ android/**/build/
 # SWE-bench 本地缓存与产物
 bench/real/repos/
 bench/real/base_files/
+
+# fhcode 本地 HOME 重定向目录（FH_HOME，含会话/凭证/密钥，严禁入库）
+.fhhome/
 bench/real/work/
 bench/real/rep_*.jsonl
 
@@ -235,8 +238,8 @@ sanitization-audit-*.md
 腾讯云部署检查报告_2026-09-27.html
 主流IDE横向测评报告_2026-10-01.html
 主流IDE横向测评报告_2026-10-01.docx
-飞虹Code使用说明书_纯小白版.docx
-飞虹Code使用说明书_纯小白版.pdf
+虹启智Code使用说明书_纯小白版.docx
+虹启智Code使用说明书_纯小白版.pdf
 
 # ── 2026-10-18 自我评测清理：本地实验产物（文件保留本地，不入库）──
 # SWE-bench 数据与跑分报告
@@ -257,6 +260,9 @@ logs/
 # agent-team 一次性重构脚本与模块副本（不重复入库）
 agent-team/_refactor_*.py
 agent-team/_l6_test.py
+
+# 旧品牌归档目录（含 136MB app.asar 等构建产物，超 GitHub 单文件 100MB 上限，本地保留勿入库）
+_OLD_BRAND_ARCHIVE_*/
 
 # ── 2026-11-01 SWE-bench 第二轮：工作区克隆产物与运行日志（不入库）──
 # base_images/<repo>/src 是整仓克隆（含未来提交），体积大且不应入库

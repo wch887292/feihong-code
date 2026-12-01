@@ -1,7 +1,7 @@
 {
   "name": "feihong-code",
-  "displayName": "飞虹 Code",
-  "description": "飞虹 Code AI 编程助手 - 对话、代码生成、任务派发",
+  "displayName": "虹启智 Code",
+  "description": "虹启智 Code AI 编程助手 - 对话、代码生成、任务派发",
   "version": "8.13.8",
   "publisher": "feihong",
   "engines": {
@@ -20,7 +20,7 @@
       "activitybar": [
         {
           "id": "feihong-code",
-          "title": "飞虹 Code",
+          "title": "虹启智 Code",
           "icon": "media/icon.png"
         }
       ]
@@ -37,19 +37,19 @@
     "commands": [
       {
         "command": "feihong-code.chat",
-        "title": "飞虹 Code: 打开对话"
+        "title": "虹启智 Code: 打开对话"
       },
       {
         "command": "feihong-code.toggleAgent",
-        "title": "飞虹 Code: 切换驱动模式（AI 直接改文件）"
+        "title": "虹启智 Code: 切换驱动模式（AI 直接改文件）"
       },
       {
         "command": "feihong-code.explain",
-        "title": "飞虹 Code: 解释选中代码"
+        "title": "虹启智 Code: 解释选中代码"
       },
       {
         "command": "feihong-code.refactor",
-        "title": "飞虹 Code: 重构选中代码"
+        "title": "虹启智 Code: 重构选中代码"
       }
     ],
     "keybindings": [
@@ -74,12 +74,12 @@
       ]
     },
     "configuration": {
-      "title": "飞虹 Code",
+      "title": "虹启智 Code",
       "properties": {
         "feihong-code.serverUrl": {
           "type": "string",
           "default": "http://127.0.0.1:8080",
-          "description": "飞虹 Code 后端服务地址"
+          "description": "虹启智 Code 后端服务地址"
         },
         "feihong-code.phone": {
           "type": "string",

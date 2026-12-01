@@ -1,6 +1,6 @@
 /**
- * 飞虹 Code VS Code 扩展
- * 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹
+ * 虹启智 Code VS Code 扩展
+ * 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹
  *
  * 对话链路（与 Web 控制台同源）：
  *   POST /api/auth/login（手机号登录，免签）→ POST /api/tasks（建任务，F2 签名）
@@ -8,7 +8,7 @@
  *
  * 两种工作模式：
  *   1) 对话模式（默认）：聊天 + 代码块「插入」手动落盘。
- *   2) 驱动模式（🤖 驱动）：飞虹 Code 作为 VS Code 内置编码代理，
+ *   2) 驱动模式（🤖 驱动）：虹启智 Code 作为 VS Code 内置编码代理，
  *      用 ```fh-edit / ```fh-newfile 块返回改动，扩展解析后真实写回工作区文件。
  */
 'use strict';
@@ -25,9 +25,9 @@ function activate(context) {
     vscode.window.registerWebviewViewProvider('feihong-code.chat', chatProvider)
   );
 
-  // 启动"VS Code 作为飞虹 Code 的 MCP 工具源"：扩展内 socket 服务（127.0.0.1:9599）
+  // 启动"VS Code 作为虹启智 Code 的 MCP 工具源"：扩展内 socket 服务（127.0.0.1:9599）
   startMcpServer().catch((e) => {
-    vscode.window.showWarningMessage('飞虹 Code MCP 服务启动失败：' + (e && e.message ? e.message : e));
+    vscode.window.showWarningMessage('虹启智 Code MCP 服务启动失败：' + (e && e.message ? e.message : e));
   });
   context.subscriptions.push(
     vscode.commands.registerCommand('feihong-code.chat', () => {
@@ -86,7 +86,7 @@ class FeihongChatViewProvider {
     this._agentMode = !this._agentMode;
     this._view?.webview.postMessage({ type: 'agentState', on: this._agentMode });
     this._status(
-      this._agentMode ? '🤖 驱动模式：飞虹 Code 将直接修改工作区文件' : '已切回对话模式',
+      this._agentMode ? '🤖 驱动模式：虹启智 Code 将直接修改工作区文件' : '已切回对话模式',
       false
     );
   }
@@ -147,7 +147,7 @@ class FeihongChatViewProvider {
     let phone = (cfg.get('phone', '') || '').trim();
     if (!phone) {
       phone = await vscode.window.showInputBox({
-        prompt: '飞虹 Code：输入手机号登录（6-20 位数字）',
+        prompt: '虹启智 Code：输入手机号登录（6-20 位数字）',
         placeHolder: '13800000000',
         ignoreFocusOut: true,
       });
@@ -161,7 +161,7 @@ class FeihongChatViewProvider {
     if (!password) {
       const defaultPwd = phone.slice(-4);
       password = await vscode.window.showInputBox({
-        prompt: '飞虹 Code：输入登录密码（首次登录默认=手机号后 4 位，可直接回车）',
+        prompt: '虹启智 Code：输入登录密码（首次登录默认=手机号后 4 位，可直接回车）',
         placeHolder: defaultPwd,
         password: true,
         ignoreFocusOut: true,
@@ -325,7 +325,7 @@ class FeihongChatViewProvider {
       if (agentMode) this._taskId = null;
 
       const goal = agentMode ? this._buildAgentGoal(trimmed) : trimmed;
-      this._status(agentMode ? '🤖 驱动中…（飞虹 Code 正在改文件）' : '正在提交任务…', true);
+      this._status(agentMode ? '🤖 驱动中…（虹启智 Code 正在改文件）' : '正在提交任务…', true);
 
       let taskId = this._taskId;
       if (taskId) {
@@ -416,7 +416,7 @@ class FeihongChatViewProvider {
       this._view?.webview.postMessage({
         type: 'error',
         text: (e && e.message ? e.message : String(e)) +
-          '\n\n排查提示：\n1. 确认飞虹 Code 后端已启动（一键启动Web控制台.bat，默认 http://127.0.0.1:8080）\n2. 确认设置中 feihong-code.serverUrl 与实际端口一致\n3. 若服务端重启，任务队列会清空，请点「清空」重新发起',
+          '\n\n排查提示：\n1. 确认虹启智 Code 后端已启动（一键启动Web控制台.bat，默认 http://127.0.0.1:8080）\n2. 确认设置中 feihong-code.serverUrl 与实际端口一致\n3. 若服务端重启，任务队列会清空，请点「清空」重新发起',
       });
     } finally {
       this._busy = false;
@@ -484,7 +484,7 @@ body{margin:0;padding:12px;font-family:var(--vscode-font-family);font-size:13px;
 .code-block .copy-btn{position:absolute;top:4px;right:4px;font-size:11px;padding:2px 6px;background:var(--vscode-button-background);color:var(--vscode-button-foreground);border:none;border-radius:3px;cursor:pointer;opacity:0;transition:opacity .15s}
 .code-block:hover .copy-btn{opacity:1}
 </style></head><body>
-<div class="header"><span>🧠 飞虹 Code</span><span class="actions"><button id="agentBtn">🤖 驱动:关</button><button id="clearBtn">清空</button></span></div>
+<div class="header"><span>🧠 虹启智 Code</span><span class="actions"><button id="agentBtn">🤖 驱动:关</button><button id="clearBtn">清空</button></span></div>
 <div class="statusbar" id="statusbar"><span id="statusText"></span><button class="stop" id="stopBtn" style="display:none">停止</button></div>
 <div class="messages" id="messages"></div>
 <div class="input-row">

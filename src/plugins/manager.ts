@@ -1,5 +1,5 @@
 /**
- * 飞虹 Code - 插件市场 (阶段四-3)
+ * 虹启智 Code - 插件市场 (阶段四-3)
  *
  * 支持轻应用/插件扩展：
  * - 插件管理：安装、卸载、启用、禁用
@@ -41,7 +41,7 @@ export interface PluginMetadata {
   permissions: string[];
   /** 依赖的其他插件 */
   dependencies: string[];
-  /** 兼容的飞虹 Code 版本 */
+  /** 兼容的虹启智 Code 版本 */
   engines?: { feihongCode?: string };
   /** 发布时间 */
   publishedAt?: string;
@@ -97,7 +97,7 @@ const BUILTIN_PLUGINS: MarketplacePlugin[] = [
     entry: 'index.js',
     permissions: ['workspace', 'git'],
     dependencies: [],
-    publisher: '飞虹官方',
+    publisher: '虹启智官方',
     verified: true,
     featured: true,
     latestVersion: '1.2.0',
@@ -109,13 +109,13 @@ const BUILTIN_PLUGINS: MarketplacePlugin[] = [
     name: 'feihong-theme-dark-plus',
     id: 'feihong-theme-dark-plus',
     displayName: 'Dark+ Theme',
-    description: '飞虹 Code 官方深色主题，护眼配色',
+    description: '虹启智 Code 官方深色主题，护眼配色',
     keywords: ['theme', 'dark', 'ui'],
     categories: ['themes'],
     entry: 'index.js',
     permissions: ['ui'],
     dependencies: [],
-    publisher: '飞虹官方',
+    publisher: '虹启智官方',
     verified: true,
     featured: true,
     latestVersion: '2.0.1',
@@ -151,7 +151,7 @@ const BUILTIN_PLUGINS: MarketplacePlugin[] = [
     entry: 'index.js',
     permissions: ['terminal', 'workspace'],
     dependencies: [],
-    publisher: '飞虹官方',
+    publisher: '虹启智官方',
     verified: true,
     featured: false,
     latestVersion: '1.0.0',

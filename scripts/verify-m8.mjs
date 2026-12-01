@@ -1,6 +1,6 @@
 /**
- * 飞虹 Code (对标 Muse Code · 自研内核)
- * 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹
+ * 虹启智 Code (对标 Muse Code · 自研内核)
+ * 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹
  *
  * M8 验证：自主编程能力
  */
@@ -149,6 +149,6 @@ if (fail.length > 0) {
   for (const f of fail) console.log(`  ❌ ${f}`);
 }
 console.log(`\n临时 FH_HOME: ${tmpDir}`);
-console.log('晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹');
+console.log('晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹');
 
 process.exit(fail.length > 0 ? 1 : 0);

@@ -1,7 +1,7 @@
 {
   "name": "feihong-asset-pipeline",
   "version": "1.0.0",
-  "description": "飞虹Code 素材管理管线：生成 → 下载 → 归档，一条命令打通",
+  "description": "虹启智Code 素材管理管线：生成 → 下载 → 归档，一条命令打通",
   "main": "cli.js",
   "bin": {
     "fhcode": "cli.js",

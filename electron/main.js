@@ -1,6 +1,6 @@
 /**
- * 飞虹 Code Electron 桌面版主进程（简化稳定版）
- * 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹
+ * 虹启智 Code Electron 桌面版主进程（简化稳定版）
+ * 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹
  */
 
 const { app, BrowserWindow, shell, Tray, Menu, ipcMain, dialog, clipboard, Notification, session, desktopCapturer, screen } = require('electron');
@@ -119,7 +119,7 @@ function createWindow() {
     height: 900,
     minWidth: 1024,
     minHeight: 680,
-    title: '飞虹 Code',
+    title: '虹启智 Code',
     webPreferences: {
       preload: join(__dirname, 'preload.js'),
       contextIsolation: true,
@@ -210,13 +210,13 @@ async function runUpdateCheck(manual) {
     updateCheck.markNotified(latest);
     if (Notification.isSupported()) {
       const n = new Notification({
-        title: '飞虹 Code 有新版本',
+        title: '虹启智 Code 有新版本',
         body: `v${latest} 已发布（当前 v${current}），点击查看更新内容`
       });
       n.on('click', () => { if (url) shell.openExternal(url); });
       n.show();
     }
-    if (tray) tray.setToolTip(`飞虹 Code · 可更新至 v${latest}`);
+    if (tray) tray.setToolTip(`虹启智 Code · 可更新至 v${latest}`);
   }
 }
 
@@ -234,7 +234,7 @@ function createTray() {
     }
 
     tray = new Tray(trayIcon);
-    tray.setToolTip('飞虹 Code');
+    tray.setToolTip('虹启智 Code');
 
     const contextMenu = Menu.buildFromTemplate([
       { label: '显示主窗口', click: () => { if (mainWindow) { mainWindow.show(); mainWindow.focus(); } } },
@@ -305,12 +305,12 @@ function createMenu() {
       submenu: [
         { label: '检查更新', click: () => { runUpdateCheck(true); } },
         { type: 'separator' },
-        { label: '关于飞虹 Code', click: () => {
+        { label: '关于虹启智 Code', click: () => {
           dialog.showMessageBox(mainWindow, {
             type: 'info',
-            title: '关于飞虹 Code',
-            message: '飞虹 Code v' + app.getVersion(),
-            detail: '终端 AI 编程智能体\n晋江市飞虹智科技企业管理有限公司'
+            title: '关于虹启智 Code',
+            message: '虹启智 Code v' + app.getVersion(),
+            detail: '终端 AI 编程智能体\n晋江市虹启智信息咨询工作室'
           });
         }}
       ]
@@ -432,7 +432,7 @@ app.whenReady().then(async () => {
 
     const errorHtml = `
       <html><body style="font-family:Microsoft YaHei,sans-serif;padding:30px;background:#1a1a2e;color:#fff;margin:0;">
-        <h2 style="color:#ff6b6b;">飞虹 Code 启动失败</h2>
+        <h2 style="color:#ff6b6b;">虹启智 Code 启动失败</h2>
         <p style="color:#aaa;">错误详情：</p>
         <pre style="background:#0d1117;padding:15px;border-radius:8px;overflow:auto;white-space:pre-wrap;font-size:12px;max-height:300px;">${String(err.message).replace(/</g, '&lt;')}</pre>
         <p style="color:#888;margin-top:20px;">请检查：1) 是否已运行 npm run build  2) 端口 ${PORT} 是否被占用  3) Node.js 版本是否 >= 18</p>

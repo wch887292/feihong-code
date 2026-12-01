@@ -1,6 +1,6 @@
 /**
- * 飞虹 Code (对标 Muse Code · 自研内核)
- * 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹
+ * 虹启智 Code (对标 Muse Code · 自研内核)
+ * 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹
  *
  * 国际化（i18n）基础设施：中英文双语界面支持。
  *  - t(key, params?)        取当前语言字符串并做 {name} 插值
@@ -51,12 +51,12 @@ export function setLang(lang?: Lang | string | null): void {
 
 /* ============================ 中文词条 ============================ */
 const ZH: Record<string, string> = {
-  'app.product': '飞虹 Code',
+  'app.product': '虹启智 Code',
   'app.tagline': '终端 AI 编程智能体（对标 Muse Code / Claude Code / Cursor CLI · 自研内核差异化）',
   'app.signature':
-    '晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹',
-  'cli.brand': '[飞虹 Code]',
-  'cli.help': `飞虹 Code (fhcode) v{version}
+    '晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹',
+  'cli.brand': '[虹启智 Code]',
+  'cli.help': `虹启智 Code (fhcode) v{version}
 
 用法:
   fhcode                             进入交互 REPL
@@ -114,9 +114,9 @@ Web 控制台 (M5):
 企业模式默认开启（租户隔离 + RBAC + 审计链 + 配额），可用 FH_ENTERPRISE=false 关闭。
 署名: {signature}`,
 
-  'repl.welcome': '飞虹 Code REPL（输入需求回车执行，exit 退出）',
+  'repl.welcome': '虹启智 Code REPL（输入需求回车执行，exit 退出）',
   'repl.hint': '提示：未配置 FH_PROVIDERS 时自动离线模式运行；支持 /plan /grill /goal 技能。\n',
-  'repl.prompt': '飞虹> ',
+  'repl.prompt': '虹启智> ',
   'repl.errorPrefix': '执行出错: ',
   'repl.unknownSkill': '未知技能: /{cmd}（支持 /plan /grill /goal）',
   'repl.bye': '\n再见。',
@@ -143,7 +143,7 @@ Web 控制台 (M5):
   'run.modeOffline': '离线',
   'run.modeLive': '真实',
 
-  'run.parallelMode': '[飞虹 Code] 并行模式：{offline}',
+  'run.parallelMode': '[虹启智 Code] 并行模式：{offline}',
   'run.parallelResult': '===== 并行执行结果 =====',
   'run.parallelRepo': '仓库根: {root} · 工作树已清理: {trees}',
 
@@ -154,19 +154,19 @@ Web 控制台 (M5):
   'run.sessionGoal': '    目标: {goal}',
 
   'run.resumeDone': '会话 {id} 已完成，无需恢复。',
-  'run.resumeStart': '[飞虹 Code] 恢复会话 {id} (状态: {status}, 已迭代 {iter} 次)',
+  'run.resumeStart': '[虹启智 Code] 恢复会话 {id} (状态: {status}, 已迭代 {iter} 次)',
 
-  'run.diffSession': '[飞虹 Code] 会话 {id} 的变更 (cwd={cwd}):',
-  'run.diffCwd': '[飞虹 Code] 当前目录 ({cwd}) 工作区变更:',
+  'run.diffSession': '[虹启智 Code] 会话 {id} 的变更 (cwd={cwd}):',
+  'run.diffCwd': '[虹启智 Code] 当前目录 ({cwd}) 工作区变更:',
 
-  'run.rollbackStart': '[飞虹 Code] 回滚会话 {id} 的 {n} 个文件 (cwd={cwd})',
+  'run.rollbackStart': '[虹启智 Code] 回滚会话 {id} 的 {n} 个文件 (cwd={cwd})',
   'run.rollbackReverted': '已还原(已跟踪): {files}',
   'run.rollbackRemoved': '已删除(未跟踪): {files}',
   'run.rollbackNote': '注意: {errors}',
 
   'err.enterpriseDisabled':
     '企业模式已关闭（FH_ENTERPRISE=false），该命令不可用。',
-  'err.runFailed': '[飞虹 Code] 运行失败 ({code}): {message}',
+  'err.runFailed': '[虹启智 Code] 运行失败 ({code}): {message}',
   'err.unexpected': '运行出错: ',
   'err.hint': '（详细日志见结构化 JSON 输出；配置类错误请检查 FH_PROVIDERS / .env）',
 
@@ -240,14 +240,14 @@ Web 控制台 (M5):
   'team.start': 'Agent Team 启动（{mode}）: 共享任务清单 + 消息总线协作',
   'team.reportTitle': '===== Agent Team 协作报告 =====',
 
-  'serve.url': '[飞虹 Code] Web 控制台: {url}',
-  'serve.token': '[飞虹 Code] 访问令牌 (FH_WEB_TOKEN): {token}',
-  'serve.stop': '[飞虹 Code] 按 Ctrl+C 停止',
+  'serve.url': '[虹启智 Code] Web 控制台: {url}',
+  'serve.token': '[虹启智 Code] 访问令牌 (FH_WEB_TOKEN): {token}',
+  'serve.stop': '[虹启智 Code] 按 Ctrl+C 停止',
   'serve.tokenAuto':
-    '[飞虹 Code] Web 控制台令牌已自动生成（FH_WEB_TOKEN）: {token}',
+    '[虹启智 Code] Web 控制台令牌已自动生成（FH_WEB_TOKEN）: {token}',
   'serve.tokenReused':
-    '[飞虹 Code] Web 控制台令牌复用已持久化的（重启不变）: {token}',
-  'serve.started': '[飞虹 Code] Web 控制台已启动: http://localhost:{port}',
+    '[虹启智 Code] Web 控制台令牌复用已持久化的（重启不变）: {token}',
+  'serve.started': '[虹启智 Code] Web 控制台已启动: http://localhost:{port}',
 
   'codewrite.resultTitle': '===== M8 自主编写结果 =====',
   'codewrite.files': '生成文件: {files}',
@@ -269,15 +269,15 @@ Web 控制台 (M5):
   'selfimp.noLearned': '（暂无可注入经验）',
 
   'swe.noProvider':
-    '[飞虹 Code] 未配置真实模型供应商，无法进入真实模式。请通过以下任一方式接入：\n' +
+    '[虹启智 Code] 未配置真实模型供应商，无法进入真实模式。请通过以下任一方式接入：\n' +
     '  1) 环境变量: FH_MODEL_NAME=<模型> FH_MODEL_TYPE=ollama|openai-compatible FH_MODEL_BASE_URL=<地址> [FH_MODEL_API_KEY=<令牌>]\n' +
     '  2) 配置文件: ./fhcode.config.json 的 models.providers 数组\n' +
     '  3) FH_PROVIDERS 环境变量(JSON 数组)\n' +
     '本地 Ollama 示例: FH_MODEL_NAME=qwen2.5-coder:1.5b FH_MODEL_TYPE=ollama fhcode swe "..."',
-  'swe.start': '[飞虹 Code] 启动全自动软件工程 Agent（{offline}，仓库={cwd}）',
+  'swe.start': '[虹启智 Code] 启动全自动软件工程 Agent（{offline}，仓库={cwd}）',
   'swe.reportTitle': '===== 全自动软件工程 Agent 报告 =====',
-  'harness.start': '[飞虹 Code] 启动评测 harness（{mode} 模式 · split={split} · limit={limit}）',
-  'harness.noProvider': '[飞虹 Code] 未配置真实模型供应商（请设置 FH_PROVIDERS 或 FH_MODEL_NAME 后使用 --mode real）',
+  'harness.start': '[虹启智 Code] 启动评测 harness（{mode} 模式 · split={split} · limit={limit}）',
+  'harness.noProvider': '[虹启智 Code] 未配置真实模型供应商（请设置 FH_PROVIDERS 或 FH_MODEL_NAME 后使用 --mode real）',
   'harness.reportWritten': '报告已写入: {path}',
   'harness.summary': '汇总: {completed}/{total} 通过（通过率 {rate}%）',
 
@@ -334,7 +334,7 @@ const EN: Record<string, string> = {
   'app.product': 'fhcode',
   'app.tagline': 'Terminal AI coding agent (a Muse Code reimplementation)',
   'app.signature':
-    'Jinjiang Feihongzhi Tech Enterprise Management Co., Ltd. · Feiyang Qiyuan R&D Center · Lead: Wu Cihong',
+    'Jinjiang Hongqizhi Tech Enterprise Management Co., Ltd. · Feiyang R&D Center · Lead: Wu Cihong',
   'cli.brand': '[fhcode]',
   'cli.help': `fhcode (Feihong Code) v{version}
 
@@ -629,7 +629,7 @@ export function t(key: string, params?: Record<string, string | number>): string
   return s;
 }
 
-/** 便捷：返回当前语言下的品牌标签（如 [飞虹 Code] / [fhcode]） */
+/** 便捷：返回当前语言下的品牌标签（如 [虹启智 Code] / [fhcode]） */
 export function brandTag(): string {
   return t('cli.brand');
 }

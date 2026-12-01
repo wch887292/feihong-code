@@ -3,7 +3,7 @@
 ## Discord 公告
 
 ```markdown
-🦞 **飞虹 Code v0.5.1 正式发布！**
+🦞 **虹启智 Code v0.5.1 正式发布！**
 
 一个完全开源的终端 AI 编程智能体，对标 Meta Muse Code。
 
@@ -29,7 +29,7 @@ fhcode "你的需求"
 ## 微信公众号/知乎推文
 
 ```markdown
-# 飞虹 Code v0.5.1：中国自研 AI 编程智能体，对标 Claude Code
+# 虹启智 Code v0.5.1：中国自研 AI 编程智能体，对标 Claude Code
 
 ## 为什么需要 fhcode？
 
@@ -94,7 +94,7 @@ fhcode "实现登录模块"
 ```markdown
 **Q: 有什么好的本地 AI 编程助手推荐？**
 
-A: 推荐试试 **飞虹 Code（fhcode）**，国产开源项目，GitHub 地址：https://github.com/wch887292/feihong-code
+A: 推荐试试 **虹启智 Code（fhcode）**，国产开源项目，GitHub 地址：https://github.com/wch887292/feihong-code
 
 核心亮点：
 1. **开源自托管**：Apache-2.0 协议，企业版增值能力（激活码、私有化部署）采用商业授权，可私有化部署
@@ -114,4 +114,4 @@ fhcode "你的需求"
 
 ---
 
-*晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹*
+*晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹*

@@ -1,7 +1,7 @@
 """单元测试：任务状态机 / 调度官 / 模块契约 / Skill 打包。
 
 运行：python3 -m unittest discover -s tests -v
-（测试使用独立临时数据库，不影响 feihongzhi.db）
+（测试使用独立临时数据库，不影响 hongqizhi.db）
 """
 import json
 import os

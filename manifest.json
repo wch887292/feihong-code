@@ -1,0 +1,1812 @@
+{
+  "version": "1.0.0",
+  "generatedAt": "2026-12-01T14:56:21.761Z",
+  "skills": [
+    {
+      "id": "01_AI获客线索雷达",
+      "name": "01_AI获客线索雷达",
+      "version": "1.0.0",
+      "description": "全域线索发现、清洗与入库，构建线索池。属于L1层，优先级P0。触发场景：用户需要AI获客线索雷达、或涉及channels、keywords相关任务时调用。输出：total、leads、dedup_rule。",
+      "permissions": []
+    },
+    {
+      "id": "02_AI销售跟进销冠",
+      "name": "02_AI销售跟进销冠",
+      "version": "1.0.0",
+      "description": "按话术自动跟进、多轮触达客户（对外动作需人工确认）。属于L3层，优先级P0。触发场景：用户需要AI销售跟进销冠、或涉及customer、strategy相关任务时调用。输出：follow_up。",
+      "permissions": []
+    },
+    {
+      "id": "03_评论区商机识别官",
+      "name": "03_评论区商机识别官",
+      "version": "1.0.0",
+      "description": "监控目标账号与话题评论区，识别需求与意向，提取商机。属于L1层，优先级P1。触发场景：用户需要评论区商机识别官、或涉及target_accounts相关任务时调用。输出：opportunities、source_evidence。",
+      "permissions": []
+    },
+    {
+      "id": "04_客户聊天成交分析官",
+      "name": "04_客户聊天成交分析官",
+      "version": "1.0.0",
+      "description": "分析聊天记录，诊断成交卡点，输出建议话术。属于L3层，优先级P0。触发场景：用户需要客户聊天成交分析官、或涉及transcript相关任务时调用。输出：diagnosis。",
+      "permissions": []
+    },
+    {
+      "id": "05_同行爆款雷达",
+      "name": "05_同行爆款雷达",
+      "version": "1.0.0",
+      "description": "监控同行爆款内容，提炼可复制模式。属于L2层，优先级P2。触发场景：用户需要同行爆款雷达、或涉及competitor_accounts相关任务时调用。输出：hot_contents、patterns。",
+      "permissions": []
+    },
+    {
+      "id": "06_每日精准获客选题官",
+      "name": "06_每日精准获客选题官",
+      "version": "1.0.0",
+      "description": "按目标客户画像与行业热点生成每日获客选题。属于L1层，优先级P1。触发场景：用户需要每日精准获客选题官、或涉及persona、hot_topics相关任务时调用。输出：date、topics。",
+      "permissions": []
+    },
+    {
+      "id": "07_AI外贸开发客户员工",
+      "name": "07_AI外贸开发客户员工",
+      "version": "1.0.0",
+      "description": "外贸场景客户开发与首轮触达。属于L1层，优先级P2。触发场景：用户需要AI外贸开发客户员工、或涉及market、product相关任务时调用。输出：outreach_letter、candidates。",
+      "permissions": []
+    },
+    {
+      "id": "08_小红书精准获客员工",
+      "name": "08_小红书精准获客员工",
+      "version": "1.0.0",
+      "description": "小红书内容获客与线索收集。属于L1层，优先级P2。触发场景：用户需要小红书精准获客员工、或涉及category、audience相关任务时调用。输出：note_title、note_body、guide_comment。",
+      "permissions": []
+    },
+    {
+      "id": "09_私域客户分层跟进官",
+      "name": "09_私域客户分层跟进官",
+      "version": "1.0.0",
+      "description": "私域客户分层、差异化跟进与维护。属于L3层，优先级P0。触发场景：用户需要私域客户分层跟进官、或涉及customers相关任务时调用。输出：tiers、follow_up_plan。",
+      "permissions": []
+    },
+    {
+      "id": "10_GEO商机诊断官",
+      "name": "10_GEO商机诊断官",
+      "version": "1.0.0",
+      "description": "基于地理与经营数据诊断潜在商机。属于L4层，优先级P3。触发场景：用户需要GEO商机诊断官、或涉及region、business_type相关任务时调用。输出：diagnosis。",
+      "permissions": []
+    },
+    {
+      "id": "11_一人公司AI员工调度官",
+      "name": "11_一人公司AI员工调度官",
+      "version": "1.0.0",
+      "description": "编排、调度、监控全部 AI 员工，管理任务全生命周期。属于L5层，优先级基建。触发场景：用户需要一人公司AI员工调度官、或涉及tasks相关任务时调用。输出：schedule。",
+      "permissions": []
+    },
+    {
+      "id": "12_老板短视频获客脚本官",
+      "name": "12_老板短视频获客脚本官",
+      "version": "1.0.0",
+      "description": "生成获客向短视频脚本（口播 + 分镜）。属于L2层，优先级P1。触发场景：用户需要老板短视频获客脚本官、或涉及topic、selling_points、audience相关任务时调用。输出：script。",
+      "permissions": []
+    },
+    {
+      "id": "13_博主账号深度拆解官",
+      "name": "13_博主账号深度拆解官",
+      "version": "1.0.0",
+      "description": "拆解对标账号的定位、选题、结构与转化路径。属于L2层，优先级P2。触发场景：用户需要博主账号深度拆解官、或涉及account相关任务时调用。输出：report。",
+      "permissions": []
+    },
+    {
+      "id": "14_AI短视频自动剪辑师",
+      "name": "14_AI短视频自动剪辑师",
+      "version": "1.0.0",
+      "description": "素材自动剪辑成片、批量出片。属于L2层，优先级P1。触发场景：用户需要AI短视频自动剪辑师、或涉及clips、script、template相关任务时调用。输出：video。",
+      "permissions": []
+    },
+    {
+      "id": "15_公众号自动运营发布官",
+      "name": "15_公众号自动运营发布官",
+      "version": "1.0.0",
+      "description": "公众号内容生成、排期与定时发布。属于L2层，优先级P1。触发场景：用户需要公众号自动运营发布官、或涉及topic、schedule相关任务时调用。输出：article。",
+      "permissions": []
+    },
+    {
+      "id": "16_行业深度分析师",
+      "name": "16_行业深度分析师",
+      "version": "1.0.0",
+      "description": "输出行业趋势与竞争格局分析。属于L4层，优先级P3。触发场景：用户需要行业深度分析师、或涉及industry、scope相关任务时调用。输出：report。",
+      "permissions": []
+    },
+    {
+      "id": "17_投资研究咨询官",
+      "name": "17_投资研究咨询官",
+      "version": "1.0.0",
+      "description": "项目 / 投资研究与尽调辅助。属于L4层，优先级P3。触发场景：用户需要投资研究咨询官、或涉及company、materials相关任务时调用。输出：report。",
+      "permissions": []
+    },
+    {
+      "id": "办公协同（sonoscli）",
+      "name": "办公协同（sonoscli）",
+      "version": "1.0.0",
+      "description": "CLI-driven office workflow management that routes tasks, calendar, meeting notes, and status tracking to the right tools with natural language input",
+      "permissions": []
+    },
+    {
+      "id": "报告文档生成（docx-report-builder）",
+      "name": "报告文档生成（docx-report-builder）",
+      "version": "1.0.0",
+      "description": "生成可交付的 DOCX 报告结构、正文、表格和审阅清单，适合咨询报告、调研报告、课程讲义和项目复盘。",
+      "permissions": []
+    },
+    {
+      "id": "笔记研究助手（notes-research）",
+      "name": "笔记研究助手（notes-research）",
+      "version": "1.0.0",
+      "description": "查询历史笔记支持研究与写作，多角度检索、相关性评估、综合摘要并标注来源。",
+      "permissions": []
+    },
+    {
+      "id": "编程代理（coding-agent）",
+      "name": "编程代理（coding-agent）",
+      "version": "1.0.0",
+      "description": "Delegates a coding task to a specialized sub-agent when the user provides a programming task with clear language, input/output spec, and test requirements. Rejects incomplete specs before delegating.",
+      "permissions": []
+    },
+    {
+      "id": "表格分析助手（spreadsheet-analyst）",
+      "name": "表格分析助手（spreadsheet-analyst）",
+      "version": "1.0.0",
+      "description": "清洗 Excel/CSV 表格，生成透视、指标、异常点和经营解释，适合销售、投放、财务和运营数据。",
+      "permissions": []
+    },
+    {
+      "id": "财富顾问（wealth-advisor）",
+      "name": "财富顾问（wealth-advisor）",
+      "version": "1.0.0",
+      "description": "面向学习和客户沟通演示的财富顾问工作流，用于整理资产负债、现金流、目标和风险偏好，生成结构化沟通报告。",
+      "permissions": []
+    },
+    {
+      "id": "财务分析助手（finance-assistant）",
+      "name": "财务分析助手（finance-assistant）",
+      "version": "1.0.0",
+      "description": "Financial analysis for knowledge payment and online education businesses covering revenue, costs, CAC, LTV, channel ROI, and P&L with benchmarks",
+      "permissions": []
+    },
+    {
+      "id": "财务建模（financial-modeling）",
+      "name": "财务建模（financial-modeling）",
+      "version": "1.0.0",
+      "description": "面向学习、投研和企业分析演示的财务建模工作流，用于搭建三表、DCF、情景分析和模型审查清单。",
+      "permissions": []
+    },
+    {
+      "id": "仓库上下文编译器（repo-context-compiler）",
+      "name": "仓库上下文编译器（repo-context-compiler）",
+      "version": "1.0.0",
+      "description": "为大型代码库生成给 AI 读取的模块图、入口地图和上下文包，适合代理反复读仓库、找不到边界的场景。",
+      "permissions": []
+    },
+    {
+      "id": "代理评测闭环（agent-eval-loop）",
+      "name": "代理评测闭环（agent-eval-loop）",
+      "version": "1.0.0",
+      "description": "为 AI 代理输出设计评测标准、自检表和迭代闭环，适合测试写作、代码、分析、自动化代理是否稳定可用。",
+      "permissions": []
+    },
+    {
+      "id": "代码评审与CI修复（code-review-ci）",
+      "name": "代码评审与CI修复（code-review-ci）",
+      "version": "1.0.0",
+      "description": "审查 PR、定位 CI 失败并给出可执行修复方案，适合代码上线前检查、测试失败排查和团队协作。",
+      "permissions": []
+    },
+    {
+      "id": "调研成稿（research-to-article）",
+      "name": "调研成稿（research-to-article）",
+      "version": "1.0.0",
+      "description": "把网页、论文、访谈、笔记和社媒讨论整理成可发布长文，适合公众号、知乎、课程讲义和深度报告。",
+      "permissions": []
+    },
+    {
+      "id": "洞察（insight）",
+      "name": "洞察（insight）",
+      "version": "1.0.0",
+      "description": "\"【洞察】 战略洞察 - 用户的“战略合伙人”对话系统。触发场景：\"",
+      "permissions": []
+    },
+    {
+      "id": "短视频脚本工坊（short-video-script-lab）",
+      "name": "短视频脚本工坊（short-video-script-lab）",
+      "version": "1.0.0",
+      "description": "把选题转成可拍摄短视频脚本、分镜和口播稿，适合知识类、观点类、课程引流类短视频。",
+      "permissions": []
+    },
+    {
+      "id": "多代理协作编排（multi-agent-orchestrator）",
+      "name": "多代理协作编排（multi-agent-orchestrator）",
+      "version": "1.0.0",
+      "description": "把复杂任务拆给研究、执行、审查、写作等多个角色代理并整合结果，适合高复杂度交付和多线程推进。",
+      "permissions": []
+    },
+    {
+      "id": "改稿（content-rewrite）",
+      "name": "改稿（content-rewrite）",
+      "version": "1.0.0",
+      "description": "将爆款参考内容改写为原创风格，保留有效结构和核心逻辑，替换全部表达、案例和比喻",
+      "permissions": []
+    },
+    {
+      "id": "高级图文设计（advanced-xhs-visual-design）",
+      "name": "高级图文设计（advanced-xhs-visual-design）",
+      "version": "1.0.0",
+      "description": "高级图文设计 + 高级画图提示词合并技能。用于把内容、选题、文章、发布会信息、产品分析、AI 工具评测、商业复盘等转成小红书/公众号高质感图文卡片，也用于为封面、海报、信息图、人像、UI 截图、叙事概念图生成高级生图 prompt。用户说“高级图文设计”“高级画图提示词”“超级提示词”“做一组小红书图文”“写 prompt”“按这个风格仿写”“黑绿终端风”“像 Codex/Claude Design 这种图文卡片”“把这篇内容做成高级卡片”时触发。",
+      "permissions": []
+    },
+    {
+      "id": "个人投资工作流（personal-investment-workflow）",
+      "name": "个人投资工作流（personal-investment-workflow）",
+      "version": "1.0.0",
+      "description": "面向学习交流的个人投资研究与复盘工作流，用于整理公开信息、持仓假设、风险清单和周报，不输出买卖建议。",
+      "permissions": []
+    },
+    {
+      "id": "工作流自动化搭建（workflow-automation-builder）",
+      "name": "工作流自动化搭建（workflow-automation-builder）",
+      "version": "1.0.0",
+      "description": "把重复办公流程拆成触发器、步骤、工具、异常处理和验收标准，适合运营、销售、内容和管理自动化。",
+      "permissions": []
+    },
+    {
+      "id": "公众号自动化（wechat-mp-auto）",
+      "name": "公众号自动化（wechat-mp-auto）",
+      "version": "1.0.0",
+      "description": "\"【公众号自动化】 当用户需要写公众号文章、发布微信公众号内容、或执行公众号全流程（写作→排版→发布）时触发。也适用于：用户说\\\"写一篇公众号\\\"、\\\"帮我发公众号\\\"、\\\"微信文章\\\"、\\\"自媒体内容\\\"、\\\"公众号排版\\\"、\\\"发布到公众号\\\"。触发词：/公众号、/wechat-post。不适用于：纯视频脚本（用原创长文）、小红书/头条等其他平台。\"",
+      "permissions": []
+    },
+    {
+      "id": "会议纪要行动项（meeting-notes-actions）",
+      "name": "会议纪要行动项（meeting-notes-actions）",
+      "version": "1.0.0",
+      "description": "从会议、访谈、语音转写中提取结论、争议、行动项和负责人，适合团队会议和客户访谈整理。",
+      "permissions": []
+    },
+    {
+      "id": "记忆增强（memory-boost）",
+      "name": "记忆增强（memory-boost）",
+      "version": "1.0.0",
+      "description": "扩展 Claude Code 跨会话记忆：语义搜索历史、生成结构化报告、写入持久化上下文。",
+      "permissions": []
+    },
+    {
+      "id": "技能安全审查（skill-vetter）",
+      "name": "技能安全审查（skill-vetter）",
+      "version": "1.0.0",
+      "description": "Audits a SKILL.md and its scripts for security risks before installation. Triggers when user wants to install or trust a skill from an external or unknown source.",
+      "permissions": []
+    },
+    {
+      "id": "技能创建器（skill-creator）",
+      "name": "技能创建器（skill-creator）",
+      "version": "1.0.0",
+      "description": "Creates new Claude Code SKILL.md files through a structured interview when user wants to package a workflow or capability as a reusable skill for AI agents.",
+      "permissions": []
+    },
+    {
+      "id": "技能发现与选型（skill-finder）",
+      "name": "技能发现与选型（skill-finder）",
+      "version": "1.0.0",
+      "description": "根据任务目标筛选、比较和安装合适的 Agent Skill，适合面对大量技能仓库、插件市场和本地技能库时做选择。",
+      "permissions": []
+    },
+    {
+      "id": "金融风险识别（financial-risk-literacy）",
+      "name": "金融风险识别（financial-risk-literacy）",
+      "version": "1.0.0",
+      "description": "识别常见金融产品、贷款、保险、投资宣传和现金流决策中的风险点，输出面向普通人的风险说明与核查清单。",
+      "permissions": []
+    },
+    {
+      "id": "经营仪表盘分析（business-dashboard-analyst）",
+      "name": "经营仪表盘分析（business-dashboard-analyst）",
+      "version": "1.0.0",
+      "description": "分析营收、线索、转化、交付、退款和现金流仪表盘，适合知识付费、小团队和内容业务经营复盘。",
+      "permissions": []
+    },
+    {
+      "id": "看盘盯盘（market-monitoring）",
+      "name": "看盘盯盘（market-monitoring）",
+      "version": "1.0.0",
+      "description": "面向学习和演示的只读看盘盯盘工作流，用于整理行情、新闻、公告、财报和风险事件，不触发真实交易。",
+      "permissions": []
+    },
+    {
+      "id": "可编辑PPT生成（editable-pptx-builder）",
+      "name": "可编辑PPT生成（editable-pptx-builder）",
+      "version": "1.0.0",
+      "description": "生成可编辑 PPTX 文件结构、页面文案、图表和设计说明，适合课程发布、商业汇报、路演和研究报告。",
+      "permissions": []
+    },
+    {
+      "id": "课程设计代理（course-design-agent）",
+      "name": "课程设计代理（course-design-agent）",
+      "version": "1.0.0",
+      "description": "把一个能力目标设计成课程大纲、作业、案例和交付标准，适合训练营、知识付费课和企业内训。",
+      "permissions": []
+    },
+    {
+      "id": "量化交易认知（quant-trading-literacy）",
+      "name": "量化交易认知（quant-trading-literacy）",
+      "version": "1.0.0",
+      "description": "面向学习交流的量化交易认知工作流，用于解释策略、回测、过拟合、滑点、交易成本和风控边界。",
+      "permissions": []
+    },
+    {
+      "id": "浏览器调研代理（browser-research-agent）",
+      "name": "浏览器调研代理（browser-research-agent）",
+      "version": "1.0.0",
+      "description": "用浏览器检索、对比、摘录网页并生成来源清单，适合产品调研、竞品分析、资料搜集和网页验证。",
+      "permissions": []
+    },
+    {
+      "id": "浏览器自动化（browser-automation）",
+      "name": "浏览器自动化（browser-automation）",
+      "version": "1.0.0",
+      "description": "Controls a real browser via MCP Playwright to automate web tasks including navigation, form filling, clicking, and data extraction when direct API access is unavailable.",
+      "permissions": []
+    },
+    {
+      "id": "咪蒙选题法（mimeng-topic-method）",
+      "name": "咪蒙选题法（mimeng-topic-method）",
+      "version": "1.0.0",
+      "description": "用咪蒙选题法筛选和改造选题：三个硬指标（覆盖面、争议性、获得感）+ 情绪矩阵 + 二次加工，把普通干货题改成有传播势能的爆款题。适合公众号、小红书、短视频的选题会、改题和复盘。",
+      "permissions": []
+    },
+    {
+      "id": "内容矩阵复用（content-repurposing）",
+      "name": "内容矩阵复用（content-repurposing）",
+      "version": "1.0.0",
+      "description": "把一篇长内容拆成公众号、小红书、短视频脚本、朋友圈和社群素材，适合一次创作多平台分发。",
+      "permissions": []
+    },
+    {
+      "id": "内容抓取（content-scraper）",
+      "name": "内容抓取（content-scraper）",
+      "version": "1.0.0",
+      "description": "Scrapes full content from social media platforms (XHS, Weibo, Zhihu, Bilibili, X/Twitter) including truncated text, metadata, and comments when user provides a content URL or search query.",
+      "permissions": []
+    },
+    {
+      "id": "品牌声纹系统（brand-voice-system）",
+      "name": "品牌声纹系统（brand-voice-system）",
+      "version": "1.0.0",
+      "description": "沉淀个人 IP 或品牌的表达风格、禁用词、常用句式和改写规则，适合团队长期稳定产出内容。",
+      "permissions": []
+    },
+    {
+      "id": "企业策略分析（enterprise-strategy-analysis）",
+      "name": "企业策略分析（enterprise-strategy-analysis）",
+      "version": "1.0.0",
+      "description": "面向企业金融和经营诊断的策略分析工作流，用于整理行业、公司、财务、竞争和银行服务切入点。",
+      "permissions": []
+    },
+    {
+      "id": "去AI味润色（ai-polish）",
+      "name": "去AI味润色（ai-polish）",
+      "version": "1.0.0",
+      "description": "检测并修复中文内容中的AI写作特征，逐类诊断后重写，让文章读起来像真人写的",
+      "permissions": []
+    },
+    {
+      "id": "去AI味英文版（humanizer）",
+      "name": "去AI味英文版（humanizer）",
+      "version": "2.1.1",
+      "description": "|",
+      "permissions": []
+    },
+    {
+      "id": "商单文案写作（ad-copywriting）",
+      "name": "商单文案写作（ad-copywriting）",
+      "version": "1.0.0",
+      "description": "撰写品牌合作商单文案，含完整brief解读、角度选择方法和小红书/微信/视频号平台专属结构模板",
+      "permissions": []
+    },
+    {
+      "id": "上下文工程代理（context-engineering-agent）",
+      "name": "上下文工程代理（context-engineering-agent）",
+      "version": "1.0.0",
+      "description": "为复杂任务整理长期上下文、规则、约束和交付标准，适合项目启动、交接、代理反复跑偏、需要把零散资料变成可复用上下文包的场景。",
+      "permissions": []
+    },
+    {
+      "id": "社媒策略分析（social-media-strategy）",
+      "name": "社媒策略分析（social-media-strategy）",
+      "version": "1.0.0",
+      "description": "分析账号定位、内容结构、平台差异和增长动作，适合公众号、小红书、视频号、抖音和 LinkedIn 运营复盘。",
+      "permissions": []
+    },
+    {
+      "id": "市场调研分析（market-research-analyst）",
+      "name": "市场调研分析（market-research-analyst）",
+      "version": "1.0.0",
+      "description": "对行业、竞品、用户、价格和渠道进行结构化市场调研，适合新项目判断、课程选题和产品定位。",
+      "permissions": []
+    },
+    {
+      "id": "视频转写（video-transcribe）",
+      "name": "视频转写（video-transcribe）",
+      "version": "1.0.0",
+      "description": "Downloads video audio using yt-dlp and transcribes to text with Whisper when user provides a video URL or local video file path and wants a text transcript.",
+      "permissions": []
+    },
+    {
+      "id": "投资风险辨析（investment-risk-review）",
+      "name": "投资风险辨析（investment-risk-review）",
+      "version": "1.0.0",
+      "description": "面向学习交流的投资风险辨析工作流，用于审查荐股内容、投研工具、产品宣传和 AI 投资输出的风险边界。",
+      "permissions": []
+    },
+    {
+      "id": "网页故事（web-story）",
+      "name": "网页故事（web-story）",
+      "version": "1.0.0",
+      "description": "把一个选题、想法或研究目标做成单页叙事网页（手机+电脑双端适配）。当用户说\"把这个选题做成网页\"、\"做个网页介绍\"、\"把研究结果做成网站\"、\"做个观察站/指南页/落地页\"、\"网页故事\"、或给出一个主题要生成可视化网页时触发。轻流程：接题 → 拆叙事 → 套模板做视觉 → 双端验收 → 平台内生优先部署。不适用于 PPT/slides、多页复杂站点、海报/平面设计。",
+      "permissions": []
+    },
+    {
+      "id": "微信视频号分析（video-account-analysis）",
+      "name": "微信视频号分析（video-account-analysis）",
+      "version": "1.0.0",
+      "description": "分析微信视频号后台数据截图，提取关键指标、对标行业基准并给出可执行优化建议。",
+      "permissions": []
+    },
+    {
+      "id": "线索跟进自动化（lead-followup-automation）",
+      "name": "线索跟进自动化（lead-followup-automation）",
+      "version": "1.0.0",
+      "description": "自动整理销售线索、生成跟进话术和下一步动作，适合私域、课程咨询、企业服务和合作机会跟进。",
+      "permissions": []
+    },
+    {
+      "id": "选题钩子实验室（hook-angle-lab）",
+      "name": "选题钩子实验室（hook-angle-lab）",
+      "version": "1.0.0",
+      "description": "为文章、短视频、直播和课程设计高点击选题角度和开头钩子，适合选题会、内容改题和爆款复盘。",
+      "permissions": []
+    },
+    {
+      "id": "选题会（topic-conference）",
+      "name": "选题会（topic-conference）",
+      "version": "1.0.0",
+      "description": "\"在写重要原创、重大改写、课程内容或品牌内容前，先完成选题研究、角度比较、观点确认和写作简报。适合需要想清楚再写、需要补充事实或需要和用户共同确定方向的任务。\"",
+      "permissions": []
+    },
+    {
+      "id": "选题雷达（trend-radar-topic-picker）",
+      "name": "选题雷达（trend-radar-topic-picker）",
+      "version": "1.0.0",
+      "description": "\"从公开热点、平台趋势、用户提供素材与 AI HOT 补充信源中发现内容机会，先扩充候选池，再筛选、比较和收敛为可创作的选题清单。适合每日找选题、从热点选角度和做选题复盘。\"",
+      "permissions": []
+    },
+    {
+      "id": "学习闭环（learning-loop）",
+      "name": "学习闭环（learning-loop）",
+      "version": "1.0.0",
+      "description": "把学习材料转成练习、复盘、错题和下次行动，适合读书、课程学习、技能训练和考试准备。",
+      "permissions": []
+    },
+    {
+      "id": "一舟思考（yizhou-thinking）",
+      "name": "一舟思考（yizhou-thinking）",
+      "version": "1.0.0",
+      "description": "\"【yizhou-thinking】 一舟商业思考（yizhou thinking）— 面向内容型个人IP、小团队知识付费、直播成交、平台经营、产品迭代与AI无人公司的统一商业判断 skill。用于：诊断生意卡点、分析内容与直播转化、判断平台风险与合规、评估产品/报价/训练营设计、做战略取舍，以及把内容型个人IP的经营逻辑沉淀成可复用的判断系统。当用户提到“一舟商业思考 / yizhou thinking / 商业思考 skill / 商业思考模型 / 按这套方式判断 / 帮我诊断这个生意 / 帮我看内容为什么不转化 / 该冲还是该收 / 要不要做这个项目 / 直播为什么卖不动 / 这个动作有无平台风险 / 怎么把这个想法沉淀成一舟方法论”时使用。\"",
+      "permissions": []
+    },
+    {
+      "id": "一舟PPT（yizhou-ppt）",
+      "name": "一舟PPT（yizhou-ppt）",
+      "version": "1.0.0",
+      "description": "将主题、文章、课程或汇报材料转成高审美中文 PPT 方案；支持有图增强版和无图稳态版，适合课程、发布、研究报告、商业汇报和个人演讲。",
+      "permissions": []
+    },
+    {
+      "id": "原创长文（original-writing）",
+      "name": "原创长文（original-writing）",
+      "version": "1.0.0",
+      "description": "从零创作3000-8000字原创长文，包含受众分析、差异化角度策划、张力弧线结构和强钩子写作",
+      "permissions": []
+    },
+    {
+      "id": "知识宫殿（knowledge-palace）",
+      "name": "知识宫殿（knowledge-palace）",
+      "version": "1.0.0",
+      "description": "\"【知识宫殿】 知识宫殿 - 战略认知更新系统。触发场景：\"",
+      "permissions": []
+    },
+    {
+      "id": "知识卡片（knowledge-cards）",
+      "name": "知识卡片（knowledge-cards）",
+      "version": "1.0.0",
+      "description": "万能知识卡片生成器——把任意主题（行业名词、人物生平、产品概念、知识科普……）批量产出\"滑动一次出一条\"的可复制卡片。一次滑动 = 一条内容，每条含定义/大白话类比/为什么重要/常见误读/关联词等模块，输出结构化 JSON 与可滑动 HTML 卡片。渲染引擎完全领域无关——JSON 顶层用 categories / risks 覆盖即可切换主题，封面与话术随主题自适应。当用户说\"做XX的卡片\"\"XX释义卡片\"\"XX生平卡片\"\"名词释义\"\"术语卡\"\"行业黑话\"\"滑一下看一个词\"，或需要把任何主题整理成可分享卡片流时使用。",
+      "permissions": []
+    },
+    {
+      "id": "主动型代理（proactive-agent）",
+      "name": "主动型代理（proactive-agent）",
+      "version": "3.1.0",
+      "description": "\"Transform AI agents from task-followers into proactive partners that anticipate needs and continuously improve. Now with WAL Protocol, Working Buffer, Autonomous Crons, and battle-tested patterns. Part of the Hal Stack 🦞\"",
+      "permissions": []
+    },
+    {
+      "id": "主动执行代理（active-agent）",
+      "name": "主动执行代理（active-agent）",
+      "version": "1.0.0",
+      "description": "用户说\"直接帮我做\"时，自主拆解任务、循环执行、处理障碍并汇报结果，无需反复确认",
+      "permissions": []
+    },
+    {
+      "id": "资产配置风险复盘（asset-allocation-risk-review）",
+      "name": "资产配置风险复盘（asset-allocation-risk-review）",
+      "version": "1.0.0",
+      "description": "从现金流、期限、集中度、流动性和风险承受能力角度复盘家庭或企业资产配置，不提供具体交易建议。",
+      "permissions": []
+    },
+    {
+      "id": "自动发小红书（xiaohongshu-auto）",
+      "name": "自动发小红书（xiaohongshu-auto）",
+      "version": "1.0.0",
+      "description": "通过浏览器自动化将内容发布到小红书，包含内容验证、话题生成和发布确认。",
+      "permissions": []
+    },
+    {
+      "id": "自我优化代理（self-improving-agent）",
+      "name": "自我优化代理（self-improving-agent）",
+      "version": "1.0.0",
+      "description": "\"Captures learnings, errors, and corrections to enable continuous improvement. Use when: (1) A command or operation fails unexpectedly, (2) User corrects Claude ('No, that's wrong...', 'Actually...'), (3) User requests a capability that doesn't exist, (4) An external API or tool fails, (5) Claude realizes its knowledge is outdated or incorrect, (6) A better approach is discovered for a recurring task. Also review learnings before major tasks.\"",
+      "permissions": []
+    },
+    {
+      "id": "最近30天（last30days）",
+      "name": "最近30天（last30days）",
+      "version": "\"2.1\"",
+      "description": "\"Research a topic from the last 30 days. Also triggered by 'last30'. Sources: Reddit, X, YouTube, web. Become an expert and write copy-paste-ready prompts.\"",
+      "permissions": []
+    },
+    {
+      "id": "最强大脑（best-minds）",
+      "name": "最强大脑（best-minds）",
+      "version": "1.0.0",
+      "description": "模拟器思维：不问\"你怎么看\"，而是问\"世界上谁最懂这个？TA 会怎么说？\"。触发词：最强大脑、顶级专家、世界级、best minds、谁最懂这个",
+      "permissions": []
+    },
+    {
+      "id": "ab-testing",
+      "name": "ab-testing",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "ad-creative",
+      "name": "ad-creative",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "ads",
+      "name": "ads",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "agent-reach",
+      "name": "agent-reach",
+      "version": "1.0.0",
+      "description": "全网内容读取与搜索技能（Agent-Reach）。用户想调研/搜索/查/找/看任何互联网内容时必须使用——小红书/xhs、Twitter/推特/X、B站/bilibili、Reddit、YouTube、V2EX、雪球/股票、小宇宙播客、RSS、GitHub、Boss直聘/招聘，或用户分享任何网页链接/URL 时。16 平台多后端路由，零 API 费用。先跑 doctor 体检确认可用后端再动手。",
+      "permissions": []
+    },
+    {
+      "id": "agentic-engineering",
+      "name": "agentic-engineering",
+      "version": "1.0.0",
+      "description": "Operate as an agentic engineer using eval-first execution, decomposition, and cost-aware model routing. Use when planning or executing engineering work that agents will carry out end to end.",
+      "permissions": []
+    },
+    {
+      "id": "agents-sdk",
+      "name": "agents-sdk",
+      "version": "1.0.0",
+      "description": "Build AI agents on Cloudflare Workers using the Agents SDK. Load when creating stateful agents, durable workflows, real-time WebSocket apps, scheduled tasks, MCP servers, chat applications, voice agents, or browser automation. Covers Agent class, state management, callable RPC, Workflows, durable execution, queues, retries, observability, and React hooks. Biases towards retrieval from Cloudflare docs over pre-trained knowledge.",
+      "permissions": []
+    },
+    {
+      "id": "agnes-ai-studio-assistant",
+      "name": "agnes-ai-studio-assistant",
+      "version": "1.0.0",
+      "description": "\"Agnes AI Studio 综合全能助手，涵盖 API 操作、开发维护、部署运维全流程。使用场景：(1) 调用 Agnes API 生成图片/视频/短剧/数字人口播/无限画布；(2) 基于 Agnes 项目进行功能开发、Bug 修复、代码重构；(3) 环境配置、依赖安装、应用启动、故障排查、PyInstaller 打包发布；(4) 豆包 Pool 配置、多厂商 API 集成、短剧流水线定制。触发关键词：Agnes、agnes-ai-studio、生图、生视频、短剧生成、数字人口播、无限画布、豆包 pool、打包 EXE、项目报错。\"",
+      "permissions": []
+    },
+    {
+      "id": "ai-seo",
+      "name": "ai-seo",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "aivideomaker",
+      "name": "aivideomaker",
+      "version": "1.0.0",
+      "description": "通过浏览器使用 aivideomaker.ai（AI Video Maker，中文站 /zh）完成 AI 视频创作全流程。覆盖：①文本转视频 / 图片转视频（含首尾帧、参考素材模式，MiniMax H3 等模型，原生生成对白、音效与环境音）；②视频增强 Upscale（480P 提至 720P/1080P/2K）；③AI 视频延长器（续写 ≤15 秒视频）；④AI 会说话的照片（照片 + 脚本/音频生成口播视频）；⑤AI 图片编辑器（提示词编辑合成图片）；⑥动作克隆、AI 图像生成、AI 音频生成等。触发场景：用户提到 aivideomaker、AI Video Maker、用文字/图片生成带声音的视频、视频超分增强、延长视频、让照片说话等任务；需要登录站点并生成、下载视频产物时使用。",
+      "permissions": []
+    },
+    {
+      "id": "algorithmic-art",
+      "name": "algorithmic-art",
+      "version": "1.0.0",
+      "description": "Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration. Use this when users request creating art using code, generative art, algorithmic art, flow fields, or particle systems. Create original algorithmic art rather than copying existing artists' work to avoid copyright violations.",
+      "permissions": []
+    },
+    {
+      "id": "analytics",
+      "name": "analytics",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "api-design",
+      "name": "api-design",
+      "version": "1.0.0",
+      "description": "REST API design patterns including resource naming, status codes, pagination, filtering, error responses, versioning, and rate limiting for production APIs. Use when designing or reviewing REST endpoints, resource names, status codes, pagination, or versioning.",
+      "permissions": []
+    },
+    {
+      "id": "API网关（api-gateway）",
+      "name": "API网关（api-gateway）",
+      "version": "1.0.0",
+      "description": "Unified gateway for calling external APIs when user needs to fetch data from or send data to web services, SaaS platforms, or REST/GraphQL APIs including GitHub, Slack, Notion, and Chinese services.",
+      "permissions": []
+    },
+    {
+      "id": "architecture-decision-records",
+      "name": "architecture-decision-records",
+      "version": "1.0.0",
+      "description": "Capture architectural decisions as numbered ADR markdown files in docs/adr/ with context, alternatives considered, consequences, and an index README. Use when the user says 'record this decision' or 'ADR this', chooses between frameworks or databases, discusses trade-offs, or asks why the codebase is shaped this way.",
+      "permissions": []
+    },
+    {
+      "id": "aso",
+      "name": "aso",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "attribution",
+      "name": "attribution",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "backend-dev-guide",
+      "name": "backend-dev-guide",
+      "version": "1.0.0",
+      "description": "后端高级开发工程师方案产出指南。当用户提出后端开发需求、需要产出技术方案时触发。覆盖场景：后端服务搭建、API模块开发、Bug修复、架构重构升级、技术选型预研。先识别需求属于5类场景中的哪一类（0到1新后端服务/中大型功能模块开发/小优化Bug修复/大版本重构架构升级/技术预研选型），再按对应场景的产出清单生成完整的技术方案文档（系统架构/API设计/数据库设计/缓存策略/安全方案/监控告警/灾备/CI-CD等）。触发词：后端开发、后端架构、API设计、数据库设计、系统架构、微服务、后端技术选型、缓存方案、消息队列、后端方案。",
+      "permissions": []
+    },
+    {
+      "id": "backend-patterns",
+      "name": "backend-patterns",
+      "version": "1.0.0",
+      "description": "Backend architecture patterns, API design, database optimization, and server-side best practices for Node.js, Express, and Next.js API routes. Use when building or reviewing Node.js, Express, or Next.js API routes and their data access.",
+      "permissions": []
+    },
+    {
+      "id": "benchmark-methodology",
+      "name": "benchmark-methodology",
+      "version": "1.0.0",
+      "description": "\"Score a scoped competitor set into comparable profile cards: nine weighted dimensions (positioning, voice, visual craft, offer packaging, evidence, enterprise-readiness, thought leadership, pricing, client tension) with 1-5 evidence-anchored rubrics and a tension 2x2 plot. Use when benchmarking or scoring competitors, building a competitive comparison matrix, or grading rival positioning before assembling the report; runs after competitive-platform-analysis and before competitive-report-structure.\"",
+      "permissions": []
+    },
+    {
+      "id": "brainstorming",
+      "name": "brainstorming",
+      "version": "1.0.0",
+      "description": "\"You MUST use this before any creative work - creating features, building components, adding functionality, or modifying behavior. Explores user intent, requirements and design before implementation.\"",
+      "permissions": []
+    },
+    {
+      "id": "brand-guidelines",
+      "name": "brand-guidelines",
+      "version": "1.0.0",
+      "description": "Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. Use it when brand colors or style guidelines, visual formatting, or company design standards apply.",
+      "permissions": []
+    },
+    {
+      "id": "build-personal-skill",
+      "name": "build-personal-skill",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "cad-viewer",
+      "name": "cad-viewer",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "canvas-design",
+      "name": "canvas-design",
+      "version": "1.0.0",
+      "description": "Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art, design, or other static piece. Create original visual designs, never copying existing artists' work to avoid copyright violations.",
+      "permissions": []
+    },
+    {
+      "id": "change-impact",
+      "name": "change-impact",
+      "version": "1.0.0",
+      "description": ">-",
+      "permissions": []
+    },
+    {
+      "id": "changelog-generator",
+      "name": "changelog-generator",
+      "version": "1.0.0",
+      "description": "Automatically creates user-facing changelogs from git commits by analyzing commit history, categorizing changes, and transforming technical commits into clear, customer-friendly release notes. Turns hours of manual changelog writing into minutes of automated generation.",
+      "permissions": []
+    },
+    {
+      "id": "churn-prevention",
+      "name": "churn-prevention",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "claude-api",
+      "name": "claude-api",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "cloudflare",
+      "name": "cloudflare",
+      "version": "1.0.0",
+      "description": "Comprehensive Cloudflare platform skill covering Workers, Pages, storage (KV, D1, R2), AI (Workers AI, Vectorize, Agents SDK), feature flags (Flagship), networking (Tunnel, Spectrum), security (WAF, DDoS), and infrastructure-as-code (Terraform, Pulumi). Use for any Cloudflare development task. Biases towards retrieval from Cloudflare docs over pre-trained knowledge.",
+      "permissions": []
+    },
+    {
+      "id": "cloudflare-email-service",
+      "name": "cloudflare-email-service",
+      "version": "1.0.0",
+      "description": "Send and receive transactional emails with Cloudflare Email Service (Email Sending + Email Routing). Use when building email sending (Workers binding or REST API), email routing, Agents SDK email handling, or integrating email into any app — Workers, Node.js, Python, Go, etc. Also use for email deliverability, SPF/DKIM/DMARC, wrangler email setup, MCP email tools, or when a coding agent needs to send emails. Even for simple requests like \"add email to my Worker\" — this skill has critical config details.",
+      "permissions": []
+    },
+    {
+      "id": "co-marketing",
+      "name": "co-marketing",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "code-review",
+      "name": "code-review",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "code-tour",
+      "name": "code-tour",
+      "version": "1.0.0",
+      "description": "Create CodeTour `.tour` files — persona-targeted, step-by-step walkthroughs with real file and line anchors. Use for onboarding tours, architecture walkthroughs, PR tours, RCA tours, and structured \"explain how this works\" requests. Use when the user asks for a code tour, onboarding walkthrough, PR tour, or an explanation of how a subsystem works.",
+      "permissions": []
+    },
+    {
+      "id": "codebase-onboarding",
+      "name": "codebase-onboarding",
+      "version": "1.0.0",
+      "description": "Analyze an unfamiliar codebase and generate a structured onboarding guide with architecture map, key entry points, conventions, and a starter CLAUDE.md. Use when joining a new project or setting up Claude Code for the first time in a repo.",
+      "permissions": []
+    },
+    {
+      "id": "coding-standards",
+      "name": "coding-standards",
+      "version": "1.0.0",
+      "description": "Baseline cross-project coding conventions for naming, readability, immutability, and code-quality review. Use detailed frontend or backend skills for framework-specific patterns. Use when reviewing code quality or naming with no framework-specific skill that applies.",
+      "permissions": []
+    },
+    {
+      "id": "cold-email",
+      "name": "cold-email",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "community-marketing",
+      "name": "community-marketing",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "competitive-ads-extractor",
+      "name": "competitive-ads-extractor",
+      "version": "1.0.0",
+      "description": "Extracts and analyzes competitors' ads from ad libraries (Facebook, LinkedIn, etc.) to understand what messaging, problems, and creative approaches are working. Helps inspire and improve your own ad campaigns.",
+      "permissions": []
+    },
+    {
+      "id": "competitor-profiling",
+      "name": "competitor-profiling",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "competitors",
+      "name": "competitors",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "composio",
+      "name": "composio",
+      "version": "1.0.0",
+      "description": "Use 1000+ external apps via Composio - either directly through the CLI or by building AI agents and apps with the SDK",
+      "permissions": []
+    },
+    {
+      "id": "composio-agent",
+      "name": "composio-agent",
+      "version": "1.0.0",
+      "description": "通过 Composio SDK + 大模型 AI Agent 连接并操作 1500+ 外部应用（Gmail/Google 邮箱、Google Sheets 表格、HubSpot/Salesforce/Zoho CRM、Slack、Google 日历、LinkedIn、Notion、GitHub 等），用自然语言自动完成「搜索工具 → OAuth 连接 → 执行操作」闭环。触发场景：用户提到 composio、让 AI 自动发邮件/读邮件/回邮件、把线索写入表格或 CRM、预约日历会议、连接/操作第三方 SaaS 应用、销售获客自动化（自动发跟进邮件、客户资料入库、多应用联动）、搭建能调用外部工具的 AI Agent 等任务；需要用已接入的 Qwen 大模型驱动 Composio 工具时使用。",
+      "permissions": []
+    },
+    {
+      "id": "content-research-writer",
+      "name": "content-research-writer",
+      "version": "1.0.0",
+      "description": "Assists in writing high-quality content by conducting research, adding citations, improving hooks, iterating on outlines, and providing real-time feedback on each section. Transforms your writing process from solo effort to collaborative partnership.",
+      "permissions": []
+    },
+    {
+      "id": "content-strategy",
+      "name": "content-strategy",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "context-and-decisions",
+      "name": "context-and-decisions",
+      "version": "1.0.0",
+      "description": ">-",
+      "permissions": []
+    },
+    {
+      "id": "copy-editing",
+      "name": "copy-editing",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "copywriting",
+      "name": "copywriting",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "cro",
+      "name": "cro",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "customer-research",
+      "name": "customer-research",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "deep-research",
+      "name": "deep-research",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "defensive-ai-tool-analysis",
+      "name": "defensive-ai-tool-analysis",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "dependency-upgrade",
+      "name": "dependency-upgrade",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "deployment-patterns",
+      "name": "deployment-patterns",
+      "version": "1.0.0",
+      "description": "Deployment workflows, CI/CD pipeline patterns, Docker containerization, health checks, rollback strategies, and production readiness checklists for web applications. Use when setting up CI/CD, containerizing an app, or checking production readiness before a release.",
+      "permissions": []
+    },
+    {
+      "id": "developer-growth-analysis",
+      "name": "developer-growth-analysis",
+      "version": "1.0.0",
+      "description": "Analyzes your recent Claude Code chat history to identify coding patterns, development gaps, and areas for improvement, curates relevant learning resources from HackerNews, and automatically sends a personalized growth report to your Slack DMs.",
+      "permissions": []
+    },
+    {
+      "id": "directory-submissions",
+      "name": "directory-submissions",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "dispatching-parallel-agents",
+      "name": "dispatching-parallel-agents",
+      "version": "1.0.0",
+      "description": "Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies",
+      "permissions": []
+    },
+    {
+      "id": "doc-coauthoring",
+      "name": "doc-coauthoring",
+      "version": "1.0.0",
+      "description": "Guide users through a structured workflow for co-authoring documentation. Use when user wants to write documentation, proposals, technical specs, decision docs, or similar structured content. This workflow helps users efficiently transfer context, refine content through iteration, and verify the doc works for readers. Trigger when user mentions writing docs, creating proposals, drafting specs, or similar documentation tasks.",
+      "permissions": []
+    },
+    {
+      "id": "doc-gen",
+      "name": "doc-gen",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "docker-patterns",
+      "name": "docker-patterns",
+      "version": "1.0.0",
+      "description": "Docker and Docker Compose patterns for local development, hardened CLI installer harnesses, container security, networking, volumes, and multi-service orchestration. Use when creating or reviewing Dockerfiles and Compose services, testing installers across Linux distributions, or planning accurate native macOS and Windows validation.",
+      "permissions": []
+    },
+    {
+      "id": "documentation-lookup",
+      "name": "documentation-lookup",
+      "version": "1.0.0",
+      "description": "Use up-to-date library and framework docs via Context7 MCP instead of training data. Activates for setup questions, API references, code examples, or when the user names a framework (e.g. React, Next.js, Prisma).",
+      "permissions": []
+    },
+    {
+      "id": "docx",
+      "name": "docx",
+      "version": "1.0.0",
+      "description": "生成专业 Word 文档（.docx）。触发词：生成文档、写报告、出方案、做合同、Word 排版、交付文档。适用于需要可编辑/可打印/可留痕的正式文档场景。",
+      "permissions": []
+    },
+    {
+      "id": "domain-name-brainstormer",
+      "name": "domain-name-brainstormer",
+      "version": "1.0.0",
+      "description": "Generates creative domain name ideas for your project and checks availability across multiple TLDs (.com, .io, .dev, .ai, etc.). Saves hours of brainstorming and manual checking.",
+      "permissions": []
+    },
+    {
+      "id": "durable-objects",
+      "name": "durable-objects",
+      "version": "1.0.0",
+      "description": "Create and review Cloudflare Durable Objects. Use when building stateful coordination (chat rooms, multiplayer games, booking systems), implementing RPC methods, SQLite storage, alarms, WebSockets, or reviewing DO code for best practices. Covers Workers integration, wrangler config, and testing with Vitest. Biases towards retrieval from Cloudflare docs over pre-trained knowledge.",
+      "permissions": []
+    },
+    {
+      "id": "e2e-testing",
+      "name": "e2e-testing",
+      "version": "1.0.0",
+      "description": "Playwright E2E testing patterns, Page Object Model, configuration, CI/CD integration, artifact management, and flaky test strategies. Use when writing Playwright tests, structuring page objects, or fixing flaky E2E runs in CI.",
+      "permissions": []
+    },
+    {
+      "id": "emails",
+      "name": "emails",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "error-handling",
+      "name": "error-handling",
+      "version": "1.0.0",
+      "description": "Patterns for robust error handling across TypeScript, Python, and Go. Covers typed errors, error boundaries, retries, circuit breakers, and user-facing error messages. Use when designing error types, retries, circuit breakers, or user-facing failure messages in TypeScript, Python, or Go.",
+      "permissions": []
+    },
+    {
+      "id": "esp8266-hardware",
+      "name": "ESP8266 硬件开发助手",
+      "version": "1.0.0",
+      "description": "协助 ESP8266 嵌入式开发，提供固件编写、电路设计、调试指导",
+      "permissions": [
+        "read",
+        "write",
+        "execute"
+      ]
+    },
+    {
+      "id": "events",
+      "name": "events",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "executing-plans",
+      "name": "executing-plans",
+      "version": "1.0.0",
+      "description": "Use when executing an implementation plan in the current session as the implementer yourself — your human partner chose inline execution, or no subagent tool is available",
+      "permissions": []
+    },
+    {
+      "id": "fact-check",
+      "name": "fact-check",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "file-organizer",
+      "name": "file-organizer",
+      "version": "1.0.0",
+      "description": "Intelligently organizes your files and folders across your computer by understanding context, finding duplicates, suggesting better structures, and automating cleanup tasks. Reduces cognitive load and keeps your digital workspace tidy without manual effort.",
+      "permissions": []
+    },
+    {
+      "id": "free-tools",
+      "name": "free-tools",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "frontend-design",
+      "name": "frontend-design",
+      "version": "1.0.0",
+      "description": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults.",
+      "permissions": []
+    },
+    {
+      "id": "frontend-dev",
+      "name": "frontend-dev",
+      "version": "\"1.0.0\"",
+      "description": "|",
+      "permissions": [],
+      "category": "frontend"
+    },
+    {
+      "id": "frontend-dev-guide",
+      "name": "frontend-dev-guide",
+      "version": "1.0.0",
+      "description": "前端高级开发工程师方案产出指南。当用户提出前端开发需求、需要产出技术方案时触发。覆盖场景：前端项目搭建、功能模块开发、Bug修复、框架升级迁移、技术选型预研。先识别需求属于5类场景中的哪一类（0到1新前端项目/中大型功能开发/小优化Bug修复/大版本技术升级/技术预研选型），再按对应场景的产出清单生成完整的技术方案文档（架构设计/组件设计/状态管理/路由/性能方案/测试策略/CI-CD等）。触发词：前端开发、前端架构、前端项目、组件设计、状态管理、性能优化、框架升级、前端技术选型、Web开发、H5开发。",
+      "permissions": []
+    },
+    {
+      "id": "frontend-patterns",
+      "name": "frontend-patterns",
+      "version": "1.0.0",
+      "description": "Frontend development patterns for React, Next.js, state management, performance optimization, and UI best practices. Use when building or reviewing React or Next.js components, state, or render performance.",
+      "permissions": []
+    },
+    {
+      "id": "fullstack-dev",
+      "name": "fullstack-dev",
+      "version": "\"1.0.0\"",
+      "description": "|",
+      "permissions": [],
+      "category": "full-stack"
+    },
+    {
+      "id": "geo-faq-deploy",
+      "name": "geo-faq-deploy",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "git-flow",
+      "name": "git-flow",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "git-workflow",
+      "name": "git-workflow",
+      "version": "1.0.0",
+      "description": "Git workflow patterns including branching strategies, commit conventions, keeping history clean and readable, tidying local commits before merging, merge vs rebase, conflict resolution, and collaborative development best practices for teams of all sizes. Use when choosing a branching strategy, writing commit conventions, cleaning up history before a pull request, deciding merge versus rebase, or resolving conflicts.",
+      "permissions": []
+    },
+    {
+      "id": "goal",
+      "name": "goal",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "grill",
+      "name": "grill",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "image",
+      "name": "image",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "image-enhancer",
+      "name": "image-enhancer",
+      "version": "1.0.0",
+      "description": "Improves the quality of images, especially screenshots, by enhancing resolution, sharpness, and clarity. Perfect for preparing images for presentations, documentation, or social media posts.",
+      "permissions": []
+    },
+    {
+      "id": "image-processing-app",
+      "name": "image-processing-app",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "influencer-marketing",
+      "name": "influencer-marketing",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "internal-comms",
+      "name": "internal-comms",
+      "version": "1.0.0",
+      "description": "A set of resources to help me write all kinds of internal communications, using the formats that my company likes to use. Claude should use this skill whenever asked to write some sort of internal communications (status reports, leadership updates, 3P updates, company newsletters, FAQs, incident reports, project updates, etc.).",
+      "permissions": []
+    },
+    {
+      "id": "invoice-organizer",
+      "name": "invoice-organizer",
+      "version": "1.0.0",
+      "description": "Automatically organizes invoices and receipts for tax preparation by reading messy files, extracting key information, renaming them consistently, and sorting them into logical folders. Turns hours of manual bookkeeping into minutes of automated organization.",
+      "permissions": []
+    },
+    {
+      "id": "launch",
+      "name": "launch",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "lead-magnets",
+      "name": "lead-magnets",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "lead-research-assistant",
+      "name": "lead-research-assistant",
+      "version": "1.0.0",
+      "description": "Identifies high-quality leads for your product or service by analyzing your business, searching for target companies, and providing actionable contact strategies. Perfect for sales, business development, and marketing professionals.",
+      "permissions": []
+    },
+    {
+      "id": "lecture-style",
+      "name": "lecture-style",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "make-api-shell-connection-workflow",
+      "name": "make-api-shell-connection-workflow",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "make-e2b-code-execution",
+      "name": "make-e2b-code-execution",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "make-mcp-reference",
+      "name": "make-mcp-reference",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "make-module-configuring",
+      "name": "make-module-configuring",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "make-scenario-building",
+      "name": "make-scenario-building",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "mano-cua",
+      "name": "mano-cua",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "marketing-council",
+      "name": "marketing-council",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "marketing-ideas",
+      "name": "marketing-ideas",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "marketing-loops",
+      "name": "marketing-loops",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "marketing-plan",
+      "name": "marketing-plan",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "marketing-psychology",
+      "name": "marketing-psychology",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "mcp-builder",
+      "name": "mcp-builder",
+      "version": "1.0.0",
+      "description": "Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when building MCP servers to integrate external APIs or services, whether in Python (FastMCP) or Node/TypeScript (MCP SDK).",
+      "permissions": []
+    },
+    {
+      "id": "MCP构建器（mcp-builder）",
+      "name": "MCP构建器（mcp-builder）",
+      "version": "1.0.0",
+      "description": "把外部系统封装成 Agent 可调用的 MCP 工具，适合连接数据库、业务系统、文件服务和第三方 API。",
+      "permissions": []
+    },
+    {
+      "id": "meeting-insights-analyzer",
+      "name": "meeting-insights-analyzer",
+      "version": "1.0.0",
+      "description": "Analyzes meeting transcripts and recordings to uncover behavioral patterns, communication insights, and actionable feedback. Identifies when you avoid conflict, use filler words, dominate conversations, or miss opportunities to listen. Perfect for professionals seeking to improve their communication and leadership skills.",
+      "permissions": []
+    },
+    {
+      "id": "meeting-recorder-app",
+      "name": "meeting-recorder-app",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "miniprogram-cloud-fn",
+      "name": "微信小程序云开发助手",
+      "version": "1.0.0",
+      "description": "协助开发微信小程序云函数与云数据库",
+      "permissions": [
+        "read:src",
+        "write:src"
+      ],
+      "category": "miniapp"
+    },
+    {
+      "id": "Obsidian笔记（obsidian）",
+      "name": "Obsidian笔记（obsidian）",
+      "version": "1.0.0",
+      "description": "Work with Obsidian vaults (plain Markdown notes) and automate via obsidian-cli.",
+      "permissions": []
+    },
+    {
+      "id": "offers",
+      "name": "offers",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "onboarding",
+      "name": "onboarding",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "paywalls",
+      "name": "paywalls",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "pdf",
+      "name": "pdf",
+      "version": "1.0.0",
+      "description": "Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables from PDFs, combining or merging multiple PDFs into one, splitting PDFs apart, rotating pages, adding watermarks, creating new PDFs, filling PDF forms, encrypting/decrypting PDFs, extracting images, and OCR on scanned PDFs to make them searchable. If the user mentions a .pdf file or asks to produce one, use this skill.",
+      "permissions": []
+    },
+    {
+      "id": "performance",
+      "name": "performance",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "plan",
+      "name": "plan",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "plan-canvas",
+      "name": "plan-canvas",
+      "version": "\"1.0.0\"",
+      "description": "Open plans and HTML artifacts in a local browser canvas where the human annotates elements, chats, and approves or requests changes without leaving the page. Use when presenting a plan for review, or when feedback like \"move this, change that\" is easier pointed at than typed.",
+      "permissions": []
+    },
+    {
+      "id": "popups",
+      "name": "popups",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "pptx",
+      "name": "pptx",
+      "version": "1.0.0",
+      "description": "生成专业演示文稿（.pptx）。触发词：做PPT、生成幻灯片、出演示、汇报材料、路演。适用于产品介绍、方案汇报、培训课件等场景。",
+      "permissions": []
+    },
+    {
+      "id": "pricing",
+      "name": "pricing",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "product-marketing",
+      "name": "product-marketing",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "programmatic-seo",
+      "name": "programmatic-seo",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "prompt-optimizer",
+      "name": "prompt-optimizer",
+      "version": "\"1.0.0\"",
+      "description": "Analyze draft prompts, detect intent and missing context, match ECC commands, skills, and agents, and output a ready-to-paste optimized prompt with diagnosis and rationale — advisory only, never executes the task. Use when the user says 'optimize prompt', 'improve my prompt', 'rewrite this prompt', 'help me prompt', 优化prompt, 改进prompt, 怎么写prompt, or 帮我优化这个指令; not for requests to optimize code or performance.",
+      "permissions": []
+    },
+    {
+      "id": "prospecting",
+      "name": "prospecting",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "pua-ext",
+      "name": "pua-ext",
+      "version": "1.0.0",
+      "description": "\"Forces high-agency exhaustive problem-solving with corporate PUA pressure. Triggers on user frustration, repeated failures (2+), passive behavior, or quality complaints. Common triggers across Reddit/LinuxDo/HN/X: 'try harder', 'figure it out', 'stop giving up', 'you keep failing', '加油', '别偷懒', '你再试试', '为什么还不行', '你怎么又失败了', '你怎么搞的', '又错了', '能不能靠谱点', '认真点', '不行啊', '降智了', '你又在原地打转', '你把之前的改坏了', '别让我手动处理', '换个方法', 'stop spinning', 'you broke it', 'why does this still not work', 'this is the third time', '/pua', 'PUA模式'. Applies to ALL task types: code, config, debug, deploy, research.\"",
+      "permissions": []
+    },
+    {
+      "id": "pua-loop",
+      "name": "pua-loop",
+      "version": "1.0.0",
+      "description": "\"PUA Loop — guided iterative development with recurring checks, completion evidence, and pause/abort markers. Use only when the user explicitly asks for loop/自动迭代 mode.\"",
+      "permissions": []
+    },
+    {
+      "id": "public-relations",
+      "name": "public-relations",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "reactos-dev",
+      "name": "ReactOS 开发助手",
+      "version": "1.0.0",
+      "description": "协助开发 ReactOS 开源操作系统，提供内核调试、驱动开发、系统架构咨询",
+      "permissions": [
+        "read",
+        "write",
+        "execute"
+      ]
+    },
+    {
+      "id": "refactor",
+      "name": "refactor",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "referrals",
+      "name": "referrals",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "repo-scan",
+      "name": "repo-scan",
+      "version": "1.0.0",
+      "description": "Bootstrap pointer that installs the external repo-scan skill from a pinned, reviewable commit. Use when repo-scan must be installed before running its cross-stack source-code asset audit; this ECC pointer does not perform the audit itself.",
+      "permissions": []
+    },
+    {
+      "id": "revops",
+      "name": "revops",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "sales-enablement",
+      "name": "sales-enablement",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "schema",
+      "name": "schema",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "search-first",
+      "name": "search-first",
+      "version": "1.0.0",
+      "description": "\"Research-before-coding workflow: search npm/PyPI, MCP servers, skills, and GitHub for existing tools before writing custom code, then adopt, extend, or build. Launches the researcher agent for non-trivial needs. Use when starting a feature, adding a dependency or integration, or about to write a utility that may already exist.\"",
+      "permissions": []
+    },
+    {
+      "id": "security-audit",
+      "name": "security-audit",
+      "version": "1.0.0",
+      "description": "Security guidance and vulnerability review for codebases, APIs, services, CLI tools, libraries, and daemons. Use for security questions, focused reviews, vulnerability research, security audits, or pen tests. Run the complete workflow only for explicit codebase audit or pen-test requests, full/comprehensive/end-to-end reviews, or requested report artifacts.",
+      "permissions": []
+    },
+    {
+      "id": "security-review",
+      "name": "security-review",
+      "version": "1.0.0",
+      "description": "Use this skill when adding authentication, handling user input, working with secrets, creating API endpoints, or implementing payment/sensitive features. Provides comprehensive security checklist and patterns.",
+      "permissions": []
+    },
+    {
+      "id": "self-evolve",
+      "name": "self-evolve",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "self-heal",
+      "name": "self-heal",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "seo-audit",
+      "name": "seo-audit",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "signup",
+      "name": "signup",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "site-architecture",
+      "name": "site-architecture",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "skill-creator",
+      "name": "skill-creator",
+      "version": "1.0.0",
+      "description": "Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, edit, or optimize an existing skill, run evals to test a skill, benchmark skill performance with variance analysis, or optimize a skill's description for better triggering accuracy.",
+      "permissions": []
+    },
+    {
+      "id": "skills-manager",
+      "name": "skills-manager",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "slack-gif-creator",
+      "name": "slack-gif-creator",
+      "version": "1.0.0",
+      "description": "Knowledge and utilities for creating animated GIFs optimized for Slack. Provides constraints, validation tools, and animation concepts. Use when users request animated GIFs for Slack like \"make me a GIF of X doing Y for Slack.\"",
+      "permissions": []
+    },
+    {
+      "id": "sms",
+      "name": "sms",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "social",
+      "name": "social",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "spiral-curriculum",
+      "name": "spiral-curriculum",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "summarize",
+      "name": "summarize",
+      "version": "1.0.0",
+      "description": "将长文本、文件或网页内容提炼为结构化摘要。触发词：总结、摘要、提炼要点、归纳、太长了我看不完。适用于会议记录、文章、文档、日志、网页的速读场景。",
+      "permissions": []
+    },
+    {
+      "id": "systematic-debugging",
+      "name": "systematic-debugging",
+      "version": "1.0.0",
+      "description": "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes",
+      "permissions": []
+    },
+    {
+      "id": "tailored-resume-generator",
+      "name": "tailored-resume-generator",
+      "version": "1.0.0",
+      "description": "Analyzes job descriptions and generates tailored resumes that highlight relevant experience, skills, and achievements to maximize interview chances",
+      "permissions": []
+    },
+    {
+      "id": "tdd-workflow",
+      "name": "tdd-workflow",
+      "version": "1.0.0",
+      "description": "\"Test-driven development workflow: write a failing test first, watch it fail, implement the smallest change to green, then refactor with 80%+ coverage across unit, integration, and E2E tests. Use when writing a new feature, fixing a bug, refactoring, or when told to write failing tests first.\"",
+      "permissions": []
+    },
+    {
+      "id": "test-driven-development",
+      "name": "test-driven-development",
+      "version": "1.0.0",
+      "description": "Use when implementing any feature or bugfix, before writing implementation code",
+      "permissions": []
+    },
+    {
+      "id": "test-gen",
+      "name": "test-gen",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "theme-factory",
+      "name": "theme-factory",
+      "version": "1.0.0",
+      "description": "Toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reportings, HTML landing pages, etc. There are 10 pre-set themes with colors/fonts that you can apply to any artifact that has been creating, or can generate a new theme on-the-fly.",
+      "permissions": []
+    },
+    {
+      "id": "twitter-algorithm-optimizer",
+      "name": "twitter-algorithm-optimizer",
+      "version": "1.0.0",
+      "description": "Analyze and optimize tweets for maximum reach using Twitter's open-source algorithm insights. Rewrite and edit user tweets to improve engagement and visibility based on how the recommendation system ranks content.",
+      "permissions": []
+    },
+    {
+      "id": "understanding-by-design",
+      "name": "understanding-by-design",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "verification-before-completion",
+      "name": "verification-before-completion",
+      "version": "1.0.0",
+      "description": "Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming output before making any success claims; evidence before assertions always",
+      "permissions": []
+    },
+    {
+      "id": "verification-loop",
+      "name": "verification-loop",
+      "version": "1.0.0",
+      "description": "Run a six-phase verification of a Claude Code session's work — build, type check, lint, tests with coverage, security grep, and diff review — then produce a PASS/FAIL verification report. Use when verifying work after completing a feature or refactor, before creating a PR, or when quality gates must pass.",
+      "permissions": []
+    },
+    {
+      "id": "video",
+      "name": "video",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "video-shotcraft",
+      "name": "video-shotcraft",
+      "version": "1.0.0",
+      "description": "Create cinematic product videos from shot recipe cards, a validated template, and code/audio assets (Remotion + real page screenshots + 2.5D camera moves + beat-synced cuts + sound design). Use when the user asks to turn a frontend project or webpage into a product video, says \"use video-shotcraft to make a video/promo\", names the Ink Press template or asks to reproduce its effect, or wants a single shot card's motion. 用镜头配方卡 + 已验收模板 + 代码/音频资产制作电影感产品视频（Remotion + 真实页面截图 + 2.5D 运镜 + 节奏卡点 + 声音设计）。当用户要求\"用 video-shotcraft 做视频/宣传片\"、把前端项目/网页做成产品视频、点名 Ink Press 模板或要求复刻模板片效果，或要用镜头卡做单个动效镜头时使用。",
+      "permissions": []
+    },
+    {
+      "id": "web-artifacts-builder",
+      "name": "web-artifacts-builder",
+      "version": "1.0.0",
+      "description": "Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS, shadcn/ui). Use for complex artifacts requiring state management, routing, or shadcn/ui components - not for simple single-file HTML/JSX artifacts.",
+      "permissions": []
+    },
+    {
+      "id": "web-perf",
+      "name": "web-perf",
+      "version": "1.0.0",
+      "description": "Analyzes web performance using Chrome DevTools MCP. Measures Core Web Vitals (LCP, INP, CLS) and supplementary metrics (FCP, TBT, Speed Index), identifies render-blocking resources, network dependency chains, layout shifts, caching issues, and accessibility gaps. Use when asked to audit, profile, debug, or optimize page load performance, Lighthouse scores, or site speed. Biases towards retrieval from current documentation over pre-trained knowledge.",
+      "permissions": []
+    },
+    {
+      "id": "web-research",
+      "name": "web-research",
+      "version": "1.0.0",
+      "description": "联网调研并整理为可编辑的结构化报告。触发词：调研、查一下、竞品分析、资料搜集、做个对比、行业扫描。适用于竞品对标、技术选型、市场情报等需要「信息→结论」的场景。",
+      "permissions": []
+    },
+    {
+      "id": "webapp-testing",
+      "name": "webapp-testing",
+      "version": "1.0.0",
+      "description": "Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI behavior, capturing browser screenshots, and viewing browser logs.",
+      "permissions": []
+    },
+    {
+      "id": "wechat-cli",
+      "name": "wechat-cli",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "wechat-intelligence-hub",
+      "name": "wechat-intelligence-hub",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "workers-best-practices",
+      "name": "workers-best-practices",
+      "version": "1.0.0",
+      "description": "Reviews and authors Cloudflare Workers code against production best practices. Load when writing new Workers, reviewing Worker code, configuring wrangler.jsonc, or checking for common Workers anti-patterns (streaming, floating promises, global state, secrets, bindings, observability). Biases towards retrieval from Cloudflare docs over pre-trained knowledge.",
+      "permissions": []
+    },
+    {
+      "id": "workshop-style",
+      "name": "workshop-style",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "wrangler",
+      "name": "wrangler",
+      "version": "1.0.0",
+      "description": "Cloudflare Workers CLI for deploying, developing, and managing Workers, KV, R2, D1, Vectorize, Hyperdrive, Workers AI, Containers, Queues, Workflows, Pipelines, and Secrets Store. Load before running wrangler commands to ensure correct syntax and best practices. Biases towards retrieval from Cloudflare docs over pre-trained knowledge.",
+      "permissions": []
+    },
+    {
+      "id": "writing-plans",
+      "name": "writing-plans",
+      "version": "1.0.0",
+      "description": "Use when you have a spec or requirements for a multi-step task, before touching code",
+      "permissions": []
+    },
+    {
+      "id": "wsl2-kernel",
+      "name": "wsl2-kernel",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    },
+    {
+      "id": "xlsx",
+      "name": "xlsx",
+      "version": "1.0.0",
+      "description": "生成或处理 Excel 表格（.xlsx）。触发词：做表格、导出Excel、生成报表、数据统计表、批量填表。适用于结构化数据落表、批量生成、报表汇总场景。",
+      "permissions": []
+    },
+    {
+      "id": "youtube-downloader",
+      "name": "youtube-downloader",
+      "version": "1.0.0",
+      "description": "Download YouTube videos with customizable quality and format options. Use this skill when the user asks to download, save, or grab YouTube videos. Supports various quality settings (best, 1080p, 720p, 480p, 360p), multiple formats (mp4, webm, mkv), and audio-only downloads as MP3.",
+      "permissions": []
+    },
+    {
+      "id": "ziwei-physiognomy-backend",
+      "name": "ziwei-physiognomy-backend",
+      "version": "1.0.0",
+      "description": "",
+      "permissions": []
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 /**
- * 飞虹 Code (对标 Muse Code · 自研内核)
- * 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹
+ * 虹启智 Code (对标 Muse Code · 自研内核)
+ * 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹
  *
  * 编排器：ReAct 循环（模型 → 工具调用 → 结果回填 → 完成）。
  * 依赖注入 ModelRouter / ToolRegistry / EventLog / SessionStore，便于测试与替换。

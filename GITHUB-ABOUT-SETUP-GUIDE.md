@@ -1,6 +1,6 @@
 # GitHub Repository About 配置指南
 
-> 飞虹 Code（fhcode）- 提升仓库可见度的最终配置步骤
+> 虹启智 Code（fhcode）- 提升仓库可见度的最终配置步骤
 
 ## 当前状态
 
@@ -22,7 +22,7 @@ gh auth refresh -h github.com -s repo,write:repository
 
 # 执行更新
 gh repo edit wch887292/feihong-code \
-  --description "飞虹 Code — 终端 AI 编程智能体，对标 Meta Muse Code。支持多模型路由（DeepSeek/通义/Ollama）、企业级 RBAC 权限、防篡改审计链、多租户隔离、配额治理、全自动 SWE Agent。M0→M9.1 全部完成，生产就绪。" \
+  --description "虹启智 Code — 终端 AI 编程智能体，对标 Meta Muse Code。支持多模型路由（DeepSeek/通义/Ollama）、企业级 RBAC 权限、防篡改审计链、多租户隔离、配额治理、全自动 SWE Agent。M0→M9.1 全部完成，生产就绪。" \
   --homepage "https://github.com/wch887292/feihong-code" \
   --add-topic ai-agent --add-topic coding-agent --add-topic swe-agent --add-topic autonomous-agent \
   --add-topic multi-agent --add-topic cli --add-topic llm --add-topic typescript \
@@ -36,7 +36,7 @@ gh repo edit wch887292/feihong-code \
 1. 访问 https://github.com/wch887292/feihong-code
 2. 点击右上角 **Settings** 按钮
 3. 在 **About** 部分填写：
-   - **Description**: 飞虹 Code — 终端 AI 编程智能体，对标 Meta Muse Code。支持多模型路由（DeepSeek/通义/Ollama）、企业级 RBAC 权限、防篡改审计链、多租户隔离、配额治理、全自动 SWE Agent。M0→M9.1 全部完成，生产就绪。
+   - **Description**: 虹启智 Code — 终端 AI 编程智能体，对标 Meta Muse Code。支持多模型路由（DeepSeek/通义/Ollama）、企业级 RBAC 权限、防篡改审计链、多租户隔离、配额治理、全自动 SWE Agent。M0→M9.1 全部完成，生产就绪。
    - **Website**: https://github.com/wch887292/feihong-code
    - **Topics**: 输入以下标签（每行一个或逗号分隔）
      ```
@@ -59,7 +59,7 @@ curl -X PATCH "https://api.github.com/repos/$REPO" \
   -H "Accept: application/vnd.github.v3+json" \
   -H "Content-Type: application/json" \
   -d '{
-    "description": "飞虹 Code — 终端 AI 编程智能体，对标 Meta Muse Code。支持多模型路由（DeepSeek/通义/Ollama）、企业级 RBAC 权限、防篡改审计链、多租户隔离、配额治理、全自动 SWE Agent。M0→M9.1 全部完成，生产就绪。",
+    "description": "虹启智 Code — 终端 AI 编程智能体，对标 Meta Muse Code。支持多模型路由（DeepSeek/通义/Ollama）、企业级 RBAC 权限、防篡改审计链、多租户隔离、配额治理、全自动 SWE Agent。M0→M9.1 全部完成，生产就绪。",
     "homepage": "https://github.com/wch887292/feihong-code",
     "topics": ["ai-agent", "coding-agent", "swe-agent", "autonomous-agent", "multi-agent", "cli", "llm", "typescript", "deepseek", "ollama", "openai", "rbac", "enterprise", "multi-tenant", "code-generation", "test-generation", "self-evolving", "offline-mode", "muse-code"]
   }'
@@ -110,4 +110,4 @@ gh repo view wch887292/feihong-code --json description,topics
 
 ---
 
-**晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹**
+**晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹**

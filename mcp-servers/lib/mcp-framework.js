@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
- * 飞虹 Code · MCP 共享框架（stdio transport）
- * 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心
+ * 虹启智 Code · MCP 共享框架（stdio transport）
+ * 晋江市虹启智信息咨询工作室 · 飞扬研发中心
  *
  * 用法：
  *   const { createMcpServer } = require('./lib/mcp-framework');

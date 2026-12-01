@@ -1,6 +1,6 @@
 /**
- * 飞虹 Code (对标 Muse Code · 自研内核)
- * 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹
+ * 虹启智 Code (对标 Muse Code · 自研内核)
+ * 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹
  *
  * P1-1 LSP 客户端：对接真实 LSP 服务器（typescript-language-server），
  * 使 lsp-service 从"自建语义层"升级为"编译器级代码理解"（对标 OpenCode）。

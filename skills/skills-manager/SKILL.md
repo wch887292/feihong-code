@@ -1,22 +1,22 @@
 ---
 name: skills-manager
-description: 技能集中管理"手脚"执行器（由飞虹Code 头脑驱动）。封装 skills-manager CLI，实现技能的集中入库、多设备 git 同步、一键部署/撤除到各编码工具（含飞虹Code 自身、Claude Code、Cursor、Codex 等 50+ agent）、上游更新检查、adopt 接管已有技能。触发场景：用户要集中管理 skills、把某技能部署到某工具、同步技能到另一台电脑、检查技能更新、接管已有 agent 目录里的技能、提到 skills-manager。
+description: 技能集中管理"手脚"执行器（由虹启智Code 头脑驱动）。封装 skills-manager CLI，实现技能的集中入库、多设备 git 同步、一键部署/撤除到各编码工具（含虹启智Code 自身、Claude Code、Cursor、Codex 等 50+ agent）、上游更新检查、adopt 接管已有技能。触发场景：用户要集中管理 skills、把某技能部署到某工具、同步技能到另一台电脑、检查技能更新、接管已有 agent 目录里的技能、提到 skills-manager。
 ---
 
-# skills-manager（飞虹Code 的"手脚"）
+# skills-manager（虹启智Code 的"手脚"）
 
-本 skill 把 [skills-manager](https://github.com/xingkongliang/skills-manager) 的 CLI 封装成飞虹Code 可直接调用的执行器。
+本 skill 把 [skills-manager](https://github.com/xingkongliang/skills-manager) 的 CLI 封装成虹启智Code 可直接调用的执行器。
 
-**分工**：飞虹Code = 头脑（判断用户意图、拼参数、解读结果）；skills-manager = 手脚（真正管理中央技能库 SQLite、执行 git 同步、读写各 agent 的技能目录）。
+**分工**：虹启智Code = 头脑（判断用户意图、拼参数、解读结果）；skills-manager = 手脚（真正管理中央技能库 SQLite、执行 git 同步、读写各 agent 的技能目录）。
 
 ## 前置条件
 
 1. `skills-manager-cli` 可用（run.py 按顺序探测：环境变量 `SKILLS_MANAGER_CLI` → PATH → `I:\skills-manager\bin\skills-manager-cli.exe`）。
-2. **首次使用先执行 `self_register`**：把飞虹Code 自己注册成 skills-manager 的一个 agent（一次性动作）：
+2. **首次使用先执行 `self_register`**：把虹启智Code 自己注册成 skills-manager 的一个 agent（一次性动作）：
    ```bash
-   skills-manager-cli agents add-custom feihong_code --path ~/.feihong-code/skills --name "飞虹Code" --project-path skills
+   skills-manager-cli agents add-custom feihong_code --path ~/.feihong-code/skills --name "虹启智Code" --project-path skills
    ```
-   注册后，`skills deploy <技能> --agent feihong_code` 即可把技能推回飞虹Code 的全局技能目录（`~/.feihong-code/skills`），项目级对应 `<repo>/skills`——与飞虹Code `skill-loader.ts` 的发现路径一致。
+   注册后，`skills deploy <技能> --agent feihong_code` 即可把技能推回虹启智Code 的全局技能目录（`~/.feihong-code/skills`），项目级对应 `<repo>/skills`——与虹启智Code `skill-loader.ts` 的发现路径一致。
 
 ## 使用方式
 
@@ -41,7 +41,7 @@ python3 run.py --input '{"action":"agents_list"}'
 | action | 对应 CLI | 说明 |
 |---|---|---|
 | repo_status | `repo status` | 中央库位置/技能数/当前预设 |
-| self_register | `agents add-custom feihong_code ...` | 首次把飞虹Code 注册为 agent（一次性） |
+| self_register | `agents add-custom feihong_code ...` | 首次把虹启智Code 注册为 agent（一次性） |
 | agents_list | `agents list` | 已识别的 agent 清单 |
 | agents_enable / agents_disable | `agents enable/disable <keys...>` | 启用/停用 agent |
 | install | `skills install <ref> [--local\|--git\|--skillssh] [--name] [--sync\|--sync-preset]` | 安装技能（本地路径 / git URL / 技能市场） |
@@ -81,4 +81,4 @@ python3 run.py --input '{"action":"agents_list"}'
 
 ## 安装为 Skill
 
-本目录已位于 `~/.feihong-code/skills/skills-manager/`，飞虹Code 全局可发现。复制到其他机器同路径即可复用。
+本目录已位于 `~/.feihong-code/skills/skills-manager/`，虹启智Code 全局可发现。复制到其他机器同路径即可复用。

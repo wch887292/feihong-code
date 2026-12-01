@@ -1,6 +1,6 @@
 /**
- * 飞虹 Code (对标 Muse Code · 自研内核)
- * 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹
+ * 虹启智 Code (对标 Muse Code · 自研内核)
+ * 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹
  *
  * O3 超长上下文路由（context-budget）：
  *  - estimateTokens：轻量 token 估算（中文按字、其它按 ~4 字符/token），不依赖 tiktoken，零外部依赖
@@ -159,7 +159,7 @@ export function exceedsBudget(
 /* ========== 自测（tsx src/agent/context-budget.ts 直接运行） ========== */
 if (require.main === module) {
   const msgs: ChatMessage[] = [
-    { role: 'system', content: '你是飞虹 Code 智能体' },
+    { role: 'system', content: '你是虹启智 Code 智能体' },
     { role: 'user', content: '目标：给 auth.ts 增加 refresh token 轮换' },
     { role: 'assistant', content: '我先读取 auth.ts' },
     { role: 'assistant', content: '', toolCalls: [{ name: 'read_file', arguments: { path: 'auth.ts' }, id: '1' } as any] },

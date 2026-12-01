@@ -1,8 +1,8 @@
 /**
- * 飞虹 Code (对标 Muse Code · 自研内核)
- * 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹
+ * 虹启智 Code (对标 Muse Code · 自研内核)
+ * 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹
  *
- * P4 审批收件箱（v8.6.0「Always-on 飞虹 dots」收官期）
+ * P4 审批收件箱（v8.6.0「Always-on 虹启智 dots」收官期）
  *
  * ask 判定的动作进入收件箱等待人工裁决：
  *   submit → pending →（decide）→ approved / rejected

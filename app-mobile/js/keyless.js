@@ -1,5 +1,5 @@
 /* ============================================================
- * 飞虹 Code — Keyless Web Tier（免密网络层）
+ * 虹启智 Code — Keyless Web Tier（免密网络层）
  * 学习 Hermes Agent（Nous Research）的自我进化理念
  *  - 5 节点环形轮转池 + ring failover（环形故障转移）
  *  - 免密网页搜索（DuckDuckGo HTML + Wikipedia）

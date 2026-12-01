@@ -1,5 +1,5 @@
 /**
- * 飞虹 Code 官方商城前端逻辑
+ * 虹启智 Code 官方商城前端逻辑
  * 接口同源（/api/shop/*），无需额外跨域配置。
  */
 (function () {
@@ -134,7 +134,7 @@
 
   function licenseBlock(key) {
     var wrap = el('div');
-    wrap.appendChild(el('div', 'hint', '✅ 支付成功，激活码已生成。在已安装飞虹 Code 的机器上执行：'));
+    wrap.appendChild(el('div', 'hint', '✅ 支付成功，激活码已生成。在已安装虹启智 Code 的机器上执行：'));
     var code = el('div', 'key-box');
     code.appendChild(el('span', null, key));
     var copy = el('button', null, '复制');

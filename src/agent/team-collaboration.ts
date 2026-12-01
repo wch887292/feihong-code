@@ -1,5 +1,5 @@
 /**
- * 飞虹 Code - 团队协作模块 (P2-3)
+ * 虹启智 Code - 团队协作模块 (P2-3)
  * 在企业级 RBAC 基础上增强：团队成员管理、共享任务、团队配置、协作权限
  *
  * 设计原则：
@@ -119,7 +119,7 @@ export class TeamCollaborationManager {
       id: 'default-team',
       config: {
         name: '默认团队',
-        description: '飞虹 Code 默认协作团队',
+        description: '虹启智 Code 默认协作团队',
         defaultRole: 'developer',
         allowedWorkspaces: [],
         sharedModels: [],

@@ -28,7 +28,7 @@
       "durationMs": 5139,
       "steerInjected": false,
       "steerObserved": false,
-      "finalAnswer": "文件已成功创建。我已在当前目录下创建了 hello.ts 文件，内容为 console.log(\"Hello, 飞虹Code!\");。这个 TypeScript 文件可以运行并输出\"Hello, 飞虹Code!\"到控制台。",
+      "finalAnswer": "文件已成功创建。我已在当前目录下创建了 hello.ts 文件，内容为 console.log(\"Hello, 虹启智Code!\");。这个 TypeScript 文件可以运行并输出\"Hello, 虹启智Code!\"到控制台。",
       "verifyReason": "hello.ts 已创建且内容正确"
     },
     {
@@ -40,7 +40,7 @@
       "durationMs": 1638,
       "steerInjected": false,
       "steerObserved": false,
-      "finalAnswer": "[{\"type\":\"text\",\"text\":\"已创建 `hello.ts` 文件，内容为：\\n\\n```typescript\\nconsole.log(\\\"Hello, 飞虹Code!\\\");\\n```\\n\\n使用 `npx ts-node hello.ts` 或 `deno run hello.",
+      "finalAnswer": "[{\"type\":\"text\",\"text\":\"已创建 `hello.ts` 文件，内容为：\\n\\n```typescript\\nconsole.log(\\\"Hello, 虹启智Code!\\\");\\n```\\n\\n使用 `npx ts-node hello.ts` 或 `deno run hello.",
       "verifyReason": "hello.ts 已创建且内容正确"
     },
     {

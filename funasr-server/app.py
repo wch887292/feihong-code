@@ -1,7 +1,7 @@
 """
-飞虹 Code - 本地语音识别服务（faster-whisper 版）
+虹启智 Code - 本地语音识别服务（faster-whisper 版）
 独立部署，可被其他项目调用
-晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹
+晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹
 """
 
 import os
@@ -20,7 +20,7 @@ DEVICE = "cpu"  # 有 GPU 可改为 "cuda"
 COMPUTE_TYPE = "int8"  # int8 适合 CPU，速度快
 SAMPLE_RATE = 16000
 
-app = FastAPI(title="飞虹 Code 本地语音识别服务", version="1.0.0")
+app = FastAPI(title="虹启智 Code 本地语音识别服务", version="1.0.0")
 
 # 允许跨域（供前端调用）
 app.add_middleware(
@@ -202,7 +202,7 @@ async def recognize_bytes(audio: bytes):
 if __name__ == "__main__":
     import uvicorn
     print("=" * 50)
-    print("飞虹 Code 本地语音识别服务 (faster-whisper)")
+    print("虹启智 Code 本地语音识别服务 (faster-whisper)")
     print("=" * 50)
     print(f"模型: {MODEL_SIZE}")
     print(f"设备: {DEVICE}")

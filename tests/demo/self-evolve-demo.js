@@ -13,7 +13,7 @@ if (!fs.existsSync(testDir)) {
   fs.mkdirSync(testDir, { recursive: true });
 }
 
-console.log('🚀 飞虹 Code 自我迭代系统 - 演示\n');
+console.log('🚀 虹启智 Code 自我迭代系统 - 演示\n');
 console.log('='.repeat(50));
 
 const manager = new SelfEvolveManager();

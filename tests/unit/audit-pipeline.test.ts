@@ -1,6 +1,6 @@
 /**
  * 统一留痕管道单元测试（S1 双层架构·执行层审计闭环）
- * 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹
+ * 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹
  *
  * 覆盖：start 写入 task.audit.start 事件 / finish 写入 task.audit.finish 事件 /
  *       provenance 生成 touchedFiles 指纹清单 / trajectory 能读取到留痕轨迹 /

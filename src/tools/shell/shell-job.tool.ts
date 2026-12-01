@@ -1,5 +1,5 @@
 /**
- * 飞虹 Code · 后台长任务管理工具
+ * 虹启智 Code · 后台长任务管理工具
  *
  * 与 run_shell(background:true) 配合使用：
  * - status:  查询任务运行状态

@@ -1,5 +1,5 @@
 /**
- * 飞虹 Code v7.2.0 能力接线层（修复：死代码模块接入 Web API）
+ * 虹启智 Code v7.2.0 能力接线层（修复：死代码模块接入 Web API）
  * 将原"孤立代码"模块接入 server，使其从 404 变为可调用：
  *   voice / knowledge / figma / sso / collaboration / plugins / self-correction
  * 配置型模块（figma/sso/collaboration）未配置时返回明确状态，不静默失效。

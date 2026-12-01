@@ -1,5 +1,5 @@
 /**
- * 飞虹 Code - 协作工具集成 (阶段三-2)
+ * 虹启智 Code - 协作工具集成 (阶段三-2)
  *
  * 支持主流协作工具集成：
  * - 飞书：消息通知、任务同步、机器人推送
@@ -181,9 +181,9 @@ export class GitHubIntegration {
 
   async submitPRReview(prNumber: number, review: PRReviewResult): Promise<boolean> {
     const event = review.status === 'approved' ? 'APPROVE' : review.status === 'changes_requested' ? 'REQUEST_CHANGES' : 'COMMENT';
-    const body = `## 飞虹 Code 自动审查报告\n\n**PR**: #${prNumber} ${review.prTitle}\n**审查人**: 飞虹 Code AI\n**质量评分**: ${review.qualityScore}/100\n\n### 审查摘要\n${review.summary}\n\n### 问题列表\n${review.issues.length === 0 ? '无问题' : review.issues.map((issue, i) =>
+    const body = `## 虹启智 Code 自动审查报告\n\n**PR**: #${prNumber} ${review.prTitle}\n**审查人**: 虹启智 Code AI\n**质量评分**: ${review.qualityScore}/100\n\n### 审查摘要\n${review.summary}\n\n### 问题列表\n${review.issues.length === 0 ? '无问题' : review.issues.map((issue, i) =>
       `${i + 1}. **[${issue.severity}]** ${issue.file}${issue.line ? `:${issue.line}` : ''}\n   - ${issue.description}${issue.suggestion ? `\n   - 建议: ${issue.suggestion}` : ''}`
-    ).join('\n')}\n\n---\n*此审查由飞虹 Code 自动生成，仅供参考*`;
+    ).join('\n')}\n\n---\n*此审查由虹启智 Code 自动生成，仅供参考*`;
 
     const response = await fetch(`${this.apiBase}/repos/${this.config.owner}/${this.config.repo}/pulls/${prNumber}/reviews`, {
       method: 'POST',

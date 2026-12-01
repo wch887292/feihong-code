@@ -1,7 +1,7 @@
 ﻿#!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-飞虹 Code · SWE-bench 真实验证脚本（env-reconstructed，非 mock）
+虹启智 Code · SWE-bench 真实验证脚本（env-reconstructed，非 mock）
 
 对每个实例：
   1. 在 base_commit 工作区应用【模型 patch】(predictions) + 【test_patch】(SWE-bench 测试补丁)

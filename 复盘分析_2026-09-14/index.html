@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>飞虹 Code 项目复盘分析报告 · 2026-09-14</title>
+<title>虹启智 Code 项目复盘分析报告 · 2026-09-14</title>
 <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
 <style>
   :root{
@@ -89,7 +89,7 @@
 
 <header class="hero">
   <div class="kicker">Project Review · 项目复盘分析</div>
-  <h1>飞虹 Code（feihong-code）项目复盘分析报告</h1>
+  <h1>虹启智 Code（feihong-code）项目复盘分析报告</h1>
   <p>对 <b>H:\Muse Code复刻</b> 进行源码级核验：类型检查、单元测试、构建产物、版本对齐、安全基线、仓库卫生、文档一致性与工程可维护性。所有结论均基于本轮实测，非转述历史复盘。</p>
   <div class="meta">
     <span>版本 v8.4.3</span>
@@ -119,7 +119,7 @@
 <div class="card">
   <table>
     <tr><th style="width:120px">产品定位</th><td>终端 AI 编程智能体（对标 Meta Muse Code / Claude Code / Cursor CLI，自研内核），企业级 RBAC/审计/SWE Agent，商业授权闭源产品</td></tr>
-    <tr><th>归属主体</th><td>晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心</td></tr>
+    <tr><th>归属主体</th><td>晋江市虹启智信息咨询工作室 · 飞扬研发中心</td></tr>
     <tr><th>技术栈</th><td>TypeScript 5.6 + Node ≥22.5（原生 SQLite）+ Express + zod + Monaco + playwright-core + Electron 44 + Capacitor 8</td></tr>
     <tr><th>产品形态</th><td>CLI / Web 控制台 / Electron 桌面端 / Android APK / VS Code 扩展 / agent-team AI 员工军团（Python）</td></tr>
     <tr><th>开发节奏</th><td>2026-08-10 起步，35 天 182 次提交，16 个版本 tag（v0.3.3 → v8.4.3），版本体系 7.x=产品成熟度 / M0–M9.1=能力里程碑</td></tr>
@@ -161,7 +161,7 @@
 
 <div class="issue p0">
   <h4><span class="pill p0">P0</span> 构建产物版本断裂：dist 8.4.2、安装包 8.3.0，源码已是 8.4.3 <span class="pill ok">已修复</span></h4>
-  <div class="meta-line">涉及：dist/cli/version.js · release/飞虹 Code Setup 8.3.0.exe · 提交 24adeca 仅改源码未重建 · <b>2026-09-14 本轮已重建：dist 8.4.3 + Setup/Portable 8.4.3 + latest.yml 同步</b></div>
+  <div class="meta-line">涉及：dist/cli/version.js · release/虹启智 Code Setup 8.3.0.exe · 提交 24adeca 仅改源码未重建 · <b>2026-09-14 本轮已重建：dist 8.4.3 + Setup/Portable 8.4.3 + latest.yml 同步</b></div>
   <ul>
     <li>实测 <code>node dist/cli/index.js --version</code> 输出 <b>v8.4.2</b>，而 <code>npx tsx src/cli/index.ts --version</code> 输出 <b>v8.4.3</b>，用户实际拿到的产物与源码脱节</li>
     <li>Windows 安装包（Setup / Portable）均为 8.3.0，落后 3 个版本（8.4.x 的移动端/桌面端修复未进入安装包）</li>
@@ -312,7 +312,7 @@
 </div>
 
 <div class="footer">
-  飞虹 Code 复盘分析报告 · 生成于 2026-09-14 · 数据来源：本机实测（typecheck / npm test / CLI 运行 / git 统计 / 源码扫描）<br>
+  虹启智 Code 复盘分析报告 · 生成于 2026-09-14 · 数据来源：本机实测（typecheck / npm test / CLI 运行 / git 统计 / 源码扫描）<br>
   未覆盖范围：真实模型端到端（需 API Key）、SWE-bench 官方集全量跑分、Android 真机验证、CI 云端执行结果
 </div>
 

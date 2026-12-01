@@ -1,6 +1,6 @@
-# 飞虹 Code（fhcode）· HumanEval+ 代码能力测评报告
+# 虹启智 Code（fhcode）· HumanEval+ 代码能力测评报告
 
-> 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心
+> 晋江市虹启智信息咨询工作室 · 飞扬研发中心
 > 日期：2026-09-20
 > 评测模型：**agnes-3.0-flash**（fhcode 出站调用的大模型）
 > 端点：https://api.agnes-ai.cn/v1（OpenAI 兼容）
@@ -94,5 +94,5 @@ python merge.py                     # 合并出 summary.json
 
 ---
 
-*晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心*
+*晋江市虹启智信息咨询工作室 · 飞扬研发中心*
 *本报告数字来自 `merged_results.jsonl`，任何人可用上述命令复现。*
