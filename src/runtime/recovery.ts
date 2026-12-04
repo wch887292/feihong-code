@@ -34,6 +34,8 @@ export interface RecoverableSession {
 export interface RecoverOptions {
   /** 单个会话的完整性预检；返回 false 表示不可续跑。抛错按"可续跑"处理（不阻断恢复） */
   verifyOne?: (cp: SessionCheckpoint) => Promise<boolean>;
+  /** 指定状态过滤（缺省 = running + crashed 全量） */
+  statuses?: Array<'running' | 'crashed'>;
 }
 
 /** 是否为中断态（需要恢复） */
@@ -48,14 +50,30 @@ export async function findRecoverable(
   cps: SessionCheckpoint[],
   opts: RecoverOptions = {},
 ): Promise<RecoverableSession[]> {
-  const interrupted = (cps || []).filter(isInterrupted);
+  // 状态过滤：缺省 = running + crashed；显式 statuses 时只取交集
+  const wanted: Array<'running' | 'crashed'> = opts.statuses ?? ['running', 'crashed'];
+  const interrupted = (cps || []).filter((cp) => isInterrupted(cp) && wanted.includes(cp.status as 'running' | 'crashed'));
   const out: RecoverableSession[] = [];
 
   for (const cp of interrupted) {
     let resumable = true;
-    if (opts.verifyOne) {
+    let reason: string | undefined;
+
+    // 无消息历史不可续跑（断点没有可回放的内容）
+    const hasMessages = Array.isArray(cp.messages) && cp.messages.length > 0;
+    if (!hasMessages) {
+      resumable = false;
+      reason = '无消息历史，不可续跑';
+    }
+
+    // 完整性预检（若提供）：失败 → 不可续跑
+    if (resumable && opts.verifyOne) {
       try {
-        resumable = await opts.verifyOne(cp);
+        const pass = await opts.verifyOne(cp);
+        if (!pass) {
+          resumable = false;
+          reason = '完整性预检未通过（内容指纹与清单不一致，疑被篡改）';
+        }
       } catch {
         // 预检自身异常不应阻断恢复能力
         resumable = true;
@@ -72,9 +90,7 @@ export async function findRecoverable(
       touchedFiles: Array.isArray(cp.touchedFiles) ? cp.touchedFiles.length : 0,
       updatedAt: cp.updatedAt || cp.createdAt || '',
       resumable,
-      reason: resumable
-        ? undefined
-        : '内容指纹校验未通过（manifest 与 provenance 不一致，疑被篡改）',
+      reason,
     });
   }
 

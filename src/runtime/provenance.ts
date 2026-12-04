@@ -26,12 +26,14 @@ import { logger } from '../shared/logger';
 export interface FileFingerprint {
   /** 相对会话 cwd 的路径（统一正斜杠） */
   rel: string;
-  /** 内容 sha256（hex） */
+  /** 内容 sha256（hex）；缺失文件为空串 */
   sha256: string;
-  /** 字节数 */
+  /** 字节数；缺失文件为 0 */
   size: number;
-  /** 修改时间（毫秒） */
+  /** 修改时间（毫秒）；缺失文件为 0 */
   mtimeMs: number;
+  /** 文件在解析时是否缺失（true 表示留痕但磁盘上不存在） */
+  missing: boolean;
 }
 
 /** 会话检查点的完整性清单 */
@@ -43,6 +45,11 @@ export interface CheckpointManifest {
   algorithm: 'sha256';
   /** rel -> 指纹 */
   checksums: Record<string, FileFingerprint>;
+  /** 溯源元信息（对标 Today CN provenance.json） */
+  provenance: {
+    /** 关联的会话检查点文件名 */
+    checkpointFile: string;
+  };
   /** checksums 的规范化 sha256（自校验，防篡改） */
   manifestSha256: string;
 }
@@ -63,6 +70,36 @@ export interface ManifestVerifyResult {
   brokenSelf: boolean;
   mismatches: ManifestMismatch[];
   manifestSha256?: string;
+  /** 可读的补充说明（如「清单不存在」） */
+  detail?: string;
+}
+
+/** buildCheckpointManifest 的可选注入：允许测试注入指纹读取函数 */
+export interface BuildManifestOptions {
+  /** 注入的指纹读取函数；缺省走真实磁盘。返回 null 表示该文件不可读（按缺失处理） */
+  readFp?: (absPath: string, rel: string) => Promise<FileFingerprint | null>;
+}
+
+/** 规范化 JSON 序列化：object key 递归排序，剔除 undefined，用于自校验口径 */
+export function canonicalStringify(value: unknown): string {
+  if (value === undefined || value === null || typeof value === 'string') {
+    // 字符串原样返回（保留 JSON 引号语义交给下方对象分支处理）
+    if (value === null) return 'null';
+    if (typeof value === 'string') return JSON.stringify(value);
+  }
+  if (typeof value === 'number' || typeof value === 'boolean') return String(value);
+  if (Array.isArray(value)) {
+    return '[' + value.map((v) => (v === undefined ? 'null' : canonicalStringify(v))).join(',') + ']';
+  }
+  if (typeof value === 'object') {
+    const obj = value as Record<string, unknown>;
+    const keys = Object.keys(obj)
+      .filter((k) => obj[k] !== undefined)
+      .sort();
+    const parts = keys.map((k) => JSON.stringify(k) + ':' + canonicalStringify(obj[k]));
+    return '{' + parts.join(',') + '}';
+  }
+  return String(value);
 }
 
 /** 清单文件路径（会话检查点同目录） */
@@ -75,32 +112,34 @@ function normalizeRel(p: string): string {
   return p.replace(/\\/g, '/').replace(/^\.\//, '');
 }
 
-/** 规范化 JSON（key 排序）后取 sha256 —— 清单自校验口径 */
-function computeManifestSha(checksums: Record<string, FileFingerprint>): string {
-  const canon = Object.keys(checksums)
-    .sort()
-    .map((k) => {
-      const f = checksums[k];
-      return [k, f.sha256, f.size, Math.round(f.mtimeMs)].join('|');
-    })
-    .join('\n');
-  return createHash('sha256').update(canon, 'utf8').digest('hex');
+/**
+ * 清单自校验口径：把 checksums 规范化序列化后取 sha256。
+ * 入参是「剔除 manifestSha256 后的清单其余字段」，保证自洽可重算。
+ */
+export function computeManifestSha256(manifest: Record<string, unknown>): string {
+  return createHash('sha256').update(canonicalStringify(manifest), 'utf8').digest('hex');
 }
 
-/** 对单个文件取指纹；不存在或不可读返回 null（不抛错） */
-async function fingerprint(absPath: string, rel: string): Promise<FileFingerprint | null> {
+/** 对单个文件取指纹；不存在或不可读返回带 missing 标记的条目（不抛错） */
+async function fingerprint(
+  absPath: string,
+  rel: string,
+): Promise<FileFingerprint> {
   try {
     const st = await stat(absPath);
-    if (!st.isFile()) return null;
+    if (!st.isFile()) {
+      return { rel, sha256: '', size: 0, mtimeMs: 0, missing: true };
+    }
     const buf = await readFile(absPath);
     return {
       rel,
       sha256: createHash('sha256').update(buf).digest('hex'),
       size: st.size,
       mtimeMs: st.mtimeMs,
+      missing: false,
     };
   } catch {
-    return null;
+    return { rel, sha256: '', size: 0, mtimeMs: 0, missing: true };
   }
 }
 
@@ -113,7 +152,10 @@ function toAbs(base: string, rel: string): string {
  * 为会话检查点的 touchedFiles 生成指纹清单（纯内存，不落盘）。
  * AuditPipeline 只取 checksums 作为留痕；需要落盘由调用方 save。
  */
-export async function buildCheckpointManifest(cp: SessionCheckpoint): Promise<CheckpointManifest> {
+export async function buildCheckpointManifest(
+  cp: SessionCheckpoint,
+  opts: BuildManifestOptions = {},
+): Promise<CheckpointManifest> {
   const base = cp.cwd || process.cwd();
   const checksums: Record<string, FileFingerprint> = {};
   const seen = new Set<string>();
@@ -123,25 +165,40 @@ export async function buildCheckpointManifest(cp: SessionCheckpoint): Promise<Ch
     const rel = normalizeRel(raw);
     if (seen.has(rel)) continue;
     seen.add(rel);
-    const fp = await fingerprint(toAbs(base, raw), rel);
-    if (fp) checksums[rel] = fp;
+    const fp = opts.readFp
+      ? await opts.readFp(toAbs(base, raw), rel)
+      : await fingerprint(toAbs(base, raw), rel);
+    // 缺失文件也写入条目（missing 标记），保证留痕覆盖全部 touchedFiles
+    checksums[rel] = fp ?? { rel, sha256: '', size: 0, mtimeMs: 0, missing: true };
   }
 
-  return {
+  const body: Record<string, unknown> = {
     version: 1,
     runId: cp.runId,
     cwd: base,
     createdAt: new Date().toISOString(),
     algorithm: 'sha256',
     checksums,
-    manifestSha256: computeManifestSha(checksums),
+    provenance: { checkpointFile: `${cp.runId}.session.json` },
+  };
+
+  return {
+    ...(body as unknown as CheckpointManifest),
+    manifestSha256: computeManifestSha256(body),
   };
 }
 
-/** 清单落盘 */
+/** 生成指纹清单并落盘（writeCheckpointManifest 别名，见下方） */
 export async function saveCheckpointManifest(logDir: string, manifest: CheckpointManifest): Promise<void> {
   await mkdir(logDir, { recursive: true });
   await writeFile(manifestPath(logDir, manifest.runId), JSON.stringify(manifest, null, 2), 'utf8');
+}
+
+/** 生成会话检查点的指纹清单并落盘到 <logDir>/<runId>.manifest.json */
+export async function writeCheckpointManifest(logDir: string, cp: SessionCheckpoint): Promise<CheckpointManifest> {
+  const manifest = await buildCheckpointManifest(cp);
+  await saveCheckpointManifest(logDir, manifest);
+  return manifest;
 }
 
 /** 读取清单；不存在或损坏返回 null */
@@ -173,24 +230,29 @@ export async function verifyCheckpointManifest(
 ): Promise<ManifestVerifyResult> {
   const manifest = await loadCheckpointManifest(home, runId);
   if (!manifest) {
-    return { ok: true, total: 0, brokenSelf: false, mismatches: [] };
+    return { ok: false, total: 0, brokenSelf: false, mismatches: [], detail: '清单不存在' };
   }
 
   const base = cwd || manifest.cwd || process.cwd();
   const entries = Object.entries(manifest.checksums || {});
   const mismatches: ManifestMismatch[] = [];
-  const brokenSelf = computeManifestSha(manifest.checksums || {}) !== manifest.manifestSha256;
+
+  // 自校验：剔除 manifestSha256 后重算须一致
+  const { manifestSha256, ...rest } = manifest;
+  const brokenSelf = computeManifestSha256(rest as Record<string, unknown>) !== manifestSha256;
 
   for (const [rel, expected] of entries) {
+    // 清单里标记为缺失的文件，不视为内容变更（留痕口径）
+    if (expected.missing) continue;
     const actual = await fingerprint(toAbs(base, rel), rel);
-    if (!actual) {
+    if (actual.missing) {
       mismatches.push({ rel, reason: '文件缺失', expected: expected.sha256 });
       continue;
     }
     if (actual.sha256 !== expected.sha256) {
       mismatches.push({
         rel,
-        reason: '内容已变更',
+        reason: '内容被篡改',
         expected: expected.sha256,
         actual: actual.sha256,
       });
@@ -206,6 +268,6 @@ export async function verifyCheckpointManifest(
     total: entries.length,
     brokenSelf,
     mismatches,
-    manifestSha256: manifest.manifestSha256,
+    manifestSha256,
   };
 }

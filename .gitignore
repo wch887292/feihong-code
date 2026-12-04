@@ -279,3 +279,9 @@ bench/real/runs/
 # 临时/一次性脚本（历史遗留）
 make-desktop-bh.cjs
 tmpggjv1b0n
+
+# 部署期本地密钥/日志
+.voice.env
+_*.log
+*.pid
+funasr-server/venv/

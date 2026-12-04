@@ -14,16 +14,77 @@
  *    self-heal 四处调用面重建，对外契约保持一致。
  */
 import { logger } from '../shared/logger';
+import { existsSync, readFileSync } from 'fs';
+import { join } from 'path';
 
 export type OtelAttrs = Record<string, string | number | boolean | undefined>;
 
 export type OtelLevel = 'debug' | 'info' | 'warn' | 'error';
 
-/** OTLP 上报是否开启（默认关闭，仅本地留痕） */
+/** OTel 配置 */
+export interface OtelConfig {
+  /** 是否启用 OTLP 上报（默认 false） */
+  enabled: boolean;
+  /** OTLP HTTP 端点（可选） */
+  endpoint?: string;
+  /** 服务名（上报标识，可选） */
+  service?: string;
+}
+
+/** 默认配置：完全静默，不启用上报 */
+export function defaultOtelConfig(): OtelConfig {
+  return { enabled: false, endpoint: '', service: 'fhcode' };
+}
+
+/**
+ * 加载 OTel 配置：读取 <baseDir>/.fhcode/otel.json。
+ * 文件缺失或 JSON 损坏 → 回退默认配置（向后兼容，绝不抛错）。
+ */
+export function loadOtelConfig(baseDir: string): OtelConfig {
+  const file = join(baseDir, '.fhcode', 'otel.json');
+  if (!existsSync(file)) return defaultOtelConfig();
+  try {
+    const raw = JSON.parse(readFileSync(file, 'utf8')) as Partial<OtelConfig>;
+    return {
+      enabled: Boolean(raw.enabled),
+      endpoint: raw.endpoint ?? defaultOtelConfig().endpoint,
+      service: raw.service ?? defaultOtelConfig().service,
+    };
+  } catch {
+    return defaultOtelConfig();
+  }
+}
+
+/** 进程内 OTel 是否已初始化成功（SDK 真正加载） */
+let initialized = false;
+
+/** OTLP 上报是否开启（默认关闭，仅本地留痕；已初始化成功或环境变量显式开启） */
 export function isOtelEnabled(): boolean {
+  if (initialized) return true;
   const flag = (process.env.FH_OTEL_ENABLED || '').trim().toLowerCase();
   if (flag === '1' || flag === 'true' || flag === 'yes' || flag === 'on') return true;
   return Boolean((process.env.FH_OTEL_ENDPOINT || '').trim());
+}
+
+/**
+ * 初始化 OTel：仅在 enabled 为 true 时动态加载 SDK。
+ * SDK 缺失（optionalDependencies 未安装）→ 动态 import 失败被捕获，返回 false，不影响主流程。
+ * enabled 为 false → 直接返回 false（no-op）。
+ */
+export async function initOtel(cfg?: OtelConfig): Promise<boolean> {
+  const config = cfg ?? defaultOtelConfig();
+  if (!config.enabled) return false;
+  try {
+    // 动态加载；缺失时抛 ERR_MODULE_NOT_FOUND，被捕获降级
+    await import('@opentelemetry/sdk-node');
+    initialized = true;
+    logger.debug('otel.init', { enabled: true, service: config.service, endpoint: config.endpoint });
+    return true;
+  } catch {
+    initialized = false;
+    logger.debug('otel.init: sdk unavailable, degraded to no-op', { service: config.service });
+    return false;
+  }
 }
 
 /** 进程内计数器（关闭上报时也保留，便于本地观测与自检） */

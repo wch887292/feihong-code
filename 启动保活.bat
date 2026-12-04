@@ -8,8 +8,10 @@ REM 作用：拉起本地 Web 控制台 serve(18085) + 云端 bridge「家里电
 REM 源码见 src/web/cloud-keepalive.ts；dist/web/cloud-keepalive.js 由 `npm run build` 生成。
 
 set "NODE_EXE="
-if exist "%USERPROFILE%\.workbuddy\binaries\node\versions\22.22.2-6\node.exe" (
-  set "NODE_EXE=%USERPROFILE%\.workbuddy\binaries\node\versions\22.22.2-6\node.exe"
+if exist "%USERPROFILE%\.workbuddy\binaries\node\versions\22.23.4-6\node.exe" (
+  set "NODE_EXE=%USERPROFILE%\.workbuddy\binaries\node\versions\22.23.4-6\node.exe"
+) else if exist "%USERPROFILE%\.workbuddy\binaries\node\versions\current\node.exe" (
+  set "NODE_EXE=%USERPROFILE%\.workbuddy\binaries\node\versions\current\node.exe"
 ) else (
   set "NODE_EXE=node"
 )
