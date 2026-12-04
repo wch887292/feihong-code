@@ -76,7 +76,11 @@ release-new/
 release/
 release2/
 # Electron/Chromium 运行时目录（651MB 二进制：dll/pak/dat/locales，由 electron 安装生成，绝不入库）
-runtime/
+# 注意必须锚定仓库根目录：早先写成 `runtime/` 会误伤 src/runtime 下的源码，
+# 导致 otel.ts / provenance.ts / recovery.ts 等新增源文件长期未被 git 跟踪（2026-12-03 事故根因）。
+/runtime/
+# 兜底放行源码目录
+!src/runtime/
 
 # 本地备份与临时补丁（不入库）
 dist.bak-*/
