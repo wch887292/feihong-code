@@ -16,6 +16,50 @@ import { fileURLToPath } from 'url';
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT_DIR = join(__dirname, '..');
 
+/**
+ * 解析 SKILL.md 的 YAML frontmatter。
+ * 兼容两类历史坑：
+ *  1) CRLF 换行（Windows 保存）：正则用 \r?\n，split 用 /\r?\n/；
+ *  2) YAML 块标量 description: | 或 >：需要收集后续缩进行，
+ *     否则只抓到 "|" 符号本身、多行正文全丢。
+ * 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹
+ */
+function parseFrontmatter(mdContent) {
+  const result = {};
+  const fmMatch = mdContent.match(/^---\r?\n([\s\S]*?)\r?\n---/);
+  if (!fmMatch) return result;
+  const lines = fmMatch[1].split(/\r?\n/);
+  for (let i = 0; i < lines.length; i++) {
+    const line = lines[i];
+    // 块标量：key: | / > （可带 chomping 标记 |- / >+）
+    const block = line.match(/^\s*([A-Za-z_][\w-]*)\s*:\s*([|>])([+-]?)\s*$/);
+    if (block) {
+      const key = block[1];
+      const style = block[2];
+      const collected = [];
+      let j = i + 1;
+      while (j < lines.length) {
+        const next = lines[j];
+        if (next.trim() === '') { collected.push(''); j++; continue; }
+        const indent = next.match(/^\s*/)[0].length;
+        if (indent === 0) break; // 回到顶层字段，块结束
+        collected.push(next.trim());
+        j++;
+      }
+      // | 保留换行；> 折叠为空格
+      result[key] = style === '>'
+        ? collected.join(' ').trim()
+        : collected.join('\n').trim();
+      i = j - 1;
+      continue;
+    }
+    // 普通单行字段
+    const kv = line.match(/^\s*([A-Za-z_][\w-]*)\s*:\s*(.+)$/);
+    if (kv) result[kv[1]] = kv[2].trim();
+  }
+  return result;
+}
+
 /** 扫描单个技能目录，返回元数据 */
 function scanSkillDir(skillPath) {
   const skillId = basename(skillPath);
@@ -53,29 +97,12 @@ function scanSkillDir(skillPath) {
   if (existsSync(skillMdPath)) {
     try {
       const mdContent = readFileSync(skillMdPath, 'utf8');
-      const fmMatch = mdContent.match(/^---\n([\s\S]*?)\n---/);
-      if (fmMatch) {
-        const fmLines = fmMatch[1].split('\n');
-        for (const line of fmLines) {
-          const nameMatch = line.match(/^\s*name\s*:\s*(.+)$/);
-          const descMatch = line.match(/^\s*description\s*:\s*(.+)$/);
-          const versionMatch = line.match(/^\s*version\s*:\s*(.+)$/);
-          const categoryMatch = line.match(/^\s*category\s*:\s*(.+)$/);
-          
-          if (nameMatch && !metadata.name) {
-            metadata.name = nameMatch[1].trim();
-          }
-          if (descMatch && !metadata.description) {
-            metadata.description = descMatch[1].trim();
-          }
-          if (versionMatch && metadata.version === '1.0.0') {
-            metadata.version = versionMatch[1].trim();
-          }
-          if (categoryMatch && !metadata.category) {
-            metadata.category = categoryMatch[1].trim();
-          }
-        }
-      }
+      const fm = parseFrontmatter(mdContent);
+      // 保留原有优先级语义：skill.json 的值优先于 SKILL.md
+      if (fm.name && !metadata.name) metadata.name = fm.name;
+      if (fm.description && !metadata.description) metadata.description = fm.description;
+      if (fm.version && metadata.version === '1.0.0') metadata.version = fm.version;
+      if (fm.category && !metadata.category) metadata.category = fm.category;
     } catch (err) {
       console.warn(`[WARN] 解析 ${skillMdPath} 失败：${err.message}`);
     }

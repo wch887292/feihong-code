@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "generatedAt": "2026-12-01T14:56:21.761Z",
+  "generatedAt": "2026-12-08T13:17:18.926Z",
   "skills": [
     {
       "id": "01_AI获客线索雷达",
@@ -398,7 +398,7 @@
       "id": "去AI味英文版（humanizer）",
       "name": "去AI味英文版（humanizer）",
       "version": "2.1.1",
-      "description": "|",
+      "description": "Remove signs of AI-generated writing from text. Use when editing or reviewing\ntext to make it sound more natural and human-written. Based on Wikipedia's\ncomprehensive \"Signs of AI writing\" guide. Detects and fixes patterns including:\ninflated symbolism, promotional language, superficial -ing analyses, vague\nattributions, em dash overuse, rule of three, AI vocabulary words, negative\nparallelisms, and excessive conjunctive phrases.",
       "permissions": []
     },
     {
@@ -579,22 +579,22 @@
     {
       "id": "ab-testing",
       "name": "ab-testing",
-      "version": "1.0.0",
-      "description": "",
+      "version": "2.0.1",
+      "description": "When the user wants to plan, design, or implement an A/B test or experiment, or build a growth experimentation program. Also use when the user mentions \"A/B test,\" \"split test,\" \"experiment,\" \"test this change,\" \"variant copy,\" \"multivariate test,\" \"hypothesis,\" \"should I test this,\" \"which version is better,\" \"test two versions,\" \"statistical significance,\" \"how long should I run this test,\" \"growth experiments,\" \"experiment velocity,\" \"experiment backlog,\" \"ICE score,\" \"experimentation program,\" or \"experiment playbook.\" Use this whenever someone is comparing two approaches and wants to measure which performs better, or when they want to build a systematic experimentation practice. For tracking implementation, see analytics. For page-level conversion optimization, see cro.",
       "permissions": []
     },
     {
       "id": "ad-creative",
       "name": "ad-creative",
-      "version": "1.0.0",
-      "description": "",
+      "version": "2.10.0",
+      "description": "\"When the user wants to generate, iterate, or scale ad creative — headlines, descriptions, primary text, or full ad variations — for any paid advertising platform. Also use when the user mentions 'ad copy variations,' 'ad creative,' 'generate headlines,' 'RSA headlines,' 'bulk ad copy,' 'ad iterations,' 'creative testing,' 'write me some ads,' 'Facebook ad copy,' 'Google ad headlines,' 'LinkedIn ad text,' 'static ads,' 'ad templates,' 'iMessage ad,' 'chat reveal ad,' 'ChatGPT ad,' 'Apple Notes ad,' 'AirDrop ad,' 'creative strategy,' 'creative roadmap,' 'creative retro,' 'hook writing,' 'creative review page,' 'present ad creative for approval,' 'motion video ad,' 'faceless video ad,' 'UGC ad,' 'greenscreen ad,' 'TikTok/Reels ad format,' 'which ad format to make,' 'Meta ad format tier list,' or 'creative format taxonomy.' Use it to produce or iterate ad copy at scale. Copy avoids AI tells like 'it's not X, it's Y' reveals. For campaign strategy and targeting, see ads. For landing page copy, see copywriting.\"",
       "permissions": []
     },
     {
       "id": "ads",
       "name": "ads",
-      "version": "1.0.0",
-      "description": "",
+      "version": "2.4.6",
+      "description": "\"When the user wants help with paid advertising campaigns on Google Ads, Meta (Facebook/Instagram), LinkedIn, Twitter/X, or other ad platforms. Also use when the user mentions 'PPC,' 'paid media,' 'ROAS,' 'CPA,' 'ad campaign,' 'retargeting,' 'audience targeting,' 'Google Ads,' 'Facebook ads,' 'LinkedIn ads,' 'ad budget,' 'cost per click,' 'ad spend,' 'should I run ads,' 'ABM,' 'account-based marketing,' 'B2B ads,' 'lead quality,' 'negative keywords,' 'Performance Max,' 'thought leader ads,' 'when should I kill an ad,' 'search terms report,' 'wasted spend,' or 'is this campaign working.' Use this for campaign strategy, audience targeting, bidding, and optimization. For bulk ad creative generation and iteration, see ad-creative. For landing page optimization, see cro. For outbound to target accounts, see cold-email.\"",
       "permissions": []
     },
     {
@@ -628,8 +628,8 @@
     {
       "id": "ai-seo",
       "name": "ai-seo",
-      "version": "1.0.0",
-      "description": "",
+      "version": "2.7.6",
+      "description": "\"When the user wants to optimize content for AI search engines, get cited by LLMs, or appear in AI-generated answers. Also use when the user mentions 'AI SEO,' 'AEO,' 'GEO,' 'LLMO,' 'answer engine optimization,' 'generative engine optimization,' 'LLM optimization,' 'AI Overviews,' 'optimize for ChatGPT,' 'optimize for Perplexity,' 'AI citations,' 'AI visibility,' 'zero-click search,' 'how do I show up in AI answers,' 'LLM mentions,' 'optimize for Claude/Gemini,' 'llms.txt,' 'llms-full.txt,' 'OKF,' 'Open Knowledge Format,' 'knowledge bundle,' 'agent-readable site,' 'agent readiness,' 'is my site agent-ready,' 'WebMCP,' 'do listicles still work for AI,' 'ChatGPT stopped citing comparison pages,' 'how do LLMs see our brand,' 'LinkedIn for AEO,' or 'AI citation format shift.' Use this whenever someone wants their content to be cited or surfaced by AI assistants and AI search engines. For traditional technical and on-page SEO audits, see seo-audit. For structured data implementation, see schema.\"",
       "permissions": []
     },
     {
@@ -649,8 +649,8 @@
     {
       "id": "analytics",
       "name": "analytics",
-      "version": "1.0.0",
-      "description": "",
+      "version": "2.0.3",
+      "description": "When the user wants to set up, improve, or audit analytics tracking and measurement. Also use when the user mentions \"set up tracking,\" \"GA4,\" \"Google Analytics,\" \"conversion tracking,\" \"event tracking,\" \"UTM parameters,\" \"tag manager,\" \"GTM,\" \"analytics implementation,\" \"tracking plan,\" \"how do I measure this,\" \"track conversions,\" \"Mixpanel,\" \"Segment,\" \"are my events firing,\" or \"analytics isn't working.\" Use this whenever someone asks how to know if something is working or wants to measure marketing results. For choosing attribution models, comparing multi-touch/MMM/incrementality, or reconciling conflicting numbers across tools, see attribution. For A/B test measurement, see ab-testing.",
       "permissions": []
     },
     {
@@ -677,15 +677,15 @@
     {
       "id": "aso",
       "name": "aso",
-      "version": "1.0.0",
-      "description": "",
+      "version": "2.0.2",
+      "description": "\"When the user wants to audit or optimize an App Store or Google Play listing. Also use when the user mentions 'ASO audit,' 'app store optimization,' 'optimize my app listing,' 'improve app visibility,' 'app store ranking,' 'audit my listing,' 'why aren't people downloading my app,' 'improve my app conversion,' 'keyword optimization for app,' or 'compare my app to competitors.' Use when the user shares an App Store or Google Play URL and wants to improve it.\"",
       "permissions": []
     },
     {
       "id": "attribution",
       "name": "attribution",
-      "version": "1.0.0",
-      "description": "",
+      "version": "1.1.4",
+      "description": "When the user wants to figure out which marketing actually drives conversions and revenue, choose or interpret an attribution model, or reconcile conflicting numbers across tools. Also use when the user mentions \"attribution,\" \"attribution model,\" \"first-touch vs last-touch,\" \"multi-touch,\" \"which channel drives revenue,\" \"what's my real CAC,\" \"my dashboards disagree,\" \"Google/Meta says X but GA says Y,\" \"media mix model,\" \"MMM,\" \"incrementality,\" \"geo lift,\" \"holdout test,\" \"how did you hear about us,\" \"self-reported attribution,\" \"dark social,\" or wants to instrument attribution themselves — \"stitch my bookings to their source,\" \"SavvyCal/Calendly attribution,\" \"close the identify gap,\" \"track conversions on a third-party domain,\" \"first-party / self-hosted attribution.\" For event tracking setup and UTMs, see analytics. For ad-platform pixels/CAPI, see ads. For pipeline and CRM revenue reporting, see revops. For the AI-search attribution blind spot, see ai-seo.",
       "permissions": []
     },
     {
@@ -727,14 +727,7 @@
       "id": "build-personal-skill",
       "name": "build-personal-skill",
       "version": "1.0.0",
-      "description": "",
-      "permissions": []
-    },
-    {
-      "id": "cad-viewer",
-      "name": "cad-viewer",
-      "version": "1.0.0",
-      "description": "",
+      "description": "\"创建专属 Skill：基于用户自己的课堂与对话历史，用证据驱动方式创建可复用的个人\\\"做课\\\"Skill。用户要求总结、分析、学习自己过去的做课记录并生成专属/独占/可复用 Skill 时启用，例如\\\"总结我的做课记录，给我做个专属 Skill\\\"\\\"从我过去的课程和对话里提炼一个个人技能\\\"。 【EN】 Evidence-based creation of a reusable personal course-making Skill from the user's own classroom and chat history. Use when the user asks to summarize, analyze, or learn from their past course-making records/history and create a personal, exclusive, or reusable Skill, such as “总结我的做课记录，给我做个专属 Skill” or “从我过去的课程和对话里提炼一个个人技能”.\"",
       "permissions": []
     },
     {
@@ -748,7 +741,7 @@
       "id": "change-impact",
       "name": "change-impact",
       "version": "1.0.0",
-      "description": ">-",
+      "description": "Perform evidence-backed impact analysis before changing code, data, interfaces, or governance documents, then compare the planned impact with the actual diff after implementation. Covers call paths, data and schema, API contracts, tests, documentation, ADRs, deployment, migration, and rollback. Use for cross-module or high-risk changes, database migrations, authentication, public interfaces, blast-radius questions, pre-change checks, and post-implementation alignment.",
       "permissions": []
     },
     {
@@ -761,15 +754,15 @@
     {
       "id": "churn-prevention",
       "name": "churn-prevention",
-      "version": "1.0.0",
-      "description": "",
+      "version": "2.0.2",
+      "description": "\"When the user wants to reduce churn, build cancellation flows, set up save offers, recover failed payments, or implement retention strategies. Also use when the user mentions 'churn,' 'cancel flow,' 'offboarding,' 'save offer,' 'dunning,' 'failed payment recovery,' 'win-back,' 'retention,' 'exit survey,' 'pause subscription,' 'involuntary churn,' 'people keep canceling,' 'churn rate is too high,' 'how do I keep users,' or 'customers are leaving.' Use this whenever someone is losing subscribers or wants to build systems to prevent it. For post-cancel win-back email sequences, see emails. For in-app upgrade paywalls, see paywalls.\"",
       "permissions": []
     },
     {
       "id": "claude-api",
       "name": "claude-api",
       "version": "1.0.0",
-      "description": "",
+      "description": "Reference for the Claude API / Anthropic SDK — model ids, pricing, params, streaming, tool use, MCP, agents, caching, token counting, model migration.\nTRIGGER — read BEFORE opening the target file; don't skip because it \"looks like a one-liner\" — whenever: the prompt names Claude/Anthropic in any form (Claude, Anthropic, Fable, Opus, Sonnet, Haiku, `anthropic`, `@anthropic-ai`, `claude-*`, `us.anthropic.*`, `[1m]`); the user asks about an LLM (pricing/model choice/limits/caching) — never answer from memory; OR the task is LLM-shaped with provider unstated (agent/MCP/tool-definition/multi-agent/RAG/LLM-judge/computer-use; generate/summarize/extract/classify/rewrite/converse over NL; debugging refusals/cutoffs/streaming/tool-calls/tokens).\nSKIP only when another provider is being worked on (overrides all triggers): OpenAI/GPT/Gemini/Llama/Mistral/Cohere/Ollama named in the query; OR `grep -rE 'openai|langchain_openai|google.generativeai|genai|mistralai|cohere|ollama'` over the project hits (run this grep FIRST if no provider named — don't Read the file).",
       "permissions": []
     },
     {
@@ -789,15 +782,15 @@
     {
       "id": "co-marketing",
       "name": "co-marketing",
-      "version": "1.0.0",
-      "description": "",
+      "version": "2.0.2",
+      "description": "\"When the user wants to find co-marketing partners, plan joint campaigns, or brainstorm partnership opportunities. Use when the user says 'co-marketing,' 'partner marketing,' 'joint campaign,' 'who should we partner with,' 'integration marketing,' 'cross-promotion,' 'collaborate with another company,' 'partnership ideas,' or 'co-brand.' For customer referral programs, see referrals. For launch-specific partnerships, see launch.\"",
       "permissions": []
     },
     {
       "id": "code-review",
       "name": "code-review",
       "version": "1.0.0",
-      "description": "",
+      "description": "\"对指定文件/改动进行系统代码审查：定位缺陷、安全问题、可维护性问题，输出分级问题清单。\"",
       "permissions": []
     },
     {
@@ -824,15 +817,15 @@
     {
       "id": "cold-email",
       "name": "cold-email",
-      "version": "1.0.0",
-      "description": "",
+      "version": "2.2.0",
+      "description": "Write and run B2B cold outbound that gets replies, from cold emails and follow-ups to sending setup, LinkedIn, multichannel cadences, and reply handling. Use when the user mentions \"cold email,\" \"cold outreach,\" \"outbound,\" \"prospecting email,\" \"SDR emails,\" \"follow-up sequence,\" \"nobody's replying,\" \"email deliverability,\" \"sending domains,\" \"warm up inboxes,\" \"LinkedIn outreach,\" \"connection request message,\" \"multichannel sequence,\" \"cadence,\" \"cold call,\" \"voicemail,\" \"handle replies,\" \"AI SDR,\" \"teardown outreach,\" or \"product-led outbound.\" Send from secondary domains, verify lists first, turn off open tracking, and stop every channel when a prospect replies. Copy avoids AI tells like 'it's not X, it's Y' reveals. For building the list and account research, see prospecting. For lifecycle email, see emails. For call scripts and sales collateral, see sales-enablement.",
       "permissions": []
     },
     {
       "id": "community-marketing",
       "name": "community-marketing",
-      "version": "1.0.0",
-      "description": "",
+      "version": "2.0.1",
+      "description": "\"Build and leverage online communities to drive product growth and brand loyalty. Use when the user wants to create a community strategy, grow a Discord or Slack community, manage a forum or subreddit, build brand advocates, increase word-of-mouth, drive community-led growth, engage users post-signup, or turn customers into evangelists. Trigger phrases: \\\"build a community,\\\" \\\"community strategy,\\\" \\\"Discord community,\\\" \\\"Slack community,\\\" \\\"community-led growth,\\\" \\\"brand advocates,\\\" \\\"user community,\\\" \\\"forum strategy,\\\" \\\"community engagement,\\\" \\\"grow our community,\\\" \\\"ambassador program,\\\" \\\"community flywheel.\\\"\"",
       "permissions": []
     },
     {
@@ -845,15 +838,15 @@
     {
       "id": "competitor-profiling",
       "name": "competitor-profiling",
-      "version": "1.0.0",
-      "description": "",
+      "version": "2.1.3",
+      "description": "\"When the user wants to research, profile, or analyze competitors from their URLs. Also use when the user mentions 'competitor profile,' 'competitor research,' 'competitor analysis,' 'profile this competitor,' 'analyze competitor,' 'competitive intelligence,' 'competitor deep dive,' 'who are my competitors,' 'competitor landscape,' 'competitor dossier,' 'competitive audit,' or 'research these competitors.' Input is a list of competitor URLs. Output is structured competitor profile markdown files. For creating comparison/alternative pages from profiles, see competitors. For sales-specific battle cards, see sales-enablement. For researching accounts you're selling to, see prospecting.\"",
       "permissions": []
     },
     {
       "id": "competitors",
       "name": "competitors",
-      "version": "1.0.0",
-      "description": "",
+      "version": "2.3.0",
+      "description": "\"When the user wants to create competitor comparison or alternative pages for SEO and buyer-facing use. Also use when the user mentions 'alternative page,' 'vs page,' 'competitor comparison,' 'comparison page,' '[Product] vs [Product],' '[Product] alternative,' 'competitive landing pages,' 'how do we compare to X,' 'competitor teardown,' 'audit our competitor pages,' 'are our comparison pages out of date,' or 'competitive asset audit.' Use this for any content that positions your product against competitors. Covers four formats: singular alternative, plural alternatives, you vs competitor, and competitor vs competitor. For auditing existing claims (not researching competitors from scratch, which is competitor-profiling; not technical SEO on these pages, which is seo-audit), use the asset audit here. For internal battle cards and sales-specific competitor docs, see sales-enablement.\"",
       "permissions": []
     },
     {
@@ -880,64 +873,64 @@
     {
       "id": "content-strategy",
       "name": "content-strategy",
-      "version": "1.0.0",
-      "description": "",
+      "version": "2.1.3",
+      "description": "When the user wants to plan a content strategy, decide what content to create, or figure out what topics to cover. Also use when the user mentions \"content strategy,\" \"what should I write about,\" \"content ideas,\" \"blog strategy,\" \"topic clusters,\" \"content planning,\" \"editorial calendar,\" \"content marketing,\" \"content roadmap,\" \"what content should I create,\" \"blog topics,\" \"content pillars,\" or \"I don't know what to write.\" Use this whenever someone needs help deciding what content to produce, not just writing it. For writing individual pieces, see copywriting. For SEO-specific audits, see seo-audit. For social media content specifically, see social.",
       "permissions": []
     },
     {
       "id": "context-and-decisions",
       "name": "context-and-decisions",
       "version": "1.0.0",
-      "description": ">-",
+      "description": "Govern stable domain context with a narrowly scoped CONTEXT.md when needed, and route hard-to-reverse decisions to ECC's existing architecture-decision-records skill. Use when domain terms require repeated explanation, one term has multiple meanings, unclear language causes module-boundary mistakes, or domain semantics must remain separate from architecture decisions.",
       "permissions": []
     },
     {
       "id": "copy-editing",
       "name": "copy-editing",
-      "version": "1.0.0",
-      "description": "",
+      "version": "2.1.1",
+      "description": "\"When the user wants to edit, review, or improve existing marketing copy, or refresh outdated content. Also use when the user mentions 'edit this copy,' 'review my copy,' 'copy feedback,' 'proofread,' 'polish this,' 'make this better,' 'copy sweep,' 'tighten this up,' 'this reads awkwardly,' 'clean up this text,' 'too wordy,' 'sharpen the messaging,' 'refresh this content,' 'update this page,' 'this content is outdated,' or 'content audit,' 'this sounds like AI,' 'AI slop,' 'de-slop this,' or 'make it sound human.' Use this when the user already has copy and wants it improved or refreshed rather than rewritten from scratch. Every edit removes AI tells such as 'it's not X, it's Y' reveals, 'no X, no Y, no Z' lists, and sentences that trail into extra comma clauses. For writing new copy, see copywriting.\"",
       "permissions": []
     },
     {
       "id": "copywriting",
       "name": "copywriting",
-      "version": "1.0.0",
-      "description": "",
+      "version": "2.1.0",
+      "description": "When the user wants to write, rewrite, or improve marketing copy for any page, including homepage, landing pages, pricing pages, feature pages, about pages, or product pages. Also use when the user says \"write copy for,\" \"improve this copy,\" \"rewrite this page,\" \"marketing copy,\" \"headline help,\" \"CTA copy,\" \"value proposition,\" \"tagline,\" \"subheadline,\" \"hero section copy,\" \"above the fold,\" \"this copy is weak,\" \"make this more compelling,\" \"this sounds like AI,\" \"AI slop,\" \"make it sound human,\" or \"help me describe my product.\" Use this whenever someone is working on website text that needs to persuade or convert. Drafts never use AI tells like \"it's not X, it's Y\" reveals, \"no X, no Y, no Z\" lists, or sentences that trail into extra comma clauses. For email copy, see emails. For popup copy, see popups. For editing existing copy, see copy-editing. For the offer underneath the copy (bonuses, guarantees, value framing), see offers.",
       "permissions": []
     },
     {
       "id": "cro",
       "name": "cro",
-      "version": "1.0.0",
-      "description": "",
+      "version": "2.0.3",
+      "description": "\"When the user wants to optimize, improve, or increase conversions on any marketing page or form — including homepage, landing pages, pricing pages, feature pages, lead capture forms, or contact forms. Also use when the user says 'CRO,' 'conversion rate optimization,' 'this page isn't converting,' 'improve conversions,' 'why isn't this page working,' 'my landing page sucks,' 'form abandonment,' 'nobody's converting,' 'low conversion rate,' or 'this page needs work.' Use this even if the user just shares a URL and asks for feedback. For signup/registration flows, see signup. For post-signup activation, see onboarding. For popups/modals, see popups.\"",
       "permissions": []
     },
     {
       "id": "customer-research",
       "name": "customer-research",
-      "version": "1.0.0",
-      "description": "",
+      "version": "2.0.4",
+      "description": "When the user wants to conduct, analyze, or synthesize customer research. Use when the user mentions \"customer research,\" \"ICP research,\" \"talk to customers,\" \"analyze transcripts,\" \"customer interviews,\" \"survey analysis,\" \"support ticket analysis,\" \"voice of customer,\" \"VOC,\" \"build personas,\" \"customer personas,\" \"jobs to be done,\" \"JTBD,\" \"what do customers say,\" \"what are customers struggling with,\" \"Reddit mining,\" \"G2 reviews,\" \"review mining,\" \"digital watering holes,\" \"community research,\" \"forum research,\" \"competitor reviews,\" \"customer sentiment,\" \"PMF survey,\" \"product/market fit survey,\" \"customer interview questions,\" \"interview outreach,\" \"Sales Safari,\" or \"find out why customers churn/convert/buy.\" Use for analyzing existing research assets, mining online sources, AND running primary research (interviews and surveys). For writing copy informed by research, see copywriting. For acting on research to improve pages, see cro.",
       "permissions": []
     },
     {
       "id": "deep-research",
       "name": "deep-research",
       "version": "1.0.0",
-      "description": "",
+      "description": "\"深度调研：用于制作依赖最新/外部可验证事实的课程或内容（近期事件、市场或政策数据、产品与版本细节、科学进展、具名案例）。先调研、后生成，维护\\\"主张→来源\\\"账本，所有数据可溯源。当用户需要基于实时事实、外部可核查资料、行业报告/白皮书时启用；不适用于仅靠既有常识的 timeless 主题。 【EN】 Courses whose content rests on current, external or real-world facts that must be verified against live sources before being taught — recent events, market or policy data, product and version specifics, scientific developments, named cases. Researches the topic first, keeps a claim-to-source ledger, and grounds the outline and every page in what was actually fetched. Use when the request depends on up-to-date or externally checkable facts; not for timeless textbook topics that stand on established knowledge alone.\"",
       "permissions": []
     },
     {
       "id": "defensive-ai-tool-analysis",
       "name": "defensive-ai-tool-analysis",
       "version": "1.0.0",
-      "description": "",
+      "description": "\"对开源/在野的进攻性、双用途 AI 安全工具（自主渗透智能体、AI 红队框架等，如 ARTEX）做防御视角架构拆解、威胁建模、IOC 提取与加固对策。当用户给出某款攻防类/渗透类/红队类 AI 工具的项目地址、仓库或 Demo，要求分析架构、研判防御抓手或产出防御视角简报时使用。\"",
       "permissions": []
     },
     {
       "id": "dependency-upgrade",
       "name": "dependency-upgrade",
       "version": "1.0.0",
-      "description": "",
+      "description": "\"检查依赖版本、升级风险与兼容性，生成安全升级方案。\"",
       "permissions": []
     },
     {
@@ -957,8 +950,8 @@
     {
       "id": "directory-submissions",
       "name": "directory-submissions",
-      "version": "1.0.0",
-      "description": "",
+      "version": "2.1.1",
+      "description": "When the user wants to submit their product to startup, SaaS, AI, agent, MCP, no-code, or review directories for backlinks, domain rating, and discovery. Also use when the user mentions \"directory submissions,\" \"submit to directories,\" \"backlinks from directories,\" \"list my product,\" \"submit to Product Hunt,\" \"BetaList,\" \"TAAFT,\" \"Futurepedia,\" \"G2 listing,\" \"Capterra listing,\" \"AlternativeTo,\" \"SaaSHub,\" \"AI directories,\" \"MCP registry,\" \"publish my MCP server,\" \"awesome list,\" \"llms.txt directory,\" \"Claude plugin directory,\" \"agent directory,\" \"dofollow backlinks,\" \"launch directories,\" or \"directory tracker.\" Use this whenever someone is planning the directory layer of a product launch or an ongoing backlink campaign. For the broader launch moment, see launch. For programmatic SEO pages that should live behind these backlinks, see programmatic-seo. For AI citation optimization, see ai-seo.",
       "permissions": []
     },
     {
@@ -979,7 +972,7 @@
       "id": "doc-gen",
       "name": "doc-gen",
       "version": "1.0.0",
-      "description": "",
+      "description": "\"为代码生成文档：模块说明、函数注释、README、CHANGELOG。\"",
       "permissions": []
     },
     {
@@ -1027,8 +1020,8 @@
     {
       "id": "emails",
       "name": "emails",
-      "version": "1.0.0",
-      "description": "",
+      "version": "2.1.3",
+      "description": "When the user wants to create or optimize an email sequence, drip campaign, automated email flow, or lifecycle email program. Also use when the user mentions \"email sequence,\" \"drip campaign,\" \"nurture sequence,\" \"onboarding emails,\" \"welcome sequence,\" \"re-engagement emails,\" \"email automation,\" \"lifecycle emails,\" \"trigger-based emails,\" \"email funnel,\" \"email workflow,\" \"what emails should I send,\" \"welcome series,\" or \"email cadence.\" Use this for any multi-email automated flow. Emails avoid AI tells like 'it's not X, it's Y' reveals, 'no X, no Y, no Z' lists, and fake 'Re:' subject lines. For cold outreach and outbound sequences, see cold-email. For in-app onboarding, see onboarding.",
       "permissions": []
     },
     {
@@ -1041,19 +1034,20 @@
     {
       "id": "esp8266-hardware",
       "name": "ESP8266 硬件开发助手",
-      "version": "1.0.0",
+      "version": "\"1.0.0\"",
       "description": "协助 ESP8266 嵌入式开发，提供固件编写、电路设计、调试指导",
       "permissions": [
         "read",
         "write",
         "execute"
-      ]
+      ],
+      "category": "\"hardware\""
     },
     {
       "id": "events",
       "name": "events",
       "version": "1.0.0",
-      "description": "",
+      "description": "\"When the user wants to plan, run, sponsor, speak at, or get pipeline from events — webinars, conferences, trade shows, meetups, dinners, workshops, virtual summits, or user conferences. Also use when the user mentions 'event marketing,' 'field marketing,' 'run a webinar,' 'webinar funnel,' 'show-up rate,' 'should we sponsor,' 'sponsor a conference,' 'trade show booth,' 'booth strategy,' 'event ROI,' 'badge scans,' 'event follow-up,' 'speaking slot,' 'CFP,' 'conference talk,' 'host a dinner,' 'user conference,' or 'virtual summit.' Covers all four roles: hosting, sponsoring/exhibiting, speaking, and attending. For product launch moments, see launch. For the partnership side of joint webinars, see co-marketing. For ongoing community programs, see community-marketing. For podcast appearances, see public-relations. For the email sequences themselves, see emails.\"",
       "permissions": []
     },
     {
@@ -1067,7 +1061,7 @@
       "id": "fact-check",
       "name": "fact-check",
       "version": "1.0.0",
-      "description": "",
+      "description": "\"事实核查：在创作或审阅课程/内容时提升事实可靠性，核查事实性/知识性错误、降低幻觉。用户要求事实核查、验证准确性、做可靠课程，或提到事实性错误、知识性错误、专业知识准确性、可靠性时启用；创作中于交付前检查成品页，对既有内容返回带证据的报告并让用户选择修复项。不用于语法、风格或版式。当实时证据是课程主体时可配合 deep-research。 【EN】 Improve factual reliability while creating or reviewing a course or supplied content. Use when the user asks to fact-check, verify accuracy, reduce hallucinations, make a reliable course, or mentions 事实性错误、知识性错误、专业知识准确性、可靠性. During creation, checks the completed pages before delivery; on existing content, returns a short evidence-backed report and lets the user choose what to fix. Not for grammar, style, or layout. Combine with deep-research when current evidence is the course's main subject.\"",
       "permissions": []
     },
     {
@@ -1080,8 +1074,8 @@
     {
       "id": "free-tools",
       "name": "free-tools",
-      "version": "1.0.0",
-      "description": "",
+      "version": "2.0.1",
+      "description": "When the user wants to plan, evaluate, or build a free tool for marketing purposes — lead generation, SEO value, or brand awareness. Also use when the user mentions \"engineering as marketing,\" \"free tool,\" \"marketing tool,\" \"calculator,\" \"generator,\" \"interactive tool,\" \"lead gen tool,\" \"build a tool for leads,\" \"free resource,\" \"ROI calculator,\" \"grader tool,\" \"audit tool,\" \"should I build a free tool,\" or \"tools for lead gen.\" Use this whenever someone wants to build something useful and give it away to attract leads or earn links. For downloadable content lead magnets (ebooks, checklists, templates), see lead-magnets.",
       "permissions": []
     },
     {
@@ -1095,7 +1089,7 @@
       "id": "frontend-dev",
       "name": "frontend-dev",
       "version": "\"1.0.0\"",
-      "description": "|",
+      "description": "Full-stack frontend development combining premium UI design, cinematic animations,\nAI-generated media assets, persuasive copywriting, and visual art. Builds complete,\nvisually striking web pages with real media, advanced motion, and compelling copy.\nUse when: building landing pages, marketing sites, product pages, dashboards,\ngenerating media assets (image/video/audio/music), writing conversion copy,\ncreating generative art, or implementing cinematic scroll animations.",
       "permissions": [],
       "category": "frontend"
     },
@@ -1117,7 +1111,7 @@
       "id": "fullstack-dev",
       "name": "fullstack-dev",
       "version": "\"1.0.0\"",
-      "description": "|",
+      "description": "Full-stack backend architecture and frontend-backend integration guide.\nTRIGGER when: building a full-stack app, creating REST API with frontend, scaffolding backend service,\nbuilding todo app, building CRUD app, building real-time app, building chat app,\nExpress + React, Next.js API, Node.js backend, Python backend, Go backend,\ndesigning service layers, implementing error handling, managing config/auth,\nsetting up API clients, implementing auth flows, handling file uploads,\nadding real-time features (SSE/WebSocket), hardening for production.\nDO NOT TRIGGER when: pure frontend UI work, pure CSS/styling, database schema only.",
       "permissions": [],
       "category": "full-stack"
     },
@@ -1125,14 +1119,14 @@
       "id": "geo-faq-deploy",
       "name": "geo-faq-deploy",
       "version": "1.0.0",
-      "description": "",
+      "description": "批量生成 FAQ 问答页面并部署到 klai.top，打通 GEO 投喂三通道（sitemap / llms.txt / IndexNow）。触发词：FAQ 批量生成、FAQ 部署、GEO 投喂、问答页、sitemap 更新、llms.txt 更新、IndexNow 推送。",
       "permissions": []
     },
     {
       "id": "git-flow",
       "name": "git-flow",
       "version": "1.0.0",
-      "description": "",
+      "description": "\"Git 提交规范、分支管理、rebase/合并、冲突解决的操作指引。\"",
       "permissions": []
     },
     {
@@ -1146,21 +1140,21 @@
       "id": "goal",
       "name": "goal",
       "version": "1.0.0",
-      "description": "",
+      "description": "把高层目标分解为可跟踪的子目标并保存为本地目标文件，支持后续查询进度。触发词：目标、goal、里程碑、跟踪进度。",
       "permissions": []
     },
     {
       "id": "grill",
       "name": "grill",
       "version": "1.0.0",
-      "description": "",
+      "description": "红队式代码审查（只读）：对指定路径/文件做安全与质量审查，输出问题清单与严重级别。触发词：审查、review、红队、安全审计、grill。",
       "permissions": []
     },
     {
       "id": "image",
       "name": "image",
-      "version": "1.0.0",
-      "description": "",
+      "version": "2.0.2",
+      "description": "\"When the user wants to create, generate, edit, or optimize images for marketing — blog heroes, social graphics, product mockups, profile banners, listing visuals, or brand assets. Also use when the user mentions 'AI image generation,' 'generate an image,' 'create a graphic,' 'product mockup,' 'hero image,' 'social media graphic,' 'banner image,' 'cover photo,' 'profile banner,' 'listing screenshot,' 'Flux,' 'Flux Kontext,' 'Midjourney,' 'DALL-E,' 'GPT Image,' 'ChatGPT Images,' 'Ideogram,' 'Gemini image,' 'Nano Banana,' 'Recraft,' 'Stable Diffusion,' 'Canva,' 'Figma,' 'image optimization,' 'compress images,' 'WebP,' or 'OG image.' Use this for general-purpose marketing image creation and optimization. For paid ad image creative and platform-specific ad specs, see ad-creative. For video production, see video.\"",
       "permissions": []
     },
     {
@@ -1171,17 +1165,10 @@
       "permissions": []
     },
     {
-      "id": "image-processing-app",
-      "name": "image-processing-app",
-      "version": "1.0.0",
-      "description": "",
-      "permissions": []
-    },
-    {
       "id": "influencer-marketing",
       "name": "influencer-marketing",
-      "version": "1.0.0",
-      "description": "",
+      "version": "1.1.2",
+      "description": "\"When the user wants to run influencer, creator, or ambassador partnerships to promote their product — finding and vetting partners, structuring deals, briefing creators, disclosure compliance, and measuring ROI. Also use when the user mentions 'influencer marketing,' 'creator partnerships,' 'sponsorships,' 'YouTube sponsorships,' 'podcast sponsorships,' 'brand ambassador,' 'ambassador program,' 'creator program,' 'UGC creators,' 'tech UGC,' 'UGC creator program,' 'creator network,' 'B2B influencers,' 'thought leader ads,' 'gifting,' 'product seeding,' 'whitelisting creator content,' 'how much to pay an influencer,' or 'FTC disclosure.' For affiliate/referral payout mechanics, see referrals. For community-led advocacy, see community-marketing. For turning creator content into paid ads, see ad-creative.\"",
       "permissions": []
     },
     {
@@ -1201,15 +1188,15 @@
     {
       "id": "launch",
       "name": "launch",
-      "version": "1.0.0",
-      "description": "",
+      "version": "2.2.0",
+      "description": "\"When the user wants to plan a product launch, feature announcement, or release strategy. Also use when the user mentions 'launch,' 'Product Hunt,' 'feature release,' 'announcement,' 'go-to-market,' 'beta launch,' 'early access,' 'waitlist,' 'product update,' 'how do I launch this,' 'site launch,' 'go live,' 'pre-launch QA,' 'launch checklist,' 'GTM plan,' 'we're about to ship,' 'changelog,' 'release notes,' or 'what did we ship this week.' Use this whenever someone is preparing to release something publicly. For ongoing marketing after launch, see marketing-ideas. For the offer being launched (bonuses, guarantees, scarcity, naming), see offers.\"",
       "permissions": []
     },
     {
       "id": "lead-magnets",
       "name": "lead-magnets",
-      "version": "1.0.0",
-      "description": "",
+      "version": "2.1.0",
+      "description": "When the user wants to create, plan, or optimize a lead magnet for email capture or lead generation. Also use when the user mentions \"lead magnet,\" \"gated content,\" \"content upgrade,\" \"downloadable,\" \"ebook,\" \"cheat sheet,\" \"checklist,\" \"template download,\" \"opt-in,\" \"freebie,\" \"PDF download,\" \"resource library,\" \"content offer,\" \"email capture content,\" \"Notion template,\" \"spreadsheet template,\" \"what should I give away for emails,\" \"course as a skill,\" or \"package our content as an agent skill.\" Use this for planning what to create and how to distribute it. For interactive tools as lead magnets, see free-tools. For writing the actual content, see copywriting. For the email sequence after capture, see emails.",
       "permissions": []
     },
     {
@@ -1223,84 +1210,84 @@
       "id": "lecture-style",
       "name": "lecture-style",
       "version": "1.0.0",
-      "description": "",
+      "description": "\"大师讲授：大师课式连续讲解，由幻灯片支撑，页面信息密集，旁白长且跨多个真实案例论证，检查点稀少而刻意。用户要\\\"大师课\\\"\\\"系统讲解\\\"\\\"讲透\\\"或任何以理解为目标（而非练习）的主题，或点名此风格时启用。不用于动手实训（那是 workshop-style），也不用于以操作机制为核心的课（那是 deep-interactive）。 【EN】 Masterclass lecturing — one continuous explanation carried by slides, with dense pages, long narration that builds an argument across several real cases, and checkpoints that are rare and deliberate. Use when the ask is a lecture, a masterclass, a systematic walkthrough of a subject, 「大师课」「系统讲解」「讲透」, or any topic whose payoff is understanding rather than practice; also use when the user names this style. Not for hands-on training (that is `workshop-style`) and not for a course whose point is manipulating a mechanism (that is `deep-interactive`).\"",
       "permissions": []
     },
     {
       "id": "make-api-shell-connection-workflow",
       "name": "make-api-shell-connection-workflow",
-      "version": "1.0.0",
-      "description": "",
+      "version": "\"0.3.0\" # x-release-please-version",
+      "description": "This skill should be used when Claude needs to build or reuse a reusable Make API-call shell by discovering the correct app-specific Make an API Call module, resolving or requesting the right connection, explicitly setting the scenario interface, running the scenario, and using that shell as the retrieval transport for email, CRM, tickets, and similar SaaS systems.",
       "permissions": []
     },
     {
       "id": "make-e2b-code-execution",
       "name": "make-e2b-code-execution",
-      "version": "1.0.0",
-      "description": "",
+      "version": "\"0.2.1\" # x-release-please-version",
+      "description": "Use this skill when an agent needs to write reusable code, store it under the configured Hermes Code folder, run it directly through local code execution, or host it behind a Make-managed E2B Code Shell scenario. Use for tool-building, generated business automation scripts, and nested flows where hosted code calls Make API shell scenarios for SaaS access without receiving raw OAuth, Make, or E2B secrets.",
       "permissions": []
     },
     {
       "id": "make-mcp-reference",
       "name": "make-mcp-reference",
-      "version": "1.0.0",
-      "description": "",
+      "version": "\"0.1.7\" # x-release-please-version",
+      "description": "This skill should be used when the user asks about \"Make MCP server\", \"Make MCP tools\", \"MCP token\", \"Make OAuth\", \"scenario as tool\", \"MCP scopes\", \"Make API access\", \"connect Make to Claude\", \"scenario not appearing\", \"MCP timeout\", \"MCP connection refused\", or discusses configuring, troubleshooting, or understanding the Make.com MCP server integration. Provides technical reference for connection methods, scopes, access control, and troubleshooting.",
       "permissions": []
     },
     {
       "id": "make-module-configuring",
       "name": "make-module-configuring",
-      "version": "1.0.0",
-      "description": "",
+      "version": "\"0.1.7\" # x-release-please-version",
+      "description": "This skill should be used when configuring Make module parameters, assigning connections, mapping data between modules, setting up webhooks or data stores in modules, working with IML expressions, handling keys, or defining data structures for module inputs/outputs. Covers the practical HOW of module configuration — complementary to make-scenario-building which covers WHICH modules to use and WHY.",
       "permissions": []
     },
     {
       "id": "make-scenario-building",
       "name": "make-scenario-building",
-      "version": "1.0.0",
-      "description": "",
+      "version": "\"0.1.7\" # x-release-please-version",
+      "description": "This skill should be used when designing Make scenarios, choosing which modules to use, composing module flows, setting up routing/branching/filtering/iterations/aggregations, building blueprints, deploying scenarios, handling errors, configuring scheduling and triggers, or discussing scenario architecture. Covers WHICH modules to use and WHY — complementary to make-module-configuring which covers HOW to configure each module.",
       "permissions": []
     },
     {
       "id": "mano-cua",
       "name": "mano-cua",
       "version": "1.0.0",
-      "description": "",
+      "description": "虹启智 Code 的\"眼睛\"——屏幕视觉与 GUI 自动化能力。当任务需要看到屏幕内容、操作桌面应用或浏览器页面（没有 API/CLI 可用的目标）时使用。基于明略科技 Mano-P GUI-VLA 模型（云端模式）。",
       "permissions": []
     },
     {
       "id": "marketing-council",
       "name": "marketing-council",
       "version": "1.0.0",
-      "description": "",
+      "description": "\"When the user wants multiple expert perspectives on a marketing question — a simulated board of advisors staffed by legendary marketers (Seth Godin, David Ogilvy, Eugene Schwartz, April Dunford, Rory Sutherland, Alex Hormozi, Byron Sharp, and more). Also use when the user mentions 'marketing council,' 'board of advisors,' 'advisory board,' 'what would Seth Godin say,' 'what would Ogilvy think,' 'channel Hormozi,' 'get multiple perspectives,' 'debate this,' 'have the council review,' 'marketing mentors,' or asks how a famous marketer would approach their problem. The council gives each advisor's take through their documented frameworks, surfaces where they disagree, and synthesizes a recommendation. For executing the winning direction, hand off to positioning, offers, copywriting, ads, or the relevant skill.\"",
       "permissions": []
     },
     {
       "id": "marketing-ideas",
       "name": "marketing-ideas",
-      "version": "1.0.0",
-      "description": "",
+      "version": "2.0.1",
+      "description": "\"When the user needs marketing ideas, inspiration, or strategies for their SaaS or software product. Also use when the user asks for 'marketing ideas,' 'growth ideas,' 'how to market,' 'marketing strategies,' 'marketing tactics,' 'ways to promote,' 'ideas to grow,' 'what else can I try,' 'I don't know how to market this,' 'brainstorm marketing,' or 'what marketing should I do.' Use this as a starting point whenever someone is stuck or looking for inspiration on how to grow. For specific channel execution, see the relevant skill (ads, social, emails, etc.).\"",
       "permissions": []
     },
     {
       "id": "marketing-loops",
       "name": "marketing-loops",
-      "version": "1.0.0",
-      "description": "",
+      "version": "1.4.0",
+      "description": "\"When the user wants to set up a recurring, self-running marketing workflow — a repeatable loop an AI agent runs on a cadence (weekly, daily, on a trigger) rather than a one-off task. Also use when the user mentions 'marketing loop,' 'recurring marketing workflow,' 'automate my marketing,' 'marketing on autopilot,' 'weekly marketing review,' 'ad fatigue check,' 'content refresh loop,' 'churn watch,' 'ranking drop alert,' 'run my SEO,' 'SEO operator,' 'daily SEO agent,' 'run my outbound,' 'AI SDR,' 'reply triage,' 'always-on marketing,' 'marketing automation workflow,' or 'run this every week.' Use this to pick, adapt, and schedule an ongoing marketing loop that orchestrates the other marketing skills. For one-off marketing ideas, see marketing-ideas. For the experimentation loop specifically, see ab-testing.\"",
       "permissions": []
     },
     {
       "id": "marketing-plan",
       "name": "marketing-plan",
-      "version": "1.0.0",
-      "description": "",
+      "version": "1.2.1",
+      "description": "When the user needs a comprehensive marketing plan for a client, a company they advise, or their own product. Also use when the user mentions \"marketing plan,\" \"growth plan,\" \"GTM plan,\" \"go-to-market plan,\" \"AARRR plan,\" \"90-day marketing plan,\" \"12-month marketing roadmap,\" \"fractional CMO plan,\" \"fCMO plan,\" \"market sizing,\" \"TAM SAM SOM,\" \"how big is this market,\" or \"market research.\" Generates an exhaustive 13-section plan structured by AARRR (Acquisition, Activation, Retention, Referral, Revenue), customized to the client's current budget, team, and stage, mapped to future funding milestones, cross-referenced with the 139-idea marketing-ideas library and an embedded 17-section current-state audit rubric, with a marketing operations stack showing which skills and MCP/API integrations execute each part. Outputs a Notion-paste-ready markdown document. For positioning and ICP context before planning, see product-marketing. For stage-specific deep work, see onboarding, signup, emails, referrals, pricing.",
       "permissions": []
     },
     {
       "id": "marketing-psychology",
       "name": "marketing-psychology",
-      "version": "1.0.0",
-      "description": "",
+      "version": "2.0.0",
+      "description": "\"When the user wants to apply psychological principles, mental models, or behavioral science to marketing. Also use when the user mentions 'psychology,' 'mental models,' 'cognitive bias,' 'persuasion,' 'behavioral science,' 'why people buy,' 'decision-making,' 'consumer behavior,' 'anchoring,' 'social proof,' 'scarcity,' 'loss aversion,' 'framing,' or 'nudge.' Use this whenever someone wants to understand or leverage how people think and make decisions in a marketing context. For applying psychology to specific pages, see cro; for pricing tactics, see pricing; for copy framing, see copywriting.\"",
       "permissions": []
     },
     {
@@ -1325,16 +1312,9 @@
       "permissions": []
     },
     {
-      "id": "meeting-recorder-app",
-      "name": "meeting-recorder-app",
-      "version": "1.0.0",
-      "description": "",
-      "permissions": []
-    },
-    {
       "id": "miniprogram-cloud-fn",
       "name": "微信小程序云开发助手",
-      "version": "1.0.0",
+      "version": "\"1.0.0\"",
       "description": "协助开发微信小程序云函数与云数据库",
       "permissions": [
         "read:src",
@@ -1352,22 +1332,22 @@
     {
       "id": "offers",
       "name": "offers",
-      "version": "1.0.0",
-      "description": "",
+      "version": "1.0.1",
+      "description": "\"When the user wants to design, construct, or improve an offer — the thing they actually sell — including value framing, bonus stacking, guarantee design, scarcity/urgency, naming, and payment structure. Also use when the user mentions 'offer,' 'offer design,' 'build an offer,' 'grand slam offer,' 'irresistible offer,' 'value stack,' 'bonus stack,' 'guarantee,' 'risk reversal,' 'money-back guarantee,' 'scarcity,' 'urgency,' 'high-ticket offer,' 'productize a service,' 'naming an offer,' 'payment plan,' 'down-sell,' 'upsell offer,' or 'why isn't my offer converting.' Best for services, agencies, courses, coaching, info products, high-ticket B2B, and direct-response. If you run pure self-serve SaaS, read pricing first — tiers and packaging do more work there. For price level itself (tiers, freemium, value metric), see pricing. For the page that presents the offer, see copywriting. For the launch moment, see launch. For sales collateral, see sales-enablement.\"",
       "permissions": []
     },
     {
       "id": "onboarding",
       "name": "onboarding",
-      "version": "1.0.0",
-      "description": "",
+      "version": "2.0.1",
+      "description": "When the user wants to optimize post-signup onboarding, user activation, first-run experience, or time-to-value. Also use when the user mentions \"onboarding flow,\" \"activation rate,\" \"user activation,\" \"first-run experience,\" \"empty states,\" \"onboarding checklist,\" \"aha moment,\" \"new user experience,\" \"users aren't activating,\" \"nobody completes setup,\" \"low activation rate,\" \"users sign up but don't use the product,\" \"time to value,\" or \"first session experience.\" Use this whenever users are signing up but not sticking around. For signup/registration optimization, see signup. For ongoing email sequences, see emails.",
       "permissions": []
     },
     {
       "id": "paywalls",
       "name": "paywalls",
-      "version": "1.0.0",
-      "description": "",
+      "version": "2.0.0",
+      "description": "When the user wants to create or optimize in-app paywalls, upgrade screens, upsell modals, or feature gates. Also use when the user mentions \"paywall,\" \"upgrade screen,\" \"upgrade modal,\" \"upsell,\" \"feature gate,\" \"convert free to paid,\" \"freemium conversion,\" \"trial expiration screen,\" \"limit reached screen,\" \"plan upgrade prompt,\" \"in-app pricing,\" \"free users won't upgrade,\" \"trial to paid conversion,\" or \"how do I get users to pay.\" Use this for any in-product moment where you're asking users to upgrade. Distinct from public pricing pages (see cro) — this focuses on in-product upgrade moments where the user has already experienced value. For pricing decisions, see pricing.",
       "permissions": []
     },
     {
@@ -1381,14 +1361,14 @@
       "id": "performance",
       "name": "performance",
       "version": "1.0.0",
-      "description": "",
+      "description": "\"定位性能瓶颈并给出优化方案：复杂度、I/O、缓存、并发。\"",
       "permissions": []
     },
     {
       "id": "plan",
       "name": "plan",
       "version": "1.0.0",
-      "description": "",
+      "description": "把目标转化为结构化实现计划（只读，不执行任何变更）。用于需求分析、任务拆解、工作量预估。触发词：计划、方案、怎么实现、拆解、plan。",
       "permissions": []
     },
     {
@@ -1401,8 +1381,8 @@
     {
       "id": "popups",
       "name": "popups",
-      "version": "1.0.0",
-      "description": "",
+      "version": "2.0.0",
+      "description": "When the user wants to create or optimize popups, modals, overlays, slide-ins, or banners for conversion purposes. Also use when the user mentions \"exit intent,\" \"popup conversions,\" \"modal optimization,\" \"lead capture popup,\" \"email popup,\" \"announcement banner,\" \"overlay,\" \"collect emails with a popup,\" \"exit popup,\" \"scroll trigger,\" \"sticky bar,\" or \"notification bar.\" Use this for any overlay or interrupt-style conversion element. For forms outside of popups, see cro. For general page conversion optimization, see cro.",
       "permissions": []
     },
     {
@@ -1415,22 +1395,22 @@
     {
       "id": "pricing",
       "name": "pricing",
-      "version": "1.0.0",
-      "description": "",
+      "version": "2.1.3",
+      "description": "\"When the user wants help with pricing decisions, packaging, or monetization strategy. Also use when the user mentions 'pricing,' 'pricing tiers,' 'freemium,' 'free trial,' 'packaging,' 'price increase,' 'value metric,' 'Van Westendorp,' 'willingness to pay,' 'monetization,' 'how much should I charge,' 'my pricing is wrong,' 'pricing page,' 'annual vs monthly,' 'per seat pricing,' 'should I offer a free plan,' 'pricing page teardown,' 'pricing page audit,' 'is my pricing page AI-readable,' or 'can AI read my pricing.' Use this whenever someone is figuring out what to charge, how to structure their plans, or wants to audit a pricing page (for humans and for the AI agents that shortlist tools). For in-app upgrade screens, see paywalls. For offer construction (bonuses, guarantees, value framing, naming) on services/courses/coaching/high-ticket B2B, see offers.\"",
       "permissions": []
     },
     {
       "id": "product-marketing",
       "name": "product-marketing",
-      "version": "1.0.0",
-      "description": "",
+      "version": "2.1.0",
+      "description": "\"When the user wants to create or update their product marketing context document. Also use when the user mentions 'product context,' 'marketing context,' 'set up context,' 'positioning,' 'who is my target audience,' 'describe my product,' 'ICP,' 'ideal customer profile,' or wants to avoid repeating foundational information across marketing tasks. Use this at the start of any new project before using other marketing skills — it creates `.agents/product-marketing.md` that all other skills reference for product, audience, and positioning context.\"",
       "permissions": []
     },
     {
       "id": "programmatic-seo",
       "name": "programmatic-seo",
-      "version": "1.0.0",
-      "description": "",
+      "version": "2.1.0",
+      "description": "When the user wants to create SEO-driven pages at scale using templates and data. Also use when the user mentions \"programmatic SEO,\" \"template pages,\" \"pages at scale,\" \"directory pages,\" \"location pages,\" \"[keyword] + [city] pages,\" \"comparison pages,\" \"integration pages,\" \"building many pages for SEO,\" \"pSEO,\" \"generate 100 pages,\" \"data-driven pages,\" \"templated landing pages,\" or \"which CMS for pSEO.\" Use this whenever someone wants to create many similar pages targeting different keywords or locations. For auditing existing SEO issues, see seo-audit. For content strategy planning, see content-strategy.",
       "permissions": []
     },
     {
@@ -1443,8 +1423,8 @@
     {
       "id": "prospecting",
       "name": "prospecting",
-      "version": "1.0.0",
-      "description": "",
+      "version": "1.3.0",
+      "description": "When the user wants to find, qualify, and build a list of prospects to reach out to, across B2B SaaS, general B2B, or local small businesses. Also use when the user mentions \"prospecting,\" \"build a prospect list,\" \"find leads,\" \"lead list,\" \"outbound list,\" \"target account list,\" \"ICP-fit accounts,\" \"find local businesses,\" \"find my first customers,\" \"design partners,\" \"signal-based outbound,\" \"buying signals,\" \"intent data,\" \"job change alerts,\" \"waterfall enrichment,\" \"Clay table,\" \"lookalike accounts,\" \"catch-all emails,\" \"account tiering,\" or \"research this account before I reach out.\" Always verify emails before they reach a sequence, and never scrape LinkedIn. Define audiences in Sales Navigator and pull contacts from licensed data. Covers list building, signals, enrichment, verification, and account research. For the outreach itself (copy, sending setup, LinkedIn, cadences, replies), see cold-email. For researching competitors, see competitor-profiling.",
       "permissions": []
     },
     {
@@ -1464,33 +1444,34 @@
     {
       "id": "public-relations",
       "name": "public-relations",
-      "version": "1.0.0",
-      "description": "",
+      "version": "1.2.0",
+      "description": "\"When the user wants help with public relations, earned media, press coverage, journalist outreach, or media strategy (not pull requests). Also use when the user mentions 'PR,' 'press,' 'press release,' 'media outreach,' 'pitch a journalist,' 'get featured,' 'media list,' 'media kit,' 'press kit,' 'newsjacking,' 'news hijack,' 'HARO,' 'Qwoted,' 'Featured,' 'reporter request,' 'tech press,' 'TechCrunch,' 'thought leadership placement,' 'op-ed,' 'guest article,' 'press contacts,' 'podcast prep,' 'podcast guest,' 'prep me for this podcast,' 'how do I get press,' 'PR crisis,' 'crisis communications,' 'respond to backlash,' 'we got hacked,' 'data breach statement,' or 'holding statement.' Also covers crisis response when something goes wrong. For startup/SaaS/AI directory submissions, see directory-submissions. For product launches, see launch. For social-media engagement, see social. For cold-email outreach to prospects, see cold-email.\"",
       "permissions": []
     },
     {
       "id": "reactos-dev",
       "name": "ReactOS 开发助手",
-      "version": "1.0.0",
+      "version": "\"1.0.0\"",
       "description": "协助开发 ReactOS 开源操作系统，提供内核调试、驱动开发、系统架构咨询",
       "permissions": [
         "read",
         "write",
         "execute"
-      ]
+      ],
+      "category": "\"dev\""
     },
     {
       "id": "refactor",
       "name": "refactor",
       "version": "1.0.0",
-      "description": "",
+      "description": "\"对既有代码提出可落地的重构方案：保持行为不变的前提下提升可读性、可维护性与性能。\"",
       "permissions": []
     },
     {
       "id": "referrals",
       "name": "referrals",
-      "version": "1.0.0",
-      "description": "",
+      "version": "2.2.0",
+      "description": "\"When the user wants to create, optimize, or analyze a referral program, affiliate program, or word-of-mouth strategy. Also use when the user mentions 'referral,' 'affiliate,' 'ambassador,' 'word of mouth,' 'viral loop,' 'refer a friend,' 'partner program,' 'referral incentive,' 'how to get referrals,' 'customers referring customers,' 'affiliate payout,' 'get more reviews,' 'G2 reviews,' 'review campaign,' or 'respond to a bad review.' Use this whenever someone wants existing users or partners to bring in new customers. For launch-specific virality, see launch.\"",
       "permissions": []
     },
     {
@@ -1503,22 +1484,22 @@
     {
       "id": "revops",
       "name": "revops",
-      "version": "1.0.0",
-      "description": "",
+      "version": "2.2.0",
+      "description": "\"When the user wants help with revenue operations, lead lifecycle management, or marketing-to-sales handoff processes. Also use when the user mentions 'RevOps,' 'revenue operations,' 'lead scoring,' 'outbound pipeline stages,' 'lead routing,' 'MQL,' 'SQL,' 'pipeline stages,' 'deal desk,' 'CRM automation,' 'marketing-to-sales handoff,' 'data hygiene,' 'leads aren't getting to sales,' 'pipeline management,' 'lead qualification,' or 'when should marketing hand off to sales.' Use this for anything involving the systems and processes that connect marketing to revenue. For cold outreach emails, see cold-email. For email drip campaigns, see emails. For pricing decisions, see pricing.\"",
       "permissions": []
     },
     {
       "id": "sales-enablement",
       "name": "sales-enablement",
-      "version": "1.0.0",
-      "description": "",
+      "version": "2.4.0",
+      "description": "\"When the user wants to create sales collateral, pitch decks, one-pagers, objection handling docs, or demo scripts. Also use when the user mentions 'sales deck,' 'pitch deck,' 'one-pager,' 'leave-behind,' 'objection handling,' 'deal-specific ROI analysis,' 'demo script,' 'talk track,' 'sales playbook,' 'proposal template,' 'buyer persona card,' 'battle card,' 'battlecard,' 'competitive one-pager,' 'win-loss analysis,' 'why are we losing deals,' 'loss reasons,' 'how do I respond to this objection,' 'prospect just said,' 'help my sales team,' 'sales materials,' or 'what should I give my sales reps,' 'cold call script,' or 'voicemail script.' Use this for any document or asset that helps a sales team close deals. For public competitor comparison pages, see competitors. For running buyer interviews or churn research, see customer-research. For marketing website copy, see copywriting. For cold outreach emails, see cold-email. For the offer being sold (bonuses, guarantees, pricing structure), see offers.\"",
       "permissions": []
     },
     {
       "id": "schema",
       "name": "schema",
-      "version": "1.0.0",
-      "description": "",
+      "version": "2.0.2",
+      "description": "When the user wants to add, fix, or optimize schema markup and structured data on their site. Also use when the user mentions \"schema markup,\" \"structured data,\" \"JSON-LD,\" \"rich snippets,\" \"schema.org,\" \"FAQ schema,\" \"product schema,\" \"review schema,\" \"breadcrumb schema,\" \"Google rich results,\" \"knowledge panel,\" \"star ratings in search,\" or \"add structured data.\" Use this whenever someone wants their pages to show enhanced results in Google. For broader SEO issues, see seo-audit. For AI search optimization, see ai-seo.",
       "permissions": []
     },
     {
@@ -1546,35 +1527,35 @@
       "id": "self-evolve",
       "name": "self-evolve",
       "version": "1.0.0",
-      "description": "",
+      "description": "自我学习与迭代升级系统：自动记录失败任务、提取错误模式、创建解决技能、定期复盘优化。当遇到无解决方案问题时，自动生成新技能。",
       "permissions": []
     },
     {
       "id": "self-heal",
       "name": "self-heal",
       "version": "1.0.0",
-      "description": "",
+      "description": "系统化自我修复错误（只读诊断 + 定向修复）：对编译失败、运行时异常、路径穿越、权限拒绝、模型报错等错误分类、定位根因并给出可验证的修复方案。触发词：修复错误、自愈、self-heal、报错、修复 bug、错误排查。",
       "permissions": []
     },
     {
       "id": "seo-audit",
       "name": "seo-audit",
-      "version": "1.0.0",
-      "description": "",
+      "version": "2.2.0",
+      "description": "When the user wants to audit, review, or diagnose SEO issues on their site. Also use when the user mentions \"SEO audit,\" \"technical SEO,\" \"why am I not ranking,\" \"SEO issues,\" \"on-page SEO,\" \"meta tags review,\" \"SEO health check,\" \"my traffic dropped,\" \"lost rankings,\" \"not showing up in Google,\" \"site isn't ranking,\" \"Google update hit me,\" \"page speed,\" \"core web vitals,\" \"crawl errors,\" \"indexing issues,\" \"stuck on page 2,\" \"striking distance keywords,\" \"title tag rewrite,\" \"low CTR,\" \"local SEO,\" \"Google Business Profile,\" or \"map pack.\" Use this even if the user just says something vague like \"my SEO is bad\" or \"help with SEO\" — start with an audit. For building pages at scale to target keywords, see programmatic-seo. For adding structured data, see schema. For AI search optimization, see ai-seo.",
       "permissions": []
     },
     {
       "id": "signup",
       "name": "signup",
-      "version": "1.0.0",
-      "description": "",
+      "version": "2.0.1",
+      "description": "When the user wants to optimize signup, registration, account creation, or trial activation flows. Also use when the user mentions \"signup conversions,\" \"registration friction,\" \"signup form optimization,\" \"free trial signup,\" \"reduce signup dropoff,\" \"account creation flow,\" \"people aren't signing up,\" \"signup abandonment,\" \"trial conversion rate,\" \"nobody completes registration,\" \"too many steps to sign up,\" or \"simplify our signup.\" Use this whenever the user has a signup or registration flow that isn't performing. For post-signup onboarding, see onboarding. For lead capture forms (not account creation), see cro.",
       "permissions": []
     },
     {
       "id": "site-architecture",
       "name": "site-architecture",
-      "version": "1.0.0",
-      "description": "",
+      "version": "2.1.0",
+      "description": "When the user wants to plan, map, or restructure their website's page hierarchy, navigation, URL structure, or internal linking. Also use when the user mentions \"sitemap,\" \"site map,\" \"visual sitemap,\" \"site structure,\" \"page hierarchy,\" \"information architecture,\" \"IA,\" \"navigation design,\" \"URL structure,\" \"breadcrumbs,\" \"internal linking strategy,\" \"website planning,\" \"what pages do I need,\" \"how should I organize my site,\" \"site navigation,\" \"which website builder should I use,\" \"migrate my website,\" or \"add a blog to my existing site.\" Use this whenever someone is planning what pages a website should have, how they connect, and where to build them. NOT for XML sitemaps (that's technical SEO — see seo-audit). For SEO audits, see seo-audit. For structured data, see schema.",
       "permissions": []
     },
     {
@@ -1588,7 +1569,7 @@
       "id": "skills-manager",
       "name": "skills-manager",
       "version": "1.0.0",
-      "description": "",
+      "description": "技能集中管理\"手脚\"执行器（由虹启智Code 头脑驱动）。封装 skills-manager CLI，实现技能的集中入库、多设备 git 同步、一键部署/撤除到各编码工具（含虹启智Code 自身、Claude Code、Cursor、Codex 等 50+ agent）、上游更新检查、adopt 接管已有技能。触发场景：用户要集中管理 skills、把某技能部署到某工具、同步技能到另一台电脑、检查技能更新、接管已有 agent 目录里的技能、提到 skills-manager。",
       "permissions": []
     },
     {
@@ -1601,22 +1582,22 @@
     {
       "id": "sms",
       "name": "sms",
-      "version": "1.0.0",
-      "description": "",
+      "version": "1.1.0",
+      "description": "When the user wants to plan, build, or optimize SMS, MMS, or WhatsApp marketing — including welcome flows, abandoned cart texts, post-purchase, win-back, promotional sends, or transactional/auth SMS. Also use when the user mentions \"SMS marketing,\" \"text message campaigns,\" \"SMS sequence,\" \"SMS automation,\" \"abandoned cart text,\" \"post-purchase SMS,\" \"Klaviyo SMS,\" \"Postscript,\" \"Attentive,\" \"Twilio,\" \"A2P 10DLC,\" \"TCPA,\" \"SMS compliance,\" \"short code,\" \"toll-free SMS,\" \"MMS campaign,\" \"should I do SMS,\" \"SMS vs email,\" \"WhatsApp marketing,\" \"WhatsApp Business API,\" \"WhatsApp templates,\" or \"click-to-WhatsApp.\" For email sequences, see emails. For SMS copy framing, see copywriting. For opt-in popups that capture phone numbers, see popups.",
       "permissions": []
     },
     {
       "id": "social",
       "name": "social",
-      "version": "1.0.0",
-      "description": "",
+      "version": "2.3.3",
+      "description": "\"When the user wants help creating, scheduling, or optimizing social media content for LinkedIn, Twitter/X, Instagram, TikTok, or Facebook, or wants to do social listening and engagement triage. Also use when the user mentions 'LinkedIn post,' 'Twitter thread,' 'social media,' 'content calendar,' 'social scheduling,' 'engagement,' 'viral content,' 'what should I post,' 'repurpose this content,' 'tweet ideas,' 'LinkedIn carousel,' 'social media strategy,' 'grow my following,' 'TikTok video,' 'Reels,' 'Shorts,' 'video script,' 'video hook,' 'short-form video,' 'create a reel,' 'social listening,' 'brand mentions,' 'competitor monitoring,' 'top posts to comment on,' 'find people asking for,' 'carousel,' 'slide-by-slide,' or 'document post.' Use this for social content, repurposing, scheduling, video scripts, and listening. Posts avoid AI tells like 'it's not X, it's Y' reveals and broetry. For broader content strategy, see content-strategy. For paid ads, see ad-creative. For earned media, see public-relations.\"",
       "permissions": []
     },
     {
       "id": "spiral-curriculum",
       "name": "spiral-curriculum",
       "version": "1.0.0",
-      "description": "",
+      "description": "\"螺旋式课程设计：围绕一个\\\"概念脊柱\\\"设计多阶段系列课，同一组概念在更高复杂度/抽象度/关系密度/表征/迁移距离/边界意识上反复回归（Bruner 螺旋式）。用户明确要 Bruner 式螺旋课程、渐进式概念复访，或按\\\"理解如何发展\\\"而非线性主题列表组织系列时启用。不适用于单节独立课或只需顺序覆盖的系列。 【EN】 Design a multi-stage OpenMAIC course series around a small concept spine whose ideas return repeatedly at higher levels of complexity, abstraction, relationship density, representation, transfer distance, or boundary awareness. Use when the user explicitly wants a Bruner-style spiral curriculum, progressive conceptual revisits, or a series organized by how understanding develops rather than by a linear topic list. Do not use for a single standalone stage or a series that only needs sequential coverage.\"",
       "permissions": []
     },
     {
@@ -1658,7 +1639,7 @@
       "id": "test-gen",
       "name": "test-gen",
       "version": "1.0.0",
-      "description": "",
+      "description": "\"为指定函数/模块生成高质量单元测试：覆盖正常/边界/异常路径。\"",
       "permissions": []
     },
     {
@@ -1679,7 +1660,7 @@
       "id": "understanding-by-design",
       "name": "understanding-by-design",
       "version": "1.0.0",
-      "description": "",
+      "description": "\"理解本位设计（UbD）：用 Understanding by Design 逆向设计规划单节课或系列课，围绕可迁移的概念性理解。用户想要逆向设计、持久理解、本质问题、GRASPS 表现证据、WHERETO 学习体验，或以概念为中心的课（而非事实清单）时启用。不用于视觉风格克隆、名师口吻模仿或直接 PPT 导入。 【EN】 Use Understanding by Design (UbD) to plan one OpenMAIC classroom or a course series around transferable conceptual understanding. Use when the user wants backward design, enduring understandings, essential questions, GRASPS performance evidence, WHERETO learning experiences, or a concept-centered lesson rather than a list of facts. Do not use for visual style cloning, teacher-style imitation, or direct PPT import.\"",
       "permissions": []
     },
     {
@@ -1699,8 +1680,8 @@
     {
       "id": "video",
       "name": "video",
-      "version": "1.0.0",
-      "description": "",
+      "version": "2.2.1",
+      "description": "\"When the user wants to create, generate, or produce video content using AI tools or programmatic frameworks. Also use when the user mentions 'video production,' 'AI video,' 'Remotion,' 'Hyperframes,' 'HeyGen,' 'Synthesia,' 'Veo,' 'Sora,' 'Runway,' 'Kling,' 'Seedance,' 'Hailuo,' 'MiniMax,' 'Pika,' 'Hunyuan,' 'Wan,' 'video generation,' 'AI avatar,' 'talking head video,' 'programmatic video,' 'video template,' 'explainer video,' 'product demo video,' 'record a product demo,' 'feature demo video,' 'in-app demo,' 'video pipeline,' 'copy this edit,' 'match this video style,' 'reverse-engineer this video,' 'edit like this reference,' or 'make me a video.' Use this for video creation, generation, and production workflows. For video content strategy and what to post, see social. For paid video ad creative, see ad-creative.\"",
       "permissions": []
     },
     {
@@ -1742,14 +1723,14 @@
       "id": "wechat-cli",
       "name": "wechat-cli",
       "version": "1.0.0",
-      "description": "",
+      "description": "Read-only access to local WeChat chats through rion-wechat-cli, plus a guided first-access workflow when the user asks to connect their own account or obtain its local database keys. Use for chat search, contact history and unsent reply drafts; acquisition requires separate confirmation.",
       "permissions": []
     },
     {
       "id": "wechat-intelligence-hub",
       "name": "wechat-intelligence-hub",
       "version": "1.0.0",
-      "description": "",
+      "description": "WeChat Intelligence Hub（微信个人情报库），本地只读微信情报 Skill。用于按任意明确时间范围，或围绕某条信息、某个人、某个群、某个产品/物品、某个微信标签、某个项目或事件检索和总结微信聊天；也用于生成群聊与私聊报告、发现并跟进商单/培训/咨询/项目合作、聚合跨群链接、检查待回复和待兑现承诺、维护商机状态及筛选值得复联的人。Use whenever the user invokes 微信个人情报库、WeChat Intelligence Hub、微信商单雷达、Deal Radar，或询问某人/某主题/某件事聊过什么、最近微信有什么新机会、谁需要回复或复联。",
       "permissions": []
     },
     {
@@ -1763,7 +1744,7 @@
       "id": "workshop-style",
       "name": "workshop-style",
       "version": "1.0.0",
-      "description": "",
+      "description": "\"互动工作坊：动手工作坊，学员边做边学，每几页一个练习或检查，幻灯片只引出下一任务，引导式旁白多问少讲，结尾用一个小型项目收束。用户要\\\"工作坊\\\"\\\"训练营\\\"\\\"动手\\\"\\\"实操\\\"\\\"练中学\\\"\\\"边做边学\\\"，或想让学员带走一项技能，或点名此风格时启用。不用于系统讲解型课（那是 lecture-style），也不用于带工具与安全闸的职业程序训练（那是 vocational）。 【EN】 Hands-on workshop — the learner works through the course instead of watching it, with an exercise or a check every couple of pages, short slides that only set up the next task, guiding narration that asks more than it tells, and a closing page where the pieces come together in one small project. Use when the ask is a workshop, a bootcamp session, 「动手」「实操」「练中学」「边做边学」, or a skill the learner is meant to leave holding; also use when the user names this style. Not for a systematic explanatory course (that is `lecture-style`) and not for occupational procedure training with tools and safety gates (that is `vocational`).\"",
       "permissions": []
     },
     {
@@ -1784,7 +1765,7 @@
       "id": "wsl2-kernel",
       "name": "wsl2-kernel",
       "version": "1.0.0",
-      "description": "",
+      "description": "管理本机 WSL2 上的自定义编译 Linux 7.3 内核环境（发行版 Ubuntu-22.04，源码 /root/linux-7.3，内核镜像 H:/wsl/kernel/bzImage）。当用户要求查看内核版本、查看 WSL 运行状态、启动或关机 WSL、重新编译内核、回滚到微软默认内核、启用自定义内核、查看内核源码或编译日志时使用本技能。",
       "permissions": []
     },
     {
@@ -1799,13 +1780,6 @@
       "name": "youtube-downloader",
       "version": "1.0.0",
       "description": "Download YouTube videos with customizable quality and format options. Use this skill when the user asks to download, save, or grab YouTube videos. Supports various quality settings (best, 1080p, 720p, 480p, 360p), multiple formats (mp4, webm, mkv), and audio-only downloads as MP3.",
-      "permissions": []
-    },
-    {
-      "id": "ziwei-physiognomy-backend",
-      "name": "ziwei-physiognomy-backend",
-      "version": "1.0.0",
-      "description": "",
       "permissions": []
     }
   ]
