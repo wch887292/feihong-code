@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "generatedAt": "2026-12-08T13:17:18.926Z",
+  "generatedAt": "2026-12-09T03:58:14.297Z",
   "skills": [
     {
       "id": "01_AI获客线索雷达",
@@ -434,6 +434,13 @@
       "name": "视频转写（video-transcribe）",
       "version": "1.0.0",
       "description": "Downloads video audio using yt-dlp and transcribes to text with Whisper when user provides a video URL or local video file path and wants a text transcript.",
+      "permissions": []
+    },
+    {
+      "id": "拓客",
+      "name": "拓客",
+      "version": "1.0.0",
+      "description": "自动获客工作流：从技能配置、创建获客任务、公开信息搜索与线索整理，到人工筛选、生成跟进话术与跟进计划，形成可复用的拓客闭环。触发场景：用户说拓客、获客、找客户线索、搜索企业需求、整理客户表格、生成客户跟进话术与计划，或涉及装修/企业服务/本地商家等公开客户线索整理时调用。输出：线索表格、筛选结果、跟进话术、跟进计划。",
       "permissions": []
     },
     {
