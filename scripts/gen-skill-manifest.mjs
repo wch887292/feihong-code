@@ -55,7 +55,19 @@ function parseFrontmatter(mdContent) {
     }
     // 普通单行字段
     const kv = line.match(/^\s*([A-Za-z_][\w-]*)\s*:\s*(.+)$/);
-    if (kv) result[kv[1]] = kv[2].trim();
+    if (kv) {
+      // YAML 允许用引号包裹整段文本（如 description: "..."），manifest 需要纯文本，
+      // 这里剥掉最外层成对的单/双引号，否则注册表里的描述会带上多余引号。
+      let value = kv[2].trim();
+      if (
+        value.length >= 2 &&
+        ((value.startsWith('"') && value.endsWith('"')) ||
+          (value.startsWith("'") && value.endsWith("'")))
+      ) {
+        value = value.slice(1, -1).trim();
+      }
+      result[kv[1]] = value;
+    }
   }
   return result;
 }
@@ -175,7 +187,7 @@ function main() {
   
   // 写入文件
   const outputPath = join(ROOT_DIR, 'manifest.json');
-  writeFileSync(outputPath, JSON.stringify(manifest, null, 2), 'utf8');
+  writeFileSync(outputPath, JSON.stringify(manifest, null, 2) + '\n', 'utf8');
   
   const elapsed = Date.now() - startTime;
   console.log(`[INFO] 已生成 ${outputPath}`);
