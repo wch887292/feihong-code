@@ -364,7 +364,20 @@ export async function executeTask(goal: string, opts: RunOptions = {}): Promise<
       }
       router = ModelRouter.fromConfig({ ...cfg, models: { ...cfg.models, providers: matched } }, undefined, tier);
     } else {
-      router = ModelRouter.fromConfig(cfg, undefined, tier);
+      // 仅显式指定模型（explicitOnly）不参与自动轮换；--model 显式指定时走上方分支，不受此过滤影响
+      const autoProviders = cfg.models.providers.filter((p) => !p.explicitOnly);
+      if (autoProviders.length === 0) {
+        throw new AppError(
+          '所有模型均为仅显式指定（explicitOnly），请用 --model 指定模型后再运行',
+          'NO_AUTO_MODEL',
+          400,
+        );
+      }
+      router = ModelRouter.fromConfig(
+        { ...cfg, models: { ...cfg.models, providers: autoProviders } },
+        undefined,
+        tier,
+      );
     }
     security.shellAllowlist = cfg.security.shellAllowlist;
     security.shellDenylist = cfg.security.shellDenylist;

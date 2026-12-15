@@ -70,6 +70,11 @@ export interface ProviderConfig {
   keyRefs?: string[];
   /** key 池展开时注入的编号（1 起），运行时使用，配置层无需手填 */
   keyIndex?: number;
+  /**
+   * 仅显式指定可用（2026-12-12 吴总规则）：true 时该 provider 不参与自动轮换，
+   * 只有 CLI --model 指定或 Web 控制台显式传入才使用。用于高成本/需人工确认的模型。
+   */
+  explicitOnly?: boolean;
   tags: CapabilityTag[];
   costPer1k?: number;
   /**
