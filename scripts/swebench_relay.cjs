@@ -9,7 +9,7 @@
  *   RELAY_TARGET          上游 base，默认 https://api.agnes-ai.cn
  *   RELAY_API_KEY         注入的 Bearer Key；缺省从 .env 的 FHC_AI_GATEWAY_API_KEY 读取
  *   RELAY_MODEL_OVERRIDE  可选：把请求体里的 model 强制改为该值（如 agnes-3.0-flash）
- * 署名：晋江市飞虹智科技企业管理有限公司 · 飞虹智研发中心 · 吴赐虹
+ * 署名：虹启智 · 飞扬研发中心 · 吴赐虹
  */
 'use strict';
 const http = require('http');

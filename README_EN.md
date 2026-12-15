@@ -1,7 +1,7 @@
 # Feihong Code (fhcode)
 
 > **Terminal AI Coding Agent** · Benchmarked against Meta Muse Code / Claude Code / Cursor CLI · Differentiated in-house core · Full M0→M9.1 complete · Enterprise RBAC / Audit / SWE Agent
-> Jinjiang Hongqizhi Technology Enterprise Management Co., Ltd. · Feiyang R&D Center · Lead: Wu Cihong
+> Jinjiang Hongqizhi Information Consulting Studio · Feiyang R&D Center · Lead: Wu Cihong
 
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](./LICENSE)
 [![Node.js >= 22.5.0](https://img.shields.io/badge/node-%3E%3D22.5-brightgreen.svg)](https://nodejs.org)
@@ -24,7 +24,7 @@
 
 ## 🌐 Brand & Official Site
 
-This project is developed and maintained by **Jinjiang Hongqizhi Technology Enterprise Management Co., Ltd. · Feiyang R&D Center**, and is a core component of the Hongqizhi klAI product ecosystem.
+This project is developed and maintained by **Jinjiang Hongqizhi Information Consulting Studio · Feiyang R&D Center**, and is a core component of the Hongqizhi klAI product ecosystem.
 
 - 🏠 **Official site**: [https://www.klai.top](https://www.klai.top) — Hongqizhi klAI · Quanzhou manufacturing-AI service provider
 - 📦 **Open-source matrix**: [https://www.klai.top/opensource.html](https://www.klai.top/opensource.html)
@@ -532,13 +532,13 @@ Scan to join the **Hongqizhi WeChat assistant** for:
 
 ---
 
-*Jinjiang Hongqizhi Technology Enterprise Management Co., Ltd. · Feiyang R&D Center · Lead: Wu Cihong*
+*Jinjiang Hongqizhi Information Consulting Studio · Feiyang R&D Center · Lead: Wu Cihong*
 
 ## 14. Copyright & Attribution
 
-- **Company**: Jinjiang Hongqizhi Technology Enterprise Management Co., Ltd.
+- **Company**: Jinjiang Hongqizhi Information Consulting Studio
 - **R&D Center**: Feiyang R&D Center
 - **Lead**: Wu Cihong
 
-© 2026 Jinjiang Hongqizhi Technology Enterprise Management Co., Ltd. · Feiyang R&D Center · Lead: Wu Cihong
+© 2026 Jinjiang Hongqizhi Information Consulting Studio · Feiyang R&D Center · Lead: Wu Cihong
 Released under the [Apache License 2.0](./LICENSE). Enterprise add-ons (activation key, private deployment, commercial support) are offered under a separate commercial license — see the dual-licensing notice in [NOTICE](./NOTICE).

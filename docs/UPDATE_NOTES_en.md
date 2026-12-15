@@ -3,7 +3,7 @@
 **Release Date**: August 24, 2026
 **Version**: 8.11.0
 **Product Name**: Feihong Code (feihong-code)
-**R&D Team**: Hongqizhi Technology Enterprise Management Co., Ltd. · Feiyang R&D Center
+**R&D Team**: Hongqizhi Information Consulting Studio · Feiyang R&D Center
 
 ---
 
@@ -155,5 +155,5 @@ Double-click 启动语音识别服务.bat
 
 ---
 
-*Hongqizhi Technology Enterprise Management Co., Ltd. · Feiyang R&D Center*
+*Hongqizhi Information Consulting Studio · Feiyang R&D Center*
 *Person in Charge: Wu Cihong*

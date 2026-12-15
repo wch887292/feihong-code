@@ -53,4 +53,4 @@ Yes. fhcode is Apache-2.0 licensed and self-hostable. Enterprise features (RBAC/
 
 ---
 
-*Jinjiang Hongqizhi Technology Enterprise Management Co., Ltd. · Feiyang R&D Center · Lead: Wu Cihong*
+*Jinjiang Hongqizhi Information Consulting Studio · Feiyang R&D Center · Lead: Wu Cihong*

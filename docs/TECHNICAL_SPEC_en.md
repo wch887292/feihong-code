@@ -2,7 +2,7 @@
 
 **Version**: 8.11.0
 **Date**: August 24, 2026
-**R&D Team**: Hongqizhi Technology Enterprise Management Co., Ltd. · Feiyang R&D Center
+**R&D Team**: Hongqizhi Information Consulting Studio · Feiyang R&D Center
 
 ---
 
@@ -289,4 +289,4 @@ feihong-code/
 
 ---
 
-*Hongqizhi Technology Enterprise Management Co., Ltd. · Feiyang R&D Center*
+*Hongqizhi Information Consulting Studio · Feiyang R&D Center*
