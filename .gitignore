@@ -285,3 +285,6 @@ tmpggjv1b0n
 _*.log
 *.pid
 funasr-server/venv/
+
+# 旧版本扩展备份（2026-11-11 的 8.5.0 vsix 快照，已废弃；历史保留在 git log）
+_extension_backup_*/

@@ -218,6 +218,6 @@ fhcode goal "用 reactos-dev 技能帮我..."
 
 ## 七、扩展阅读
 
-- [PLAN.md](../PLAN.md) - 整体升级路线图
+- [产品开发文档](./产品开发文档.md) - 整体升级路线图与设计决策
 - [src/skills/skill-loader.ts](../src/skills/skill-loader.ts) - 加载器实现
 - [templates/skills/](../templates/skills/) - 模板技能示例

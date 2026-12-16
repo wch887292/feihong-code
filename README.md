@@ -82,7 +82,7 @@ License: Apache-2.0
 - 移除 app.js 硬编码 API Key、docs 本机路径；历史泄露密钥已通过 filter-branch 全历史清除（force push 交付）。
 - 清理 bench/real 约 6.8GB 评测运行产物；.gitignore 加固防再污染。
 
-> 完整使用见 [docs/使用说明书-v8.0.1.md](docs/使用说明书-v8.0.1.md)；技术细节见 [docs/TECHNICAL-SPECIFICATION.md](docs/TECHNICAL-SPECIFICATION.md)。
+> 完整使用见 [docs/使用说明书.md](docs/使用说明书.md)；技术细节见 [docs/技术说明书.md](docs/技术说明书.md)。历史版本说明书已归档至 [docs/archive/](docs/archive/README.md)。
 
 
 <img src="docs/assets/hongqizhi-logo.png" alt="虹启智" width="96" align="right" />
@@ -130,7 +130,7 @@ fhcode 从第一天起就为「数据不出域、代码可审计、合规可控�
 - **P3 Routines 调度**：五字段 cron（宏/步进/区间）+ 事件触发 + 错过窗口补偿恰好一次 + 运行中互斥/全局并发上限 + 指数退避重试，任务定义与状态原子写持久化。
 - **P4 三级规则引擎 + 审批收件箱**：allow/ask/deny 三级判定（红线>精确>通配>fail-safe ask）；**硬红线四类任何规则不可放行**（改密码/转账/永久删除/外发）；审批闭环 submit→pending→approved/rejected/expired，裁决幂等、TTL 过期、事件入审计哈希链、落盘脱敏。
 
-**质量终态**：单测 **354/354**；verify 链十项 **165 项**端到端全绿（m4 41 + m6 29 + m7 12 + m8 27 + m9 25 + routines 18 + policy 13）。详见 [CHANGELOG](./CHANGELOG.md) 与 [产品说明书](./docs/产品说明书-v8.6.0.md)。
+**质量终态**：单测 **647/647**；verify 链十项 **165 项**端到端全绿（m4 41 + m6 29 + m7 12 + m8 27 + m9 25 + routines 18 + policy 13）。详见 [CHANGELOG](./CHANGELOG.md) 与 [产品开发文档](./docs/产品开发文档.md)。
 
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](./LICENSE)
 [![Node.js >= 22.5.0](https://img.shields.io/badge/node-%3E%3D22.5-brightgreen.svg)](https://nodejs.org)
@@ -282,7 +282,7 @@ export FH_ROLE=developer
 - **harness 闭环 2/2 = 100%**：loader→executor→verifier→reporter 全链路真实可执行。
 - **官方 SWE-bench Verified 数据集已验证可达**：`node scripts/_swe-fetch.mjs` 成功从 HuggingFace datasets-server 拉取官方实例（django/django-11099），官方 harness（`--verifier test` 跑 FAIL_TO_PASS）已就绪。
 - **复现**：`node scripts/_swe-bench-real.mjs`（真实跑分）、`node scripts/_swe-smoke.mjs`（mock 闭环）、`node scripts/_swe-fetch.mjs`（拉取官方数据集）。
-- **诚实说明**：以上 100% 为自建 JS 任务集实测，**非官方 SWE-bench Verified 500 任务集成绩**；官方集为 Python 大仓库（django/sympy/astropy 等），需 Docker+pytest 环境逐例 clone 执行，耗时较长，尚未出全量分数，故不对官方榜单声明成绩。官方跑分命令见 `docs/SWE_BENCH_REPORT.md`。行业参考（SWE-bench Verified，2026 公开）：Claude Opus 4.8=88.6%、豆包 Doubao-Seed-Code+TRAE=78.80%。详见 `docs/BENCHMARK_REPORT_zh.md` 第十三章。
+- **诚实说明**：以上 100% 为自建 JS 任务集实测，**非官方 SWE-bench Verified 500 任务集成绩**；官方集为 Python 大仓库（django/sympy/astropy 等），需 Docker+pytest 环境逐例 clone 执行，耗时较长，尚未出全量分数，故不对官方榜单声明成绩。官方跑分命令见 `docs/archive/SWE_BENCH_REPORT.md`。行业参考（SWE-bench Verified，2026 公开）：Claude Opus 4.8=88.6%、豆包 Doubao-Seed-Code+TRAE=78.80%。详见 `docs/BENCHMARK_REPORT_zh.md` 第十三章。
 
 ---
 
@@ -667,7 +667,7 @@ node dist/cli/index.js --version
 - [GEO-AAO-STRATEGY.md](./GEO-AAO-STRATEGY.md) — 生成式引擎优化与 Agent 优化策略
 
 > **稳定版首选**
-- [产品说明书 v8.6.0](./docs/产品说明书-v8.6.0.md) — **超详细一站式**：安装→部署→授权激活→功能使用→v8.6.0 新功能→FAQ
+- [产品开发文档](./docs/产品开发文档.md) — 需求、里程碑、设计决策（演进稿）；历史版本说明书见 [docs/archive/](docs/archive/README.md)
 - [技术说明书](./docs/技术说明书.md) — 架构、企业能力技术细节、数据契约、CLI/Web API、部署架构、安全模型、构建验证
 - [使用说明书](./docs/使用说明书.md) — 安装、快速上手、命令总览、核心工作流、企业版/Web 控制台使用、配置、排错
 
